@@ -1,0 +1,1724 @@
+{
+  "total": 48,
+  "categories": [
+    "Office & US Clients",
+    "Friend Circle",
+    "Home & Family",
+    "Everyday Life",
+    "Storytelling",
+    "Presentations & Executive Speaking"
+  ],
+  "paragraphs": [
+    {
+      "id": "b-office-1",
+      "level": "Basic",
+      "category": "Office & US Clients",
+      "title": "A simple work morning",
+      "sentences": [
+        "I start work at nine.",
+        "First, I read my messages.",
+        "Then I join a short team call.",
+        "I write down the next task and begin."
+      ],
+      "text": "I start work at nine. First, I read my messages. Then I join a short team call. I write down the next task and begin.",
+      "keywords": [
+        {
+          "word": "start",
+          "respelling": "START",
+          "tip": "Keep the S clean. Do not add a vowel before it."
+        },
+        {
+          "word": "messages",
+          "respelling": "MEH-sih-jiz",
+          "tip": "Stress the first part. Keep the ending soft."
+        },
+        {
+          "word": "short",
+          "respelling": "SHORT",
+          "tip": "Curl the R. Do not drop it."
+        }
+      ]
+    },
+    {
+      "id": "b-office-2",
+      "level": "Basic",
+      "category": "Office & US Clients",
+      "title": "Asking a clear question",
+      "sentences": [
+        "I need help with one file.",
+        "I ask my teammate for five minutes.",
+        "I show the error on my screen.",
+        "We fix it together."
+      ],
+      "text": "I need help with one file. I ask my teammate for five minutes. I show the error on my screen. We fix it together.",
+      "keywords": [
+        {
+          "word": "help",
+          "respelling": "HELP",
+          "tip": "Release the P softly at the end."
+        },
+        {
+          "word": "minutes",
+          "respelling": "MIH-nits",
+          "tip": "Keep the middle clear and the ending light."
+        },
+        {
+          "word": "screen",
+          "respelling": "SKREEN",
+          "tip": "Start with a clean S cluster."
+        }
+      ]
+    },
+    {
+      "id": "b-friends-1",
+      "level": "Basic",
+      "category": "Friend Circle",
+      "title": "A short hello",
+      "sentences": [
+        "I meet my friend after work.",
+        "We say hello and smile.",
+        "I ask how the day went.",
+        "We talk for a few minutes."
+      ],
+      "text": "I meet my friend after work. We say hello and smile. I ask how the day went. We talk for a few minutes.",
+      "keywords": [
+        {
+          "word": "friend",
+          "respelling": "FREND",
+          "tip": "Curl the R at the start."
+        },
+        {
+          "word": "after",
+          "respelling": "AF-ter",
+          "tip": "Keep the R audible."
+        },
+        {
+          "word": "talk",
+          "respelling": "TAWK",
+          "tip": "Open the jaw for the vowel."
+        }
+      ]
+    },
+    {
+      "id": "b-friends-2",
+      "level": "Basic",
+      "category": "Friend Circle",
+      "title": "Making a simple plan",
+      "sentences": [
+        "Are you free on Saturday?",
+        "We can get lunch near the park.",
+        "Noon is a good time.",
+        "Text me if that works."
+      ],
+      "text": "Are you free on Saturday? We can get lunch near the park. Noon is a good time. Text me if that works.",
+      "keywords": [
+        {
+          "word": "free",
+          "respelling": "FREE",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "Saturday",
+          "respelling": "SA-ter-day",
+          "tip": "The middle T can soften."
+        },
+        {
+          "word": "time",
+          "respelling": "TIME",
+          "tip": "Start with a light puff."
+        }
+      ]
+    },
+    {
+      "id": "b-home-1",
+      "level": "Basic",
+      "category": "Home & Family",
+      "title": "A calm morning",
+      "sentences": [
+        "I wake up and open the window.",
+        "I make coffee and toast.",
+        "My family sits down for a few minutes.",
+        "Then I get ready to leave."
+      ],
+      "text": "I wake up and open the window. I make coffee and toast. My family sits down for a few minutes. Then I get ready to leave.",
+      "keywords": [
+        {
+          "word": "coffee",
+          "respelling": "KAW-fee",
+          "tip": "Puff the K and keep the ending clear."
+        },
+        {
+          "word": "family",
+          "respelling": "FAM-lee",
+          "tip": "Stress the first part."
+        },
+        {
+          "word": "ready",
+          "respelling": "REH-dee",
+          "tip": "Curl the R."
+        }
+      ]
+    },
+    {
+      "id": "b-home-2",
+      "level": "Basic",
+      "category": "Home & Family",
+      "title": "Calling home",
+      "sentences": [
+        "I call my dad in the evening.",
+        "I ask how he is feeling.",
+        "I tell him about my day.",
+        "We say good night."
+      ],
+      "text": "I call my dad in the evening. I ask how he is feeling. I tell him about my day. We say good night.",
+      "keywords": [
+        {
+          "word": "call",
+          "respelling": "KAWL",
+          "tip": "Puff the K."
+        },
+        {
+          "word": "evening",
+          "respelling": "EEV-ning",
+          "tip": "Keep the V clear."
+        },
+        {
+          "word": "night",
+          "respelling": "NIGHT",
+          "tip": "Finish with a soft T."
+        }
+      ]
+    },
+    {
+      "id": "b-life-1",
+      "level": "Basic",
+      "category": "Everyday Life",
+      "title": "Ordering lunch",
+      "sentences": [
+        "I walk into a small cafe.",
+        "I order a bowl and water.",
+        "The server brings the food.",
+        "I say thank you and eat."
+      ],
+      "text": "I walk into a small cafe. I order a bowl and water. The server brings the food. I say thank you and eat.",
+      "keywords": [
+        {
+          "word": "order",
+          "respelling": "OR-der",
+          "tip": "Curl both R sounds."
+        },
+        {
+          "word": "water",
+          "respelling": "WAW-der",
+          "tip": "Tap the middle T. It sounds like a soft D."
+        },
+        {
+          "word": "thank",
+          "respelling": "THANK",
+          "tip": "Put the tongue between the teeth."
+        }
+      ]
+    },
+    {
+      "id": "b-life-2",
+      "level": "Basic",
+      "category": "Everyday Life",
+      "title": "A quick errand",
+      "sentences": [
+        "I need a new notebook.",
+        "I ask the clerk for the price.",
+        "I pay with my card.",
+        "Then I walk home."
+      ],
+      "text": "I need a new notebook. I ask the clerk for the price. I pay with my card. Then I walk home.",
+      "keywords": [
+        {
+          "word": "price",
+          "respelling": "PRICE",
+          "tip": "Puff the P and curl the R."
+        },
+        {
+          "word": "card",
+          "respelling": "CARD",
+          "tip": "Puff the K and keep the R."
+        },
+        {
+          "word": "walk",
+          "respelling": "WAWK",
+          "tip": "Round the lips for W."
+        }
+      ]
+    },
+    {
+      "id": "b-story-1",
+      "level": "Basic",
+      "category": "Storytelling",
+      "title": "A small win",
+      "sentences": [
+        "Yesterday I finished a hard task.",
+        "I felt tired, but I kept going.",
+        "My teammate checked the work.",
+        "She said it looked good."
+      ],
+      "text": "Yesterday I finished a hard task. I felt tired, but I kept going. My teammate checked the work. She said it looked good.",
+      "keywords": [
+        {
+          "word": "yesterday",
+          "respelling": "YES-ter-day",
+          "tip": "The middle T can soften."
+        },
+        {
+          "word": "hard",
+          "respelling": "HARD",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "checked",
+          "respelling": "CHEKT",
+          "tip": "Keep the ending short."
+        }
+      ]
+    },
+    {
+      "id": "b-story-2",
+      "level": "Basic",
+      "category": "Storytelling",
+      "title": "A rainy afternoon",
+      "sentences": [
+        "It started to rain after lunch.",
+        "I did not have an umbrella.",
+        "I waited under a store roof.",
+        "Then I walked home slowly."
+      ],
+      "text": "It started to rain after lunch. I did not have an umbrella. I waited under a store roof. Then I walked home slowly.",
+      "keywords": [
+        {
+          "word": "rain",
+          "respelling": "RAYN",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "umbrella",
+          "respelling": "um-BREH-luh",
+          "tip": "Stress the middle part."
+        },
+        {
+          "word": "slowly",
+          "respelling": "SLOH-lee",
+          "tip": "Start with a clean S."
+        }
+      ]
+    },
+    {
+      "id": "b-present-1",
+      "level": "Basic",
+      "category": "Presentations & Executive Speaking",
+      "title": "A short intro",
+      "sentences": [
+        "Hello, my name is Sanwal.",
+        "Today I will share one update.",
+        "The work is on track.",
+        "I can answer questions at the end."
+      ],
+      "text": "Hello, my name is Sanwal. Today I will share one update. The work is on track. I can answer questions at the end.",
+      "keywords": [
+        {
+          "word": "share",
+          "respelling": "SHAIR",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "track",
+          "respelling": "TRAK",
+          "tip": "Do not add a vowel in the TR cluster."
+        },
+        {
+          "word": "questions",
+          "respelling": "KWES-chunz",
+          "tip": "Puff the KW start."
+        }
+      ]
+    },
+    {
+      "id": "b-present-2",
+      "level": "Basic",
+      "category": "Presentations & Executive Speaking",
+      "title": "Three clear points",
+      "sentences": [
+        "I have three points today.",
+        "First, the page is ready.",
+        "Second, the test is done.",
+        "Third, we can show it tomorrow."
+      ],
+      "text": "I have three points today. First, the page is ready. Second, the test is done. Third, we can show it tomorrow.",
+      "keywords": [
+        {
+          "word": "three",
+          "respelling": "THREE",
+          "tip": "Put the tongue between the teeth."
+        },
+        {
+          "word": "ready",
+          "respelling": "REH-dee",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "tomorrow",
+          "respelling": "tuh-MAH-roh",
+          "tip": "Stress the middle and curl the final R."
+        }
+      ]
+    },
+    {
+      "id": "i-office-1",
+      "level": "Intermediate",
+      "category": "Office & US Clients",
+      "title": "A standup update",
+      "sentences": [
+        "Yesterday I finished the login form and fixed two small bugs.",
+        "Today I'm testing the new filter on mobile.",
+        "I don't need help yet, but I'll ask if the data looks wrong.",
+        "The task should be ready for review by Thursday.",
+        "I'll post a short note in the team channel after standup."
+      ],
+      "text": "Yesterday I finished the login form and fixed two small bugs. Today I'm testing the new filter on mobile. I don't need help yet, but I'll ask if the data looks wrong. The task should be ready for review by Thursday. I'll post a short note in the team channel after standup.",
+      "keywords": [
+        {
+          "word": "finished",
+          "respelling": "FIH-nisht",
+          "tip": "Keep the ending soft."
+        },
+        {
+          "word": "testing",
+          "respelling": "TES-ting",
+          "tip": "Start with a clean T."
+        },
+        {
+          "word": "Thursday",
+          "respelling": "THERZ-day",
+          "tip": "TH first, then a curled R."
+        },
+        {
+          "word": "review",
+          "respelling": "rih-VYOO",
+          "tip": "Curl the R and keep V on the lip."
+        }
+      ]
+    },
+    {
+      "id": "i-office-2",
+      "level": "Intermediate",
+      "category": "Office & US Clients",
+      "title": "A calm client note",
+      "sentences": [
+        "Thanks for the quick call this morning.",
+        "I checked the checkout page, and the error is gone.",
+        "Please try it once on your side and tell me what you see.",
+        "If anything still looks off, I'll jump back in right away.",
+        "I appreciate your patience while we cleaned this up."
+      ],
+      "text": "Thanks for the quick call this morning. I checked the checkout page, and the error is gone. Please try it once on your side and tell me what you see. If anything still looks off, I'll jump back in right away. I appreciate your patience while we cleaned this up.",
+      "keywords": [
+        {
+          "word": "checked",
+          "respelling": "CHEKT",
+          "tip": "Keep the ending short."
+        },
+        {
+          "word": "error",
+          "respelling": "AIR-er",
+          "tip": "Curl both R sounds."
+        },
+        {
+          "word": "right",
+          "respelling": "RIGHT",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "patience",
+          "respelling": "PAY-shuns",
+          "tip": "Stress the first part."
+        }
+      ]
+    },
+    {
+      "id": "i-friends-1",
+      "level": "Intermediate",
+      "category": "Friend Circle",
+      "title": "Catching up after work",
+      "sentences": [
+        "It's been a busy couple of weeks, but I'm glad we finally met up.",
+        "Work has been steady, and I started a new project on Monday.",
+        "On the weekend I cooked dinner and watched a movie at home.",
+        "I'd like to hear what you've been up to lately.",
+        "Maybe we can grab coffee again next week."
+      ],
+      "text": "It's been a busy couple of weeks, but I'm glad we finally met up. Work has been steady, and I started a new project on Monday. On the weekend I cooked dinner and watched a movie at home. I'd like to hear what you've been up to lately. Maybe we can grab coffee again next week.",
+      "keywords": [
+        {
+          "word": "finally",
+          "respelling": "FY-nuh-lee",
+          "tip": "Stress the first part."
+        },
+        {
+          "word": "started",
+          "respelling": "STAR-tid",
+          "tip": "Curl the R. The middle T can soften."
+        },
+        {
+          "word": "lately",
+          "respelling": "LAYT-lee",
+          "tip": "Keep the T clear."
+        },
+        {
+          "word": "coffee",
+          "respelling": "KAW-fee",
+          "tip": "Puff the K."
+        }
+      ]
+    },
+    {
+      "id": "i-friends-2",
+      "level": "Intermediate",
+      "category": "Friend Circle",
+      "title": "Weekend plans",
+      "sentences": [
+        "Are you free Saturday afternoon?",
+        "I was thinking we could walk by the river and get lunch.",
+        "There's a small cafe on Third Street that I like.",
+        "If the weather turns bad, we can just meet indoors.",
+        "Let me know what time works for you."
+      ],
+      "text": "Are you free Saturday afternoon? I was thinking we could walk by the river and get lunch. There's a small cafe on Third Street that I like. If the weather turns bad, we can just meet indoors. Let me know what time works for you.",
+      "keywords": [
+        {
+          "word": "thinking",
+          "respelling": "THING-king",
+          "tip": "TH first, then a clean K."
+        },
+        {
+          "word": "river",
+          "respelling": "RIH-ver",
+          "tip": "Curl the R and keep V on the lip."
+        },
+        {
+          "word": "weather",
+          "respelling": "WEH-ther",
+          "tip": "Round the lips for W, then TH."
+        },
+        {
+          "word": "indoors",
+          "respelling": "in-DORZ",
+          "tip": "Curl the R."
+        }
+      ]
+    },
+    {
+      "id": "i-home-1",
+      "level": "Intermediate",
+      "category": "Home & Family",
+      "title": "Sharing the chores",
+      "sentences": [
+        "Tonight we need to finish the dishes, the laundry, and the trash.",
+        "I can start the laundry now and fold it after dinner.",
+        "If you take the dishes and the trash, we'll both finish faster.",
+        "After that, we can sit down and relax for a bit.",
+        "Thanks for splitting the work with me."
+      ],
+      "text": "Tonight we need to finish the dishes, the laundry, and the trash. I can start the laundry now and fold it after dinner. If you take the dishes and the trash, we'll both finish faster. After that, we can sit down and relax for a bit. Thanks for splitting the work with me.",
+      "keywords": [
+        {
+          "word": "laundry",
+          "respelling": "LAWN-dree",
+          "tip": "Curl the R at the end."
+        },
+        {
+          "word": "after",
+          "respelling": "AF-ter",
+          "tip": "Keep the R audible."
+        },
+        {
+          "word": "faster",
+          "respelling": "FAS-ter",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "splitting",
+          "respelling": "SPLIT-ing",
+          "tip": "Start with a clean S cluster."
+        }
+      ]
+    },
+    {
+      "id": "i-home-2",
+      "level": "Intermediate",
+      "category": "Home & Family",
+      "title": "Planning a short visit",
+      "sentences": [
+        "My cousins want to visit next month.",
+        "I told them they can stay with us for two nights.",
+        "We'll cook dinner on the first night and take a walk downtown.",
+        "I need to check the guest room and buy a few extra towels.",
+        "It'll be busy, but I'm looking forward to seeing them."
+      ],
+      "text": "My cousins want to visit next month. I told them they can stay with us for two nights. We'll cook dinner on the first night and take a walk downtown. I need to check the guest room and buy a few extra towels. It'll be busy, but I'm looking forward to seeing them.",
+      "keywords": [
+        {
+          "word": "visit",
+          "respelling": "VIH-zit",
+          "tip": "Keep V on the lip."
+        },
+        {
+          "word": "first",
+          "respelling": "FIRST",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "downtown",
+          "respelling": "DOWN-town",
+          "tip": "Stress the first part."
+        },
+        {
+          "word": "forward",
+          "respelling": "FOR-werd",
+          "tip": "Curl both R sounds."
+        }
+      ]
+    },
+    {
+      "id": "i-life-1",
+      "level": "Intermediate",
+      "category": "Everyday Life",
+      "title": "Fixing a wrong order",
+      "sentences": [
+        "I ordered a veggie wrap, but the server brought a turkey sandwich.",
+        "I stayed calm and said, \"Excuse me, I think this is the wrong order.\"",
+        "The server apologized and fixed it right away.",
+        "I thanked them and waited a few more minutes.",
+        "The wrap came out hot, and the rest of the meal was fine."
+      ],
+      "text": "I ordered a veggie wrap, but the server brought a turkey sandwich. I stayed calm and said, \"Excuse me, I think this is the wrong order.\" The server apologized and fixed it right away. I thanked them and waited a few more minutes. The wrap came out hot, and the rest of the meal was fine.",
+      "keywords": [
+        {
+          "word": "ordered",
+          "respelling": "OR-derd",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "wrong",
+          "respelling": "RAWNG",
+          "tip": "Curl the R. Do not add a W sound."
+        },
+        {
+          "word": "right",
+          "respelling": "RIGHT",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "minutes",
+          "respelling": "MIH-nits",
+          "tip": "Keep the ending light."
+        }
+      ]
+    },
+    {
+      "id": "i-life-2",
+      "level": "Intermediate",
+      "category": "Everyday Life",
+      "title": "Returning a jacket",
+      "sentences": [
+        "I bought a jacket last week, but the zipper broke after two days.",
+        "I took it back to the store with the receipt.",
+        "The clerk checked the item and offered a refund to my card.",
+        "I asked how long the refund would take.",
+        "They said it usually takes three to five business days."
+      ],
+      "text": "I bought a jacket last week, but the zipper broke after two days. I took it back to the store with the receipt. The clerk checked the item and offered a refund to my card. I asked how long the refund would take. They said it usually takes three to five business days.",
+      "keywords": [
+        {
+          "word": "zipper",
+          "respelling": "ZIH-per",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "receipt",
+          "respelling": "rih-SEET",
+          "tip": "The P is silent. Stress the second part."
+        },
+        {
+          "word": "refund",
+          "respelling": "REE-fund",
+          "tip": "Stress the first part."
+        },
+        {
+          "word": "three",
+          "respelling": "THREE",
+          "tip": "Put the tongue between the teeth."
+        }
+      ]
+    },
+    {
+      "id": "i-story-1",
+      "level": "Intermediate",
+      "category": "Storytelling",
+      "title": "The first client demo",
+      "sentences": [
+        "Last spring I gave my first demo to a US client.",
+        "I was nervous, so I practiced the opening out loud.",
+        "When the call started, I shared my screen and spoke slowly.",
+        "The client asked two questions, and I answered both clearly.",
+        "After the call, I felt more confident about the next one."
+      ],
+      "text": "Last spring I gave my first demo to a US client. I was nervous, so I practiced the opening out loud. When the call started, I shared my screen and spoke slowly. The client asked two questions, and I answered both clearly. After the call, I felt more confident about the next one.",
+      "keywords": [
+        {
+          "word": "first",
+          "respelling": "FIRST",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "practiced",
+          "respelling": "PRAK-tist",
+          "tip": "Do not add a vowel in PR."
+        },
+        {
+          "word": "started",
+          "respelling": "STAR-tid",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "clearly",
+          "respelling": "KLEER-lee",
+          "tip": "Curl the R."
+        }
+      ]
+    },
+    {
+      "id": "i-story-2",
+      "level": "Intermediate",
+      "category": "Storytelling",
+      "title": "Getting lost downtown",
+      "sentences": [
+        "I took the wrong train and got off two stops too early.",
+        "I asked a woman near the station how to get back.",
+        "She told me to walk straight for three blocks and turn left.",
+        "I found the right street and arrived only ten minutes late.",
+        "Now I check the map before I leave the house."
+      ],
+      "text": "I took the wrong train and got off two stops too early. I asked a woman near the station how to get back. She told me to walk straight for three blocks and turn left. I found the right street and arrived only ten minutes late. Now I check the map before I leave the house.",
+      "keywords": [
+        {
+          "word": "wrong",
+          "respelling": "RAWNG",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "early",
+          "respelling": "ER-lee",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "straight",
+          "respelling": "STRAYT",
+          "tip": "Clean S cluster, then R."
+        },
+        {
+          "word": "arrived",
+          "respelling": "uh-RIVED",
+          "tip": "Stress the second part and curl the R."
+        }
+      ]
+    },
+    {
+      "id": "i-present-1",
+      "level": "Intermediate",
+      "category": "Presentations & Executive Speaking",
+      "title": "Opening a short update",
+      "sentences": [
+        "Good morning, everyone. Thanks for joining on short notice.",
+        "I'll keep this update brief and leave time for questions.",
+        "First, the mobile fix is live, and early feedback looks good.",
+        "Second, we're still checking one report that loads slowly.",
+        "I'll share the final numbers tomorrow afternoon."
+      ],
+      "text": "Good morning, everyone. Thanks for joining on short notice. I'll keep this update brief and leave time for questions. First, the mobile fix is live, and early feedback looks good. Second, we're still checking one report that loads slowly. I'll share the final numbers tomorrow afternoon.",
+      "keywords": [
+        {
+          "word": "morning",
+          "respelling": "MOR-ning",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "brief",
+          "respelling": "BREEF",
+          "tip": "Keep the R inside the cluster."
+        },
+        {
+          "word": "early",
+          "respelling": "ER-lee",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "tomorrow",
+          "respelling": "tuh-MAH-roh",
+          "tip": "Stress the middle."
+        }
+      ]
+    },
+    {
+      "id": "i-present-2",
+      "level": "Intermediate",
+      "category": "Presentations & Executive Speaking",
+      "title": "Explaining one result",
+      "sentences": [
+        "The chart shows a clear rise after the new page went live.",
+        "Most of the gain came from returning customers.",
+        "We still need to watch the drop-off on mobile.",
+        "My recommendation is to keep the page and test one smaller change.",
+        "I'm happy to walk through the numbers after this meeting."
+      ],
+      "text": "The chart shows a clear rise after the new page went live. Most of the gain came from returning customers. We still need to watch the drop-off on mobile. My recommendation is to keep the page and test one smaller change. I'm happy to walk through the numbers after this meeting.",
+      "keywords": [
+        {
+          "word": "chart",
+          "respelling": "CHART",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "returning",
+          "respelling": "rih-TER-ning",
+          "tip": "Curl the R and tap the T."
+        },
+        {
+          "word": "recommendation",
+          "respelling": "reh-kuh-men-DAY-shun",
+          "tip": "Stress DAY."
+        },
+        {
+          "word": "numbers",
+          "respelling": "NUM-berz",
+          "tip": "Curl the R."
+        }
+      ]
+    },
+    {
+      "id": "a-office-1",
+      "level": "Advanced",
+      "category": "Office & US Clients",
+      "title": "A status note with a risk",
+      "sentences": [
+        "The dashboard charts are finished, and I'm polishing the filters this afternoon.",
+        "We're still on track for Thursday, unless the data feed slips again.",
+        "I'll know more by three, and I'll post a clear update either way.",
+        "If the feed is late, I can still send a partial build for review.",
+        "Please tell me if the client needs the full export before Friday.",
+        "I'd rather flag the risk early than surprise the team at the end."
+      ],
+      "text": "The dashboard charts are finished, and I'm polishing the filters this afternoon. We're still on track for Thursday, unless the data feed slips again. I'll know more by three, and I'll post a clear update either way. If the feed is late, I can still send a partial build for review. Please tell me if the client needs the full export before Friday. I'd rather flag the risk early than surprise the team at the end.",
+      "keywords": [
+        {
+          "word": "polishing",
+          "respelling": "PAH-lih-shing",
+          "tip": "Stress the first part."
+        },
+        {
+          "word": "Thursday",
+          "respelling": "THERZ-day",
+          "tip": "TH, then a curled R."
+        },
+        {
+          "word": "partial",
+          "respelling": "PAR-shul",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "rather",
+          "respelling": "RA-ther",
+          "tip": "Curl the R, then TH. The middle can soften."
+        }
+      ]
+    },
+    {
+      "id": "a-office-2",
+      "level": "Advanced",
+      "category": "Office & US Clients",
+      "title": "Explaining a delay",
+      "sentences": [
+        "I need to flag a one-day delay on the export tool.",
+        "The test data arrived late, so I couldn't finish the last checks.",
+        "I can send a partial build this afternoon so review can start.",
+        "The remaining checks should be done by tomorrow at noon.",
+        "I'll message the team as soon as the full build is ready.",
+        "Thanks for the flexibility while we close this out."
+      ],
+      "text": "I need to flag a one-day delay on the export tool. The test data arrived late, so I couldn't finish the last checks. I can send a partial build this afternoon so review can start. The remaining checks should be done by tomorrow at noon. I'll message the team as soon as the full build is ready. Thanks for the flexibility while we close this out.",
+      "keywords": [
+        {
+          "word": "delay",
+          "respelling": "dih-LAY",
+          "tip": "Stress the second part."
+        },
+        {
+          "word": "arrived",
+          "respelling": "uh-RIVED",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "couldn't",
+          "respelling": "KUUD-nt",
+          "tip": "Keep the final T soft."
+        },
+        {
+          "word": "flexibility",
+          "respelling": "flek-suh-BIH-luh-tee",
+          "tip": "Stress BIH."
+        }
+      ]
+    },
+    {
+      "id": "a-friends-1",
+      "level": "Advanced",
+      "category": "Friend Circle",
+      "title": "An honest catch-up",
+      "sentences": [
+        "I've been meaning to call you, but the last few weeks got away from me.",
+        "Work picked up, and I didn't want to rush a short conversation.",
+        "I'm in a better place now, and I'd really like to hear how you're doing.",
+        "If you're free this weekend, we could grab coffee and catch up properly.",
+        "No pressure if the timing is tight. I just wanted to reach out."
+      ],
+      "text": "I've been meaning to call you, but the last few weeks got away from me. Work picked up, and I didn't want to rush a short conversation. I'm in a better place now, and I'd really like to hear how you're doing. If you're free this weekend, we could grab coffee and catch up properly. No pressure if the timing is tight. I just wanted to reach out.",
+      "keywords": [
+        {
+          "word": "meaning",
+          "respelling": "MEE-ning",
+          "tip": "Keep the ending light."
+        },
+        {
+          "word": "better",
+          "respelling": "BEH-der",
+          "tip": "Tap the middle T."
+        },
+        {
+          "word": "really",
+          "respelling": "REE-lee",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "properly",
+          "respelling": "PRAH-per-lee",
+          "tip": "Curl both R sounds."
+        }
+      ]
+    },
+    {
+      "id": "a-friends-2",
+      "level": "Advanced",
+      "category": "Friend Circle",
+      "title": "Congratulating a friend",
+      "sentences": [
+        "I heard you got the new role, and I wanted to say congratulations.",
+        "You put in a lot of steady work, and it shows.",
+        "Starting a new job can feel exciting and a little nerve-racking at the same time.",
+        "If you want to talk through the first week, I'm around.",
+        "Either way, let's celebrate when you have a free evening."
+      ],
+      "text": "I heard you got the new role, and I wanted to say congratulations. You put in a lot of steady work, and it shows. Starting a new job can feel exciting and a little nerve-racking at the same time. If you want to talk through the first week, I'm around. Either way, let's celebrate when you have a free evening.",
+      "keywords": [
+        {
+          "word": "congratulations",
+          "respelling": "kun-gra-chuh-LAY-shunz",
+          "tip": "Stress LAY."
+        },
+        {
+          "word": "steady",
+          "respelling": "STEH-dee",
+          "tip": "Clean S cluster."
+        },
+        {
+          "word": "little",
+          "respelling": "LIH-dul",
+          "tip": "Tap the middle T."
+        },
+        {
+          "word": "celebrate",
+          "respelling": "SEH-luh-brayt",
+          "tip": "Stress the first part."
+        }
+      ]
+    },
+    {
+      "id": "a-home-1",
+      "level": "Advanced",
+      "category": "Home & Family",
+      "title": "A family trip plan",
+      "sentences": [
+        "If we leave Friday morning, we can reach the lake by noon.",
+        "The cabin is quieter than the hotel, and it has a small kitchen.",
+        "I'll check the price and the cancellation rules before we book.",
+        "You can pack the car Thursday night so Friday morning stays calm.",
+        "Let's decide tonight, because the better dates may not last.",
+        "Once it's booked, I'll send everyone the address and the check-in time."
+      ],
+      "text": "If we leave Friday morning, we can reach the lake by noon. The cabin is quieter than the hotel, and it has a small kitchen. I'll check the price and the cancellation rules before we book. You can pack the car Thursday night so Friday morning stays calm. Let's decide tonight, because the better dates may not last. Once it's booked, I'll send everyone the address and the check-in time.",
+      "keywords": [
+        {
+          "word": "quieter",
+          "respelling": "KWY-uh-ter",
+          "tip": "Curl the final R."
+        },
+        {
+          "word": "cancellation",
+          "respelling": "kan-suh-LAY-shun",
+          "tip": "Stress LAY."
+        },
+        {
+          "word": "Thursday",
+          "respelling": "THERZ-day",
+          "tip": "TH, then R."
+        },
+        {
+          "word": "better",
+          "respelling": "BEH-der",
+          "tip": "Tap the middle T."
+        }
+      ]
+    },
+    {
+      "id": "a-home-2",
+      "level": "Advanced",
+      "category": "Home & Family",
+      "title": "Welcoming guests well",
+      "sentences": [
+        "When friends come over, I like the first minute to feel easy.",
+        "I take their coats, offer a drink, and tell them to make themselves at home.",
+        "If dinner is still cooking, I put out a small snack so nobody waits hungry.",
+        "I also check that the guest has a clear place to sit and set down a bag.",
+        "A calm welcome makes the rest of the evening feel natural."
+      ],
+      "text": "When friends come over, I like the first minute to feel easy. I take their coats, offer a drink, and tell them to make themselves at home. If dinner is still cooking, I put out a small snack so nobody waits hungry. I also check that the guest has a clear place to sit and set down a bag. A calm welcome makes the rest of the evening feel natural.",
+      "keywords": [
+        {
+          "word": "minute",
+          "respelling": "MIH-nit",
+          "tip": "Keep the ending light."
+        },
+        {
+          "word": "themselves",
+          "respelling": "them-SELVZ",
+          "tip": "TH first, then stress SELVZ."
+        },
+        {
+          "word": "hungry",
+          "respelling": "HUNG-gree",
+          "tip": "Keep the NG clear."
+        },
+        {
+          "word": "natural",
+          "respelling": "NA-chuh-rul",
+          "tip": "Curl the final R."
+        }
+      ]
+    },
+    {
+      "id": "a-life-1",
+      "level": "Advanced",
+      "category": "Everyday Life",
+      "title": "A delayed flight",
+      "sentences": [
+        "My flight to Denver is delayed, and the new departure time is four forty.",
+        "I asked the agent whether I would still make my connection.",
+        "She said the connection is tight, but I can rebook if I want a later flight.",
+        "For now, I'll wait and watch the board near the gate.",
+        "If the time changes again, I'll ask for help before the line gets long."
+      ],
+      "text": "My flight to Denver is delayed, and the new departure time is four forty. I asked the agent whether I would still make my connection. She said the connection is tight, but I can rebook if I want a later flight. For now, I'll wait and watch the board near the gate. If the time changes again, I'll ask for help before the line gets long.",
+      "keywords": [
+        {
+          "word": "delayed",
+          "respelling": "dih-LAYD",
+          "tip": "Stress the second part."
+        },
+        {
+          "word": "departure",
+          "respelling": "dih-PAR-cher",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "later",
+          "respelling": "LAY-der",
+          "tip": "Tap the middle T."
+        },
+        {
+          "word": "rebook",
+          "respelling": "ree-BUUK",
+          "tip": "Stress the second part."
+        }
+      ]
+    },
+    {
+      "id": "a-life-2",
+      "level": "Advanced",
+      "category": "Everyday Life",
+      "title": "A careful pharmacy visit",
+      "sentences": [
+        "I picked up my prescription and asked how to take the medicine.",
+        "The pharmacist said to take it with a meal and drink plenty of water.",
+        "I repeated the directions out loud so I wouldn't mix them up later.",
+        "If I feel dizzy, I should call the office instead of waiting.",
+        "Clear questions at the counter make the rest of the week easier."
+      ],
+      "text": "I picked up my prescription and asked how to take the medicine. The pharmacist said to take it with a meal and drink plenty of water. I repeated the directions out loud so I wouldn't mix them up later. If I feel dizzy, I should call the office instead of waiting. Clear questions at the counter make the rest of the week easier.",
+      "keywords": [
+        {
+          "word": "prescription",
+          "respelling": "prih-SKRIP-shun",
+          "tip": "Stress SKRIP."
+        },
+        {
+          "word": "water",
+          "respelling": "WAW-der",
+          "tip": "Tap the middle T."
+        },
+        {
+          "word": "repeated",
+          "respelling": "rih-PEE-tid",
+          "tip": "The middle T can soften."
+        },
+        {
+          "word": "easier",
+          "respelling": "EE-zee-er",
+          "tip": "Curl the final R."
+        }
+      ]
+    },
+    {
+      "id": "a-story-1",
+      "level": "Advanced",
+      "category": "Storytelling",
+      "title": "Learning to slow down",
+      "sentences": [
+        "For a long time I spoke too fast whenever a call felt important.",
+        "People were polite, but I could tell they missed some of my words.",
+        "I started recording short updates and playing them back the same day.",
+        "The first recordings sounded rushed, especially around R sounds and flap T.",
+        "After a few weeks, I could hear the difference, and my calls felt calmer.",
+        "Slowing down did not make me sound less prepared. It made me sound clearer."
+      ],
+      "text": "For a long time I spoke too fast whenever a call felt important. People were polite, but I could tell they missed some of my words. I started recording short updates and playing them back the same day. The first recordings sounded rushed, especially around R sounds and flap T. After a few weeks, I could hear the difference, and my calls felt calmer. Slowing down did not make me sound less prepared. It made me sound clearer.",
+      "keywords": [
+        {
+          "word": "important",
+          "respelling": "im-POR-tnt",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "recording",
+          "respelling": "rih-KOR-ding",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "especially",
+          "respelling": "ih-SPEH-shuh-lee",
+          "tip": "Stress SPEH."
+        },
+        {
+          "word": "clearer",
+          "respelling": "KLEER-er",
+          "tip": "Curl both R sounds."
+        }
+      ]
+    },
+    {
+      "id": "a-story-2",
+      "level": "Advanced",
+      "category": "Storytelling",
+      "title": "The meeting that turned",
+      "sentences": [
+        "The meeting started badly because two people talked over each other.",
+        "I waited for a pause, then restated the goal in one sentence.",
+        "After that, the room got quieter, and we wrote the next step on the board.",
+        "We didn't solve everything, but we left with a shared plan.",
+        "Later I realized the useful part was not a perfect speech. It was a clear reset."
+      ],
+      "text": "The meeting started badly because two people talked over each other. I waited for a pause, then restated the goal in one sentence. After that, the room got quieter, and we wrote the next step on the board. We didn't solve everything, but we left with a shared plan. Later I realized the useful part was not a perfect speech. It was a clear reset.",
+      "keywords": [
+        {
+          "word": "started",
+          "respelling": "STAR-tid",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "restated",
+          "respelling": "ree-STAY-tid",
+          "tip": "The middle T can soften."
+        },
+        {
+          "word": "quieter",
+          "respelling": "KWY-uh-ter",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "realized",
+          "respelling": "REE-uh-lized",
+          "tip": "Stress the first part."
+        }
+      ]
+    },
+    {
+      "id": "a-present-1",
+      "level": "Advanced",
+      "category": "Presentations & Executive Speaking",
+      "title": "A client-ready update",
+      "sentences": [
+        "Thank you for the time today. I'll keep this update focused.",
+        "The checkout fix is live, and the error rate dropped after the release.",
+        "One report still loads slowly on older phones, and we're testing a smaller query.",
+        "If that test holds, we can ship the change before Friday.",
+        "I'll send the notes, the numbers, and the next decision point by end of day.",
+        "Please stop me if you want more detail on any of those items."
+      ],
+      "text": "Thank you for the time today. I'll keep this update focused. The checkout fix is live, and the error rate dropped after the release. One report still loads slowly on older phones, and we're testing a smaller query. If that test holds, we can ship the change before Friday. I'll send the notes, the numbers, and the next decision point by end of day. Please stop me if you want more detail on any of those items.",
+      "keywords": [
+        {
+          "word": "focused",
+          "respelling": "FOH-kust",
+          "tip": "Stress the first part."
+        },
+        {
+          "word": "error",
+          "respelling": "AIR-er",
+          "tip": "Curl both R sounds."
+        },
+        {
+          "word": "release",
+          "respelling": "rih-LEES",
+          "tip": "Stress the second part."
+        },
+        {
+          "word": "Friday",
+          "respelling": "FRY-day",
+          "tip": "Curl the R."
+        }
+      ]
+    },
+    {
+      "id": "a-present-2",
+      "level": "Advanced",
+      "category": "Presentations & Executive Speaking",
+      "title": "Recommending a next step",
+      "sentences": [
+        "Based on the last two weeks, I recommend we keep the current page.",
+        "The main gain came from returning customers, not from new traffic.",
+        "A full redesign would cost more time than the data currently supports.",
+        "Instead, we should test one smaller change and measure it for seven days.",
+        "If the result is flat, we can revisit the larger plan with better evidence."
+      ],
+      "text": "Based on the last two weeks, I recommend we keep the current page. The main gain came from returning customers, not from new traffic. A full redesign would cost more time than the data currently supports. Instead, we should test one smaller change and measure it for seven days. If the result is flat, we can revisit the larger plan with better evidence.",
+      "keywords": [
+        {
+          "word": "recommend",
+          "respelling": "reh-kuh-MEND",
+          "tip": "Stress the last part."
+        },
+        {
+          "word": "returning",
+          "respelling": "rih-TER-ning",
+          "tip": "Tap the T and curl the R."
+        },
+        {
+          "word": "currently",
+          "respelling": "KER-unt-lee",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "measure",
+          "respelling": "MEH-zher",
+          "tip": "Keep the middle soft."
+        },
+        {
+          "word": "evidence",
+          "respelling": "EH-vuh-duns",
+          "tip": "Stress the first part."
+        }
+      ]
+    },
+    {
+      "id": "p-office-1",
+      "level": "Pro",
+      "category": "Office & US Clients",
+      "title": "Leading a scope conversation",
+      "sentences": [
+        "I want to be direct about the new request, because it changes the current scope.",
+        "Adding a second language before launch would take about four extra days and a short review.",
+        "If we move the reports page to phase two, we can keep the original launch date.",
+        "That tradeoff protects the checkout work, which is the part customers feel first.",
+        "I'll send an updated plan this afternoon so you can approve the version you prefer.",
+        "Once we lock the scope, the team can start without guessing what comes next."
+      ],
+      "text": "I want to be direct about the new request, because it changes the current scope. Adding a second language before launch would take about four extra days and a short review. If we move the reports page to phase two, we can keep the original launch date. That tradeoff protects the checkout work, which is the part customers feel first. I'll send an updated plan this afternoon so you can approve the version you prefer. Once we lock the scope, the team can start without guessing what comes next.",
+      "keywords": [
+        {
+          "word": "direct",
+          "respelling": "duh-REKT",
+          "tip": "Stress the second part."
+        },
+        {
+          "word": "original",
+          "respelling": "uh-RIH-juh-nul",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "tradeoff",
+          "respelling": "TRAYD-awf",
+          "tip": "Do not add a vowel in TR."
+        },
+        {
+          "word": "prefer",
+          "respelling": "prih-FER",
+          "tip": "Stress the second part and curl the R."
+        }
+      ]
+    },
+    {
+      "id": "p-office-2",
+      "level": "Pro",
+      "category": "Office & US Clients",
+      "title": "Negotiating price and time",
+      "sentences": [
+        "I understand the estimate is higher than you planned, so let's look at the options.",
+        "We can trim the first phase if we keep the core checkout work intact.",
+        "That version would be eighteen thousand, with a launch in six weeks instead of five.",
+        "If you approve today, the team can start Monday and send a revised scope this afternoon.",
+        "I'd rather agree on a clear version now than rush a date we can't support.",
+        "Tell me which constraint matters more: the budget, or the original launch week."
+      ],
+      "text": "I understand the estimate is higher than you planned, so let's look at the options. We can trim the first phase if we keep the core checkout work intact. That version would be eighteen thousand, with a launch in six weeks instead of five. If you approve today, the team can start Monday and send a revised scope this afternoon. I'd rather agree on a clear version now than rush a date we can't support. Tell me which constraint matters more: the budget, or the original launch week.",
+      "keywords": [
+        {
+          "word": "higher",
+          "respelling": "HY-er",
+          "tip": "Curl the final R."
+        },
+        {
+          "word": "eighteen",
+          "respelling": "ay-TEEN",
+          "tip": "Stress the second part."
+        },
+        {
+          "word": "revised",
+          "respelling": "rih-VYZD",
+          "tip": "Keep V on the lip."
+        },
+        {
+          "word": "constraint",
+          "respelling": "kun-STRAYNT",
+          "tip": "Clean STR cluster."
+        },
+        {
+          "word": "budget",
+          "respelling": "BUH-jit",
+          "tip": "Stress the first part."
+        }
+      ]
+    },
+    {
+      "id": "p-friends-1",
+      "level": "Pro",
+      "category": "Friend Circle",
+      "title": "Repairing a missed plan",
+      "sentences": [
+        "I owe you a real apology for canceling at the last minute on Saturday.",
+        "I should have called earlier instead of sending a short text.",
+        "The day got away from me, but that doesn't make the late notice okay.",
+        "If you're still open to it, I'd like to make a new plan and keep it.",
+        "You can pick the time, and I'll work around it.",
+        "I value the friendship, and I want my actions to show that."
+      ],
+      "text": "I owe you a real apology for canceling at the last minute on Saturday. I should have called earlier instead of sending a short text. The day got away from me, but that doesn't make the late notice okay. If you're still open to it, I'd like to make a new plan and keep it. You can pick the time, and I'll work around it. I value the friendship, and I want my actions to show that.",
+      "keywords": [
+        {
+          "word": "apology",
+          "respelling": "uh-PAH-luh-jee",
+          "tip": "Stress PAH."
+        },
+        {
+          "word": "earlier",
+          "respelling": "ER-lee-er",
+          "tip": "Curl both R sounds."
+        },
+        {
+          "word": "doesn't",
+          "respelling": "DUH-znt",
+          "tip": "Keep the ending soft."
+        },
+        {
+          "word": "friendship",
+          "respelling": "FREND-ship",
+          "tip": "Curl the R."
+        }
+      ]
+    },
+    {
+      "id": "p-friends-2",
+      "level": "Pro",
+      "category": "Friend Circle",
+      "title": "Giving a friend honest advice",
+      "sentences": [
+        "You asked what I really think, so I'll be honest and kind at the same time.",
+        "The idea is strong, but the first version tries to do too much.",
+        "If you cut it down to one clear promise, people will understand it faster.",
+        "I'd test that smaller version with three friends before you build more.",
+        "You don't need a perfect launch. You need a version people can actually use.",
+        "Whatever you decide, I'm glad you asked before you spent another month on it."
+      ],
+      "text": "You asked what I really think, so I'll be honest and kind at the same time. The idea is strong, but the first version tries to do too much. If you cut it down to one clear promise, people will understand it faster. I'd test that smaller version with three friends before you build more. You don't need a perfect launch. You need a version people can actually use. Whatever you decide, I'm glad you asked before you spent another month on it.",
+      "keywords": [
+        {
+          "word": "really",
+          "respelling": "REE-lee",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "version",
+          "respelling": "VER-zhun",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "understand",
+          "respelling": "un-der-STAND",
+          "tip": "Curl the R and stress the last part."
+        },
+        {
+          "word": "actually",
+          "respelling": "AK-choo-uh-lee",
+          "tip": "Keep the ending light."
+        }
+      ]
+    },
+    {
+      "id": "p-home-1",
+      "level": "Pro",
+      "category": "Home & Family",
+      "title": "A calm family decision",
+      "sentences": [
+        "Before we book anything, I want us to agree on the budget and the dates.",
+        "A cabin gives us more room to cook, but the hotel is closer to town.",
+        "If we choose the cabin, we need to shop once and keep the evenings simple.",
+        "If we choose the hotel, we can walk to dinner and skip the extra planning.",
+        "I'd like each person to name one priority, and then we can decide together.",
+        "The goal is a trip that feels restful, not a trip we have to recover from."
+      ],
+      "text": "Before we book anything, I want us to agree on the budget and the dates. A cabin gives us more room to cook, but the hotel is closer to town. If we choose the cabin, we need to shop once and keep the evenings simple. If we choose the hotel, we can walk to dinner and skip the extra planning. I'd like each person to name one priority, and then we can decide together. The goal is a trip that feels restful, not a trip we have to recover from.",
+      "keywords": [
+        {
+          "word": "budget",
+          "respelling": "BUH-jit",
+          "tip": "Stress the first part."
+        },
+        {
+          "word": "closer",
+          "respelling": "KLOH-ser",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "priority",
+          "respelling": "pry-OR-uh-tee",
+          "tip": "Stress OR and curl the R."
+        },
+        {
+          "word": "recover",
+          "respelling": "rih-KUH-ver",
+          "tip": "Curl the R and keep V on the lip."
+        }
+      ]
+    },
+    {
+      "id": "p-home-2",
+      "level": "Pro",
+      "category": "Home & Family",
+      "title": "Talking through a hard week",
+      "sentences": [
+        "This week was heavier than usual, and I don't want to pretend it was fine.",
+        "I fell behind on two tasks, and I brought that stress home with me.",
+        "What would help is a quiet evening and a clear plan for tomorrow morning.",
+        "I can take the early chores so you don't have to carry the whole start of the day.",
+        "If I get overloaded again, I'll say so sooner instead of going silent.",
+        "Thanks for listening without trying to fix everything in one conversation."
+      ],
+      "text": "This week was heavier than usual, and I don't want to pretend it was fine. I fell behind on two tasks, and I brought that stress home with me. What would help is a quiet evening and a clear plan for tomorrow morning. I can take the early chores so you don't have to carry the whole start of the day. If I get overloaded again, I'll say so sooner instead of going silent. Thanks for listening without trying to fix everything in one conversation.",
+      "keywords": [
+        {
+          "word": "heavier",
+          "respelling": "HEH-vee-er",
+          "tip": "Curl the final R."
+        },
+        {
+          "word": "pretend",
+          "respelling": "prih-TEND",
+          "tip": "Stress the second part."
+        },
+        {
+          "word": "tomorrow",
+          "respelling": "tuh-MAH-roh",
+          "tip": "Stress the middle."
+        },
+        {
+          "word": "overloaded",
+          "respelling": "oh-ver-LOH-did",
+          "tip": "Stress LOH."
+        }
+      ]
+    },
+    {
+      "id": "p-life-1",
+      "level": "Pro",
+      "category": "Everyday Life",
+      "title": "Handling a service problem",
+      "sentences": [
+        "I called the clinic because the appointment reminder never arrived.",
+        "The first person I reached couldn't see the booking, so I asked for a supervisor.",
+        "I stayed polite, repeated the date, and asked what they could confirm right then.",
+        "They found the record, kept the original time, and sent a new reminder.",
+        "The useful habit was staying calm and asking for the next clear step.",
+        "I wrote the confirmation number down before I hung up."
+      ],
+      "text": "I called the clinic because the appointment reminder never arrived. The first person I reached couldn't see the booking, so I asked for a supervisor. I stayed polite, repeated the date, and asked what they could confirm right then. They found the record, kept the original time, and sent a new reminder. The useful habit was staying calm and asking for the next clear step. I wrote the confirmation number down before I hung up.",
+      "keywords": [
+        {
+          "word": "reminder",
+          "respelling": "rih-MINE-der",
+          "tip": "Curl the final R."
+        },
+        {
+          "word": "supervisor",
+          "respelling": "SOO-per-vy-zer",
+          "tip": "Stress the first part."
+        },
+        {
+          "word": "confirm",
+          "respelling": "kun-FERM",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "original",
+          "respelling": "uh-RIH-juh-nul",
+          "tip": "Curl the R."
+        }
+      ]
+    },
+    {
+      "id": "p-life-2",
+      "level": "Pro",
+      "category": "Everyday Life",
+      "title": "Making a careful purchase",
+      "sentences": [
+        "Before I buy the laptop, I want to compare the return window and the warranty.",
+        "The cheaper model looks fine, but the keyboard feels cramped for long workdays.",
+        "I'd rather pay a little more for a machine I can use comfortably for three years.",
+        "I asked the clerk whether the sale price includes the protection plan.",
+        "She said it doesn't, so I need to decide if the extra coverage is worth it.",
+        "I'll sleep on it tonight and come back tomorrow if the numbers still make sense."
+      ],
+      "text": "Before I buy the laptop, I want to compare the return window and the warranty. The cheaper model looks fine, but the keyboard feels cramped for long workdays. I'd rather pay a little more for a machine I can use comfortably for three years. I asked the clerk whether the sale price includes the protection plan. She said it doesn't, so I need to decide if the extra coverage is worth it. I'll sleep on it tonight and come back tomorrow if the numbers still make sense.",
+      "keywords": [
+        {
+          "word": "warranty",
+          "respelling": "WOR-un-tee",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "cheaper",
+          "respelling": "CHEE-per",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "comfortably",
+          "respelling": "KUMF-ter-blee",
+          "tip": "The middle can soften."
+        },
+        {
+          "word": "coverage",
+          "respelling": "KUH-vuh-rij",
+          "tip": "Keep V on the lip."
+        },
+        {
+          "word": "tomorrow",
+          "respelling": "tuh-MAH-roh",
+          "tip": "Stress the middle."
+        }
+      ]
+    },
+    {
+      "id": "p-story-1",
+      "level": "Pro",
+      "category": "Storytelling",
+      "title": "From rushed calls to clear ones",
+      "sentences": [
+        "A year ago, my client calls sounded rushed, even when I knew the material.",
+        "I would jump into the details before the other person knew the point.",
+        "A mentor told me to open with one sentence, then pause.",
+        "That pause felt long at first, but it gave the client room to follow me.",
+        "I also started marking the loud words in my notes: goal, risk, next step.",
+        "Now the same updates sound calmer, and people ask fewer repeat questions.",
+        "The change was not a new personality. It was a clearer rhythm."
+      ],
+      "text": "A year ago, my client calls sounded rushed, even when I knew the material. I would jump into the details before the other person knew the point. A mentor told me to open with one sentence, then pause. That pause felt long at first, but it gave the client room to follow me. I also started marking the loud words in my notes: goal, risk, next step. Now the same updates sound calmer, and people ask fewer repeat questions. The change was not a new personality. It was a clearer rhythm.",
+      "keywords": [
+        {
+          "word": "material",
+          "respelling": "muh-TEER-ee-ul",
+          "tip": "Stress TEER."
+        },
+        {
+          "word": "mentor",
+          "respelling": "MEN-tor",
+          "tip": "Curl the final R."
+        },
+        {
+          "word": "pause",
+          "respelling": "PAWZ",
+          "tip": "Open the vowel and keep the ending soft."
+        },
+        {
+          "word": "rhythm",
+          "respelling": "RIH-thum",
+          "tip": "Curl the R, then TH."
+        },
+        {
+          "word": "clearer",
+          "respelling": "KLEER-er",
+          "tip": "Curl both R sounds."
+        }
+      ]
+    },
+    {
+      "id": "p-story-2",
+      "level": "Pro",
+      "category": "Storytelling",
+      "title": "The day the demo failed",
+      "sentences": [
+        "Halfway through the demo, the page went blank and the room got quiet.",
+        "My first instinct was to apologize too many times and rush to the next slide.",
+        "Instead, I said what happened, gave a time, and offered a short backup plan.",
+        "The client appreciated the calm more than a perfect recovery.",
+        "We finished on a recorded walkthrough later that afternoon.",
+        "That day taught me that trust comes from a steady voice when the plan breaks."
+      ],
+      "text": "Halfway through the demo, the page went blank and the room got quiet. My first instinct was to apologize too many times and rush to the next slide. Instead, I said what happened, gave a time, and offered a short backup plan. The client appreciated the calm more than a perfect recovery. We finished on a recorded walkthrough later that afternoon. That day taught me that trust comes from a steady voice when the plan breaks.",
+      "keywords": [
+        {
+          "word": "Halfway",
+          "respelling": "HAF-way",
+          "tip": "Stress the first part."
+        },
+        {
+          "word": "instinct",
+          "respelling": "IN-stingkt",
+          "tip": "Keep the ending tight."
+        },
+        {
+          "word": "apologize",
+          "respelling": "uh-PAH-luh-jize",
+          "tip": "Stress PAH."
+        },
+        {
+          "word": "recovery",
+          "respelling": "rih-KUH-vuh-ree",
+          "tip": "Stress KUH."
+        },
+        {
+          "word": "steady",
+          "respelling": "STEH-dee",
+          "tip": "Clean S cluster."
+        }
+      ]
+    },
+    {
+      "id": "p-present-1",
+      "level": "Pro",
+      "category": "Presentations & Executive Speaking",
+      "title": "An executive opening",
+      "sentences": [
+        "I'll start with the decision we need today, then I'll give the evidence behind it.",
+        "The recommendation is to keep the current checkout and delay the larger redesign.",
+        "Returning customers drove most of the recent gain, and the data does not yet support a rebuild.",
+        "A smaller test can run for seven days without putting the launch date at risk.",
+        "If the result is flat, we will come back with a revised plan and a clearer cost.",
+        "I'm asking for approval to run that test, not for approval to expand the scope.",
+        "I'll stop here and take questions on risk, timing, or measurement."
+      ],
+      "text": "I'll start with the decision we need today, then I'll give the evidence behind it. The recommendation is to keep the current checkout and delay the larger redesign. Returning customers drove most of the recent gain, and the data does not yet support a rebuild. A smaller test can run for seven days without putting the launch date at risk. If the result is flat, we will come back with a revised plan and a clearer cost. I'm asking for approval to run that test, not for approval to expand the scope. I'll stop here and take questions on risk, timing, or measurement.",
+      "keywords": [
+        {
+          "word": "decision",
+          "respelling": "dih-SIH-zhun",
+          "tip": "Stress SIH."
+        },
+        {
+          "word": "evidence",
+          "respelling": "EH-vuh-duns",
+          "tip": "Stress the first part."
+        },
+        {
+          "word": "recommendation",
+          "respelling": "reh-kuh-men-DAY-shun",
+          "tip": "Stress DAY."
+        },
+        {
+          "word": "measurement",
+          "respelling": "MEH-zher-munt",
+          "tip": "Keep the middle soft."
+        },
+        {
+          "word": "approval",
+          "respelling": "uh-PROO-vul",
+          "tip": "Stress PROO."
+        }
+      ]
+    },
+    {
+      "id": "p-present-2",
+      "level": "Pro",
+      "category": "Presentations & Executive Speaking",
+      "title": "Closing a negotiation",
+      "sentences": [
+        "We've covered the scope, the price, and the date, so let me close with a clear choice.",
+        "Option one keeps the original launch week and moves reports to phase two.",
+        "Option two adds the reports now and shifts the launch by four days.",
+        "I recommend option one, because the checkout date matters more to your customers.",
+        "If you agree, I'll send the revised scope this afternoon for signature.",
+        "If you need a day to review it with your team, that's fine. Just tell me who should receive it.",
+        "Either way, we'll leave today with a decision path, not an open question."
+      ],
+      "text": "We've covered the scope, the price, and the date, so let me close with a clear choice. Option one keeps the original launch week and moves reports to phase two. Option two adds the reports now and shifts the launch by four days. I recommend option one, because the checkout date matters more to your customers. If you agree, I'll send the revised scope this afternoon for signature. If you need a day to review it with your team, that's fine. Just tell me who should receive it. Either way, we'll leave today with a decision path, not an open question.",
+      "keywords": [
+        {
+          "word": "original",
+          "respelling": "uh-RIH-juh-nul",
+          "tip": "Curl the R."
+        },
+        {
+          "word": "recommend",
+          "respelling": "reh-kuh-MEND",
+          "tip": "Stress the last part."
+        },
+        {
+          "word": "revised",
+          "respelling": "rih-VYZD",
+          "tip": "Keep V on the lip."
+        },
+        {
+          "word": "signature",
+          "respelling": "SIG-nuh-cher",
+          "tip": "Stress the first part."
+        },
+        {
+          "word": "receive",
+          "respelling": "rih-SEEV",
+          "tip": "Stress the second part and keep V on the lip."
+        }
+      ]
+    }
+  ]
+}

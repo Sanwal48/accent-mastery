@@ -1,0 +1,5022 @@
+{
+  "rule-21": [
+    {
+      "id": "rule-21-1",
+      "text": "about",
+      "guide": "uh-BOWT"
+    },
+    {
+      "id": "rule-21-2",
+      "text": "support",
+      "guide": "suh-PORT"
+    },
+    {
+      "id": "rule-21-3",
+      "text": "problem",
+      "guide": "PRAH-bluhm"
+    },
+    {
+      "id": "rule-21-4",
+      "text": "banana",
+      "guide": "buh-NA-nuh"
+    },
+    {
+      "id": "rule-21-5",
+      "text": "again",
+      "guide": "uh-GEN"
+    },
+    {
+      "id": "rule-21-6",
+      "text": "today",
+      "guide": "tuh-DAY"
+    },
+    {
+      "id": "rule-21-7",
+      "text": "tomorrow",
+      "guide": "tuh-MAH-roh"
+    },
+    {
+      "id": "rule-21-8",
+      "text": "away",
+      "guide": "uh-WAY"
+    },
+    {
+      "id": "rule-21-9",
+      "text": "around",
+      "guide": "uh-ROWND"
+    },
+    {
+      "id": "rule-21-10",
+      "text": "agree",
+      "guide": "uh-GREE"
+    },
+    {
+      "id": "rule-21-11",
+      "text": "allow",
+      "guide": "uh-LOW"
+    },
+    {
+      "id": "rule-21-12",
+      "text": "among",
+      "guide": "uh-MUNG"
+    },
+    {
+      "id": "rule-21-13",
+      "text": "another",
+      "guide": "uh-NUH-ther"
+    },
+    {
+      "id": "rule-21-14",
+      "text": "arrive",
+      "guide": "uh-RIGHV"
+    },
+    {
+      "id": "rule-21-15",
+      "text": "asleep",
+      "guide": "uh-SLEEP"
+    },
+    {
+      "id": "rule-21-16",
+      "text": "attack",
+      "guide": "uh-TAK"
+    },
+    {
+      "id": "rule-21-17",
+      "text": "attempt",
+      "guide": "uh-TEMPT"
+    },
+    {
+      "id": "rule-21-18",
+      "text": "attend",
+      "guide": "uh-TEND"
+    },
+    {
+      "id": "rule-21-19",
+      "text": "believe",
+      "guide": "buh-LEEV"
+    },
+    {
+      "id": "rule-21-20",
+      "text": "between",
+      "guide": "bih-TWEEN"
+    },
+    {
+      "id": "rule-21-21",
+      "text": "camera",
+      "guide": "KAM-ruh"
+    },
+    {
+      "id": "rule-21-22",
+      "text": "Canada",
+      "guide": "KA-nuh-duh"
+    },
+    {
+      "id": "rule-21-23",
+      "text": "capital",
+      "guide": "KA-pih-tul"
+    },
+    {
+      "id": "rule-21-24",
+      "text": "celebrate",
+      "guide": "SEH-luh-brayt"
+    },
+    {
+      "id": "rule-21-25",
+      "text": "chocolate",
+      "guide": "CHAWK-luht"
+    },
+    {
+      "id": "rule-21-26",
+      "text": "collect",
+      "guide": "kuh-LEKT"
+    },
+    {
+      "id": "rule-21-27",
+      "text": "comfort",
+      "guide": "KUM-fert"
+    },
+    {
+      "id": "rule-21-28",
+      "text": "company",
+      "guide": "KUM-puh-nee"
+    },
+    {
+      "id": "rule-21-29",
+      "text": "computer",
+      "guide": "kum-PYOO-ter"
+    },
+    {
+      "id": "rule-21-30",
+      "text": "consider",
+      "guide": "kun-SIH-der"
+    },
+    {
+      "id": "rule-21-31",
+      "text": "contain",
+      "guide": "kun-TAYN"
+    },
+    {
+      "id": "rule-21-32",
+      "text": "control",
+      "guide": "kun-TROHL"
+    },
+    {
+      "id": "rule-21-33",
+      "text": "correct",
+      "guide": "kuh-REKT"
+    },
+    {
+      "id": "rule-21-34",
+      "text": "decide",
+      "guide": "dih-SYD"
+    },
+    {
+      "id": "rule-21-35",
+      "text": "defend",
+      "guide": "dih-FEND"
+    },
+    {
+      "id": "rule-21-36",
+      "text": "delay",
+      "guide": "dih-LAY"
+    },
+    {
+      "id": "rule-21-37",
+      "text": "deliver",
+      "guide": "dih-LIH-ver"
+    },
+    {
+      "id": "rule-21-38",
+      "text": "demand",
+      "guide": "dih-MAND"
+    },
+    {
+      "id": "rule-21-39",
+      "text": "depend",
+      "guide": "dih-PEND"
+    },
+    {
+      "id": "rule-21-40",
+      "text": "develop",
+      "guide": "dih-VEH-lup"
+    },
+    {
+      "id": "rule-21-41",
+      "text": "different",
+      "guide": "DIH-fer-unt"
+    },
+    {
+      "id": "rule-21-42",
+      "text": "discover",
+      "guide": "dih-SKUH-ver"
+    },
+    {
+      "id": "rule-21-43",
+      "text": "discuss",
+      "guide": "dih-SKUS"
+    },
+    {
+      "id": "rule-21-44",
+      "text": "divide",
+      "guide": "dih-VYD"
+    },
+    {
+      "id": "rule-21-45",
+      "text": "doctor",
+      "guide": "DAHK-ter"
+    },
+    {
+      "id": "rule-21-46",
+      "text": "dollar",
+      "guide": "DAH-ler"
+    },
+    {
+      "id": "rule-21-47",
+      "text": "effect",
+      "guide": "ih-FEKT"
+    },
+    {
+      "id": "rule-21-48",
+      "text": "effort",
+      "guide": "EH-fert"
+    },
+    {
+      "id": "rule-21-49",
+      "text": "elephant",
+      "guide": "EH-luh-funt"
+    },
+    {
+      "id": "rule-21-50",
+      "text": "enough",
+      "guide": "ih-NUF"
+    },
+    {
+      "id": "rule-21-51",
+      "text": "family",
+      "guide": "FAM-uh-lee"
+    },
+    {
+      "id": "rule-21-52",
+      "text": "famous",
+      "guide": "FAY-mus"
+    },
+    {
+      "id": "rule-21-53",
+      "text": "favorite",
+      "guide": "FAY-vuh-rit"
+    },
+    {
+      "id": "rule-21-54",
+      "text": "final",
+      "guide": "FY-nul"
+    },
+    {
+      "id": "rule-21-55",
+      "text": "finish",
+      "guide": "FIH-nish"
+    },
+    {
+      "id": "rule-21-56",
+      "text": "focus",
+      "guide": "FOH-kus"
+    },
+    {
+      "id": "rule-21-57",
+      "text": "forget",
+      "guide": "fer-GET"
+    },
+    {
+      "id": "rule-21-58",
+      "text": "freedom",
+      "guide": "FREE-dum"
+    },
+    {
+      "id": "rule-21-59",
+      "text": "garden",
+      "guide": "GAR-dun"
+    },
+    {
+      "id": "rule-21-60",
+      "text": "general",
+      "guide": "JEH-nuh-rul"
+    },
+    {
+      "id": "rule-21-61",
+      "text": "happen",
+      "guide": "HA-pun"
+    },
+    {
+      "id": "rule-21-62",
+      "text": "hospital",
+      "guide": "HAHS-pih-tul"
+    },
+    {
+      "id": "rule-21-63",
+      "text": "human",
+      "guide": "HYOO-mun"
+    },
+    {
+      "id": "rule-21-64",
+      "text": "important",
+      "guide": "im-POR-tunt"
+    },
+    {
+      "id": "rule-21-65",
+      "text": "information",
+      "guide": "in-fer-MAY-shun"
+    },
+    {
+      "id": "rule-21-66",
+      "text": "interest",
+      "guide": "IN-trist"
+    },
+    {
+      "id": "rule-21-67",
+      "text": "lemon",
+      "guide": "LEH-mun"
+    },
+    {
+      "id": "rule-21-68",
+      "text": "listen",
+      "guide": "LIH-sun"
+    },
+    {
+      "id": "rule-21-69",
+      "text": "machine",
+      "guide": "muh-SHEEN"
+    },
+    {
+      "id": "rule-21-70",
+      "text": "magazine",
+      "guide": "ma-guh-ZEEN"
+    },
+    {
+      "id": "rule-21-71",
+      "text": "manage",
+      "guide": "MA-nij"
+    },
+    {
+      "id": "rule-21-72",
+      "text": "market",
+      "guide": "MAR-kit"
+    },
+    {
+      "id": "rule-21-73",
+      "text": "measure",
+      "guide": "MEH-zher"
+    },
+    {
+      "id": "rule-21-74",
+      "text": "memory",
+      "guide": "MEM-ree"
+    },
+    {
+      "id": "rule-21-75",
+      "text": "message",
+      "guide": "MEH-sij"
+    },
+    {
+      "id": "rule-21-76",
+      "text": "method",
+      "guide": "MEH-thud"
+    },
+    {
+      "id": "rule-21-77",
+      "text": "minute",
+      "guide": "MIH-nit"
+    },
+    {
+      "id": "rule-21-78",
+      "text": "modern",
+      "guide": "MAH-dern"
+    },
+    {
+      "id": "rule-21-79",
+      "text": "moment",
+      "guide": "MOH-munt"
+    },
+    {
+      "id": "rule-21-80",
+      "text": "mountain",
+      "guide": "MOWN-tun"
+    },
+    {
+      "id": "rule-21-81",
+      "text": "music",
+      "guide": "MYOO-zik"
+    },
+    {
+      "id": "rule-21-82",
+      "text": "nation",
+      "guide": "NAY-shun"
+    },
+    {
+      "id": "rule-21-83",
+      "text": "natural",
+      "guide": "NA-chuh-rul"
+    },
+    {
+      "id": "rule-21-84",
+      "text": "necessary",
+      "guide": "NEH-suh-seh-ree"
+    },
+    {
+      "id": "rule-21-85",
+      "text": "nervous",
+      "guide": "NER-vus"
+    },
+    {
+      "id": "rule-21-86",
+      "text": "normal",
+      "guide": "NOR-mul"
+    },
+    {
+      "id": "rule-21-87",
+      "text": "occur",
+      "guide": "uh-KER"
+    },
+    {
+      "id": "rule-21-88",
+      "text": "offer",
+      "guide": "AW-fer"
+    },
+    {
+      "id": "rule-21-89",
+      "text": "official",
+      "guide": "uh-FIH-shul"
+    },
+    {
+      "id": "rule-21-90",
+      "text": "opinion",
+      "guide": "uh-PIN-yun"
+    },
+    {
+      "id": "rule-21-91",
+      "text": "orange",
+      "guide": "OR-inj"
+    },
+    {
+      "id": "rule-21-92",
+      "text": "paper",
+      "guide": "PAY-per"
+    },
+    {
+      "id": "rule-21-93",
+      "text": "parent",
+      "guide": "PEH-runt"
+    },
+    {
+      "id": "rule-21-94",
+      "text": "particular",
+      "guide": "per-TIH-kyuh-ler"
+    },
+    {
+      "id": "rule-21-95",
+      "text": "people",
+      "guide": "PEE-pul"
+    },
+    {
+      "id": "rule-21-96",
+      "text": "perhaps",
+      "guide": "per-HAPS"
+    },
+    {
+      "id": "rule-21-97",
+      "text": "period",
+      "guide": "PIR-ee-ud"
+    },
+    {
+      "id": "rule-21-98",
+      "text": "person",
+      "guide": "PER-sun"
+    },
+    {
+      "id": "rule-21-99",
+      "text": "picture",
+      "guide": "PIK-cher"
+    },
+    {
+      "id": "rule-21-100",
+      "text": "police",
+      "guide": "puh-LEES"
+    }
+  ],
+  "rule-22": [
+    {
+      "id": "rule-22-1",
+      "text": "button",
+      "guide": "BUH-tn, held T then N"
+    },
+    {
+      "id": "rule-22-2",
+      "text": "mountain",
+      "guide": "MOWN-tn, held T then N"
+    },
+    {
+      "id": "rule-22-3",
+      "text": "important",
+      "guide": "im-POR-tnt, held T"
+    },
+    {
+      "id": "rule-22-4",
+      "text": "certain",
+      "guide": "SER-tn, held T then N"
+    },
+    {
+      "id": "rule-22-5",
+      "text": "written",
+      "guide": "RIH-tn, held T then N"
+    },
+    {
+      "id": "rule-22-6",
+      "text": "client",
+      "guide": "KLY-unt, casual held T or crisp light T"
+    },
+    {
+      "id": "rule-22-7",
+      "text": "cotton",
+      "guide": "KAH-tn, held T"
+    },
+    {
+      "id": "rule-22-8",
+      "text": "kitten",
+      "guide": "KIH-tn, held T"
+    },
+    {
+      "id": "rule-22-9",
+      "text": "mitten",
+      "guide": "MIH-tn, held T"
+    },
+    {
+      "id": "rule-22-10",
+      "text": "bitten",
+      "guide": "BIH-tn, held T"
+    },
+    {
+      "id": "rule-22-11",
+      "text": "forgotten",
+      "guide": "fer-GAH-tn, held T"
+    },
+    {
+      "id": "rule-22-12",
+      "text": "gotten",
+      "guide": "GAH-tn, held T"
+    },
+    {
+      "id": "rule-22-13",
+      "text": "rotten",
+      "guide": "RAH-tn, held T"
+    },
+    {
+      "id": "rule-22-14",
+      "text": "curtain",
+      "guide": "KER-tn, held T"
+    },
+    {
+      "id": "rule-22-15",
+      "text": "fountain",
+      "guide": "FOWN-tn, held T"
+    },
+    {
+      "id": "rule-22-16",
+      "text": "captain",
+      "guide": "KAP-tn, held T"
+    },
+    {
+      "id": "rule-22-17",
+      "text": "carton",
+      "guide": "KAR-tn, held T"
+    },
+    {
+      "id": "rule-22-18",
+      "text": "satin",
+      "guide": "SA-tn, held T"
+    },
+    {
+      "id": "rule-22-19",
+      "text": "Latin",
+      "guide": "LA-tn, held T"
+    },
+    {
+      "id": "rule-22-20",
+      "text": "Martin",
+      "guide": "MAR-tn, held T"
+    },
+    {
+      "id": "rule-22-21",
+      "text": "patent",
+      "guide": "PA-tnt, held T"
+    },
+    {
+      "id": "rule-22-22",
+      "text": "potent",
+      "guide": "POH-tnt, held T"
+    },
+    {
+      "id": "rule-22-23",
+      "text": "latent",
+      "guide": "LAY-tnt, held T"
+    },
+    {
+      "id": "rule-22-24",
+      "text": "sentence",
+      "guide": "SEN-tns, held T"
+    },
+    {
+      "id": "rule-22-25",
+      "text": "accountant",
+      "guide": "uh-KOWN-tnt, held T"
+    },
+    {
+      "id": "rule-22-26",
+      "text": "assistant",
+      "guide": "uh-SIS-tnt, held T"
+    },
+    {
+      "id": "rule-22-27",
+      "text": "beaten",
+      "guide": "BEE-tn, held T"
+    },
+    {
+      "id": "rule-22-28",
+      "text": "eaten",
+      "guide": "EE-tn, held T"
+    },
+    {
+      "id": "rule-22-29",
+      "text": "sweeten",
+      "guide": "SWEE-tn, held T"
+    },
+    {
+      "id": "rule-22-30",
+      "text": "threaten",
+      "guide": "THREH-tn, held T"
+    },
+    {
+      "id": "rule-22-31",
+      "text": "tighten",
+      "guide": "TY-tn, held T"
+    },
+    {
+      "id": "rule-22-32",
+      "text": "straighten",
+      "guide": "STRAY-tn, held T"
+    },
+    {
+      "id": "rule-22-33",
+      "text": "brighten",
+      "guide": "BRY-tn, held T"
+    },
+    {
+      "id": "rule-22-34",
+      "text": "frighten",
+      "guide": "FRY-tn, held T"
+    },
+    {
+      "id": "rule-22-35",
+      "text": "heighten",
+      "guide": "HY-tn, held T"
+    },
+    {
+      "id": "rule-22-36",
+      "text": "lighten",
+      "guide": "LY-tn, held T"
+    },
+    {
+      "id": "rule-22-37",
+      "text": "shorten",
+      "guide": "SHOR-tn, held T"
+    },
+    {
+      "id": "rule-22-38",
+      "text": "fatten",
+      "guide": "FA-tn, held T"
+    },
+    {
+      "id": "rule-22-39",
+      "text": "flatten",
+      "guide": "FLA-tn, held T"
+    },
+    {
+      "id": "rule-22-40",
+      "text": "smitten",
+      "guide": "SMIH-tn, held T"
+    },
+    {
+      "id": "rule-22-41",
+      "text": "mutton",
+      "guide": "MUH-tn, held T"
+    },
+    {
+      "id": "rule-22-42",
+      "text": "glutton",
+      "guide": "GLUH-tn, held T"
+    },
+    {
+      "id": "rule-22-43",
+      "text": "Clinton",
+      "guide": "KLIN-tn, held T"
+    },
+    {
+      "id": "rule-22-44",
+      "text": "Newton",
+      "guide": "NOO-tn, held T"
+    },
+    {
+      "id": "rule-22-45",
+      "text": "Dayton",
+      "guide": "DAY-tn, held T"
+    },
+    {
+      "id": "rule-22-46",
+      "text": "Dalton",
+      "guide": "DAWL-tn, held T"
+    },
+    {
+      "id": "rule-22-47",
+      "text": "Milton",
+      "guide": "MIL-tn, held T"
+    },
+    {
+      "id": "rule-22-48",
+      "text": "Elton",
+      "guide": "EL-tn, held T"
+    },
+    {
+      "id": "rule-22-49",
+      "text": "Wilton",
+      "guide": "WIL-tn, held T"
+    },
+    {
+      "id": "rule-22-50",
+      "text": "Sutton",
+      "guide": "SUH-tn, held T"
+    },
+    {
+      "id": "rule-22-51",
+      "text": "Hutton",
+      "guide": "HUH-tn, held T"
+    },
+    {
+      "id": "rule-22-52",
+      "text": "Trenton",
+      "guide": "TREN-tn, held T"
+    },
+    {
+      "id": "rule-22-53",
+      "text": "mutant",
+      "guide": "MYOO-tnt, held T"
+    },
+    {
+      "id": "rule-22-54",
+      "text": "blatant",
+      "guide": "BLAY-tnt, held T"
+    },
+    {
+      "id": "rule-22-55",
+      "text": "buttons",
+      "guide": "BUH-tnz, held T"
+    },
+    {
+      "id": "rule-22-56",
+      "text": "buttoned",
+      "guide": "BUH-tnd, held T"
+    },
+    {
+      "id": "rule-22-57",
+      "text": "unbutton",
+      "guide": "un-BUH-tn, held T"
+    },
+    {
+      "id": "rule-22-58",
+      "text": "mountains",
+      "guide": "MOWN-tnz, held T"
+    },
+    {
+      "id": "rule-22-59",
+      "text": "mountainous",
+      "guide": "MOWN-tn-us, held T"
+    },
+    {
+      "id": "rule-22-60",
+      "text": "fountains",
+      "guide": "FOWN-tnz, held T"
+    },
+    {
+      "id": "rule-22-61",
+      "text": "curtains",
+      "guide": "KER-tnz, held T"
+    },
+    {
+      "id": "rule-22-62",
+      "text": "certainly",
+      "guide": "SER-tn-lee, held T"
+    },
+    {
+      "id": "rule-22-63",
+      "text": "certainty",
+      "guide": "SER-tn-tee, held T"
+    },
+    {
+      "id": "rule-22-64",
+      "text": "uncertain",
+      "guide": "un-SER-tn, held T"
+    },
+    {
+      "id": "rule-22-65",
+      "text": "uncertainty",
+      "guide": "un-SER-tn-tee, held T"
+    },
+    {
+      "id": "rule-22-66",
+      "text": "importantly",
+      "guide": "im-POR-tnt-lee, held T"
+    },
+    {
+      "id": "rule-22-67",
+      "text": "importance",
+      "guide": "im-POR-tns, held T"
+    },
+    {
+      "id": "rule-22-68",
+      "text": "sentences",
+      "guide": "SEN-tn-siz, held T"
+    },
+    {
+      "id": "rule-22-69",
+      "text": "sentenced",
+      "guide": "SEN-tnst, held T"
+    },
+    {
+      "id": "rule-22-70",
+      "text": "accountants",
+      "guide": "uh-KOWN-tnts, held T"
+    },
+    {
+      "id": "rule-22-71",
+      "text": "assistants",
+      "guide": "uh-SIS-tnts, held T"
+    },
+    {
+      "id": "rule-22-72",
+      "text": "captains",
+      "guide": "KAP-tnz, held T"
+    },
+    {
+      "id": "rule-22-73",
+      "text": "cartons",
+      "guide": "KAR-tnz, held T"
+    },
+    {
+      "id": "rule-22-74",
+      "text": "patents",
+      "guide": "PA-tnts, held T"
+    },
+    {
+      "id": "rule-22-75",
+      "text": "patented",
+      "guide": "PA-tn-tid, held T"
+    },
+    {
+      "id": "rule-22-76",
+      "text": "rewritten",
+      "guide": "ree-RIH-tn, held T"
+    },
+    {
+      "id": "rule-22-77",
+      "text": "unwritten",
+      "guide": "un-RIH-tn, held T"
+    },
+    {
+      "id": "rule-22-78",
+      "text": "kittens",
+      "guide": "KIH-tnz, held T"
+    },
+    {
+      "id": "rule-22-79",
+      "text": "mittens",
+      "guide": "MIH-tnz, held T"
+    },
+    {
+      "id": "rule-22-80",
+      "text": "threatened",
+      "guide": "THREH-tnd, held T"
+    },
+    {
+      "id": "rule-22-81",
+      "text": "threatening",
+      "guide": "THREH-tn-ing, held T"
+    },
+    {
+      "id": "rule-22-82",
+      "text": "tightened",
+      "guide": "TY-tnd, held T"
+    },
+    {
+      "id": "rule-22-83",
+      "text": "straightened",
+      "guide": "STRAY-tnd, held T"
+    },
+    {
+      "id": "rule-22-84",
+      "text": "brightened",
+      "guide": "BRY-tnd, held T"
+    },
+    {
+      "id": "rule-22-85",
+      "text": "frightened",
+      "guide": "FRY-tnd, held T"
+    },
+    {
+      "id": "rule-22-86",
+      "text": "frightening",
+      "guide": "FRY-tn-ing, held T"
+    },
+    {
+      "id": "rule-22-87",
+      "text": "heightened",
+      "guide": "HY-tnd, held T"
+    },
+    {
+      "id": "rule-22-88",
+      "text": "lightened",
+      "guide": "LY-tnd, held T"
+    },
+    {
+      "id": "rule-22-89",
+      "text": "shortened",
+      "guide": "SHOR-tnd, held T"
+    },
+    {
+      "id": "rule-22-90",
+      "text": "flattened",
+      "guide": "FLA-tnd, held T"
+    },
+    {
+      "id": "rule-22-91",
+      "text": "sweetened",
+      "guide": "SWEE-tnd, held T"
+    },
+    {
+      "id": "rule-22-92",
+      "text": "sweetener",
+      "guide": "SWEE-tn-er, held T"
+    },
+    {
+      "id": "rule-22-93",
+      "text": "clients",
+      "guide": "KLY-unts, casual held T or crisp light T"
+    },
+    {
+      "id": "rule-22-94",
+      "text": "cotton shirt",
+      "guide": "KAH-tn shirt, held T"
+    },
+    {
+      "id": "rule-22-95",
+      "text": "mountain road",
+      "guide": "MOWN-tn road, held T"
+    },
+    {
+      "id": "rule-22-96",
+      "text": "maintenance",
+      "guide": "MAYN-tn-uns, held T"
+    },
+    {
+      "id": "rule-22-97",
+      "text": "sentence structure",
+      "guide": "SEN-tns STRUK-cher"
+    },
+    {
+      "id": "rule-22-98",
+      "text": "important client",
+      "guide": "im-POR-tnt KLY-unt"
+    },
+    {
+      "id": "rule-22-99",
+      "text": "written button",
+      "guide": "RIH-tn BUH-tn"
+    },
+    {
+      "id": "rule-22-100",
+      "text": "certain mountain",
+      "guide": "SER-tn MOWN-tn"
+    }
+  ],
+  "rule-23": [
+    {
+      "id": "rule-23-1",
+      "text": "interview",
+      "guide": "IN-er-vyoo, T after N softens"
+    },
+    {
+      "id": "rule-23-2",
+      "text": "internet",
+      "guide": "IN-er-net, T after N softens"
+    },
+    {
+      "id": "rule-23-3",
+      "text": "twenty",
+      "guide": "TWEN-ee, T after N softens"
+    },
+    {
+      "id": "rule-23-4",
+      "text": "center",
+      "guide": "SEN-er, T after N softens"
+    },
+    {
+      "id": "rule-23-5",
+      "text": "international",
+      "guide": "in-er-NA-shuh-nul, T after N softens"
+    },
+    {
+      "id": "rule-23-6",
+      "text": "printer",
+      "guide": "PRIN-er, T after N softens"
+    },
+    {
+      "id": "rule-23-7",
+      "text": "winter",
+      "guide": "WIN-er, T after N softens"
+    },
+    {
+      "id": "rule-23-8",
+      "text": "enter",
+      "guide": "EN-er, T after N softens"
+    },
+    {
+      "id": "rule-23-9",
+      "text": "plenty",
+      "guide": "PLEN-ee, T after N softens"
+    },
+    {
+      "id": "rule-23-10",
+      "text": "county",
+      "guide": "KOWN-ee, T after N softens"
+    },
+    {
+      "id": "rule-23-11",
+      "text": "hunter",
+      "guide": "HUN-er, T after N softens"
+    },
+    {
+      "id": "rule-23-12",
+      "text": "painter",
+      "guide": "PAYN-er, T after N softens"
+    },
+    {
+      "id": "rule-23-13",
+      "text": "counter",
+      "guide": "KOWN-er, T after N softens"
+    },
+    {
+      "id": "rule-23-14",
+      "text": "rental",
+      "guide": "REN-ul, T after N softens"
+    },
+    {
+      "id": "rule-23-15",
+      "text": "dental",
+      "guide": "DEN-ul, T after N softens"
+    },
+    {
+      "id": "rule-23-16",
+      "text": "mental",
+      "guide": "MEN-ul, T after N softens"
+    },
+    {
+      "id": "rule-23-17",
+      "text": "parental",
+      "guide": "puh-REN-ul, T after N softens"
+    },
+    {
+      "id": "rule-23-18",
+      "text": "continental",
+      "guide": "kahn-tih-NEN-ul, T after N softens"
+    },
+    {
+      "id": "rule-23-19",
+      "text": "accidental",
+      "guide": "ak-sih-DEN-ul, T after N softens"
+    },
+    {
+      "id": "rule-23-20",
+      "text": "incidental",
+      "guide": "in-sih-DEN-ul, T after N softens"
+    },
+    {
+      "id": "rule-23-21",
+      "text": "fundamental",
+      "guide": "fun-duh-MEN-ul, T after N softens"
+    },
+    {
+      "id": "rule-23-22",
+      "text": "instrumental",
+      "guide": "in-struh-MEN-ul, T after N softens"
+    },
+    {
+      "id": "rule-23-23",
+      "text": "sentimental",
+      "guide": "sen-tih-MEN-ul, T after N softens"
+    },
+    {
+      "id": "rule-23-24",
+      "text": "experimental",
+      "guide": "ik-speh-rih-MEN-ul, T after N softens"
+    },
+    {
+      "id": "rule-23-25",
+      "text": "environmental",
+      "guide": "en-vy-run-MEN-ul, T after N softens"
+    },
+    {
+      "id": "rule-23-26",
+      "text": "twenty-one",
+      "guide": "TWEN-ee-WUN"
+    },
+    {
+      "id": "rule-23-27",
+      "text": "twenty-two",
+      "guide": "TWEN-ee-TOO"
+    },
+    {
+      "id": "rule-23-28",
+      "text": "twenty-three",
+      "guide": "TWEN-ee-THREE"
+    },
+    {
+      "id": "rule-23-29",
+      "text": "twenty-four",
+      "guide": "TWEN-ee-FOR"
+    },
+    {
+      "id": "rule-23-30",
+      "text": "twenty-five",
+      "guide": "TWEN-ee-FIVE"
+    },
+    {
+      "id": "rule-23-31",
+      "text": "twenty-six",
+      "guide": "TWEN-ee-SIKS"
+    },
+    {
+      "id": "rule-23-32",
+      "text": "twenty-seven",
+      "guide": "TWEN-ee-SEH-vun"
+    },
+    {
+      "id": "rule-23-33",
+      "text": "twenty-eight",
+      "guide": "TWEN-ee-AYT"
+    },
+    {
+      "id": "rule-23-34",
+      "text": "twenty-nine",
+      "guide": "TWEN-ee-NINE"
+    },
+    {
+      "id": "rule-23-35",
+      "text": "interviewer",
+      "guide": "IN-er-vyoo-er"
+    },
+    {
+      "id": "rule-23-36",
+      "text": "interviewed",
+      "guide": "IN-er-vyood"
+    },
+    {
+      "id": "rule-23-37",
+      "text": "interviewing",
+      "guide": "IN-er-vyoo-ing"
+    },
+    {
+      "id": "rule-23-38",
+      "text": "interviews",
+      "guide": "IN-er-vyooz"
+    },
+    {
+      "id": "rule-23-39",
+      "text": "intern",
+      "guide": "IN-ern"
+    },
+    {
+      "id": "rule-23-40",
+      "text": "internal",
+      "guide": "in-TER-nul, light T is also fine"
+    },
+    {
+      "id": "rule-23-41",
+      "text": "internally",
+      "guide": "in-TER-nuh-lee"
+    },
+    {
+      "id": "rule-23-42",
+      "text": "internship",
+      "guide": "IN-ern-ship"
+    },
+    {
+      "id": "rule-23-43",
+      "text": "printers",
+      "guide": "PRIN-erz"
+    },
+    {
+      "id": "rule-23-44",
+      "text": "printing",
+      "guide": "PRIN-ing, T after N softens"
+    },
+    {
+      "id": "rule-23-45",
+      "text": "printed",
+      "guide": "PRIN-id, T after N softens"
+    },
+    {
+      "id": "rule-23-46",
+      "text": "centers",
+      "guide": "SEN-erz"
+    },
+    {
+      "id": "rule-23-47",
+      "text": "centered",
+      "guide": "SEN-erd"
+    },
+    {
+      "id": "rule-23-48",
+      "text": "centering",
+      "guide": "SEN-er-ing"
+    },
+    {
+      "id": "rule-23-49",
+      "text": "centerpiece",
+      "guide": "SEN-er-pees"
+    },
+    {
+      "id": "rule-23-50",
+      "text": "winters",
+      "guide": "WIN-erz"
+    },
+    {
+      "id": "rule-23-51",
+      "text": "wintertime",
+      "guide": "WIN-er-time"
+    },
+    {
+      "id": "rule-23-52",
+      "text": "enters",
+      "guide": "EN-erz"
+    },
+    {
+      "id": "rule-23-53",
+      "text": "entered",
+      "guide": "EN-erd"
+    },
+    {
+      "id": "rule-23-54",
+      "text": "entering",
+      "guide": "EN-er-ing"
+    },
+    {
+      "id": "rule-23-55",
+      "text": "entrance",
+      "guide": "EN-truns, light T is also fine"
+    },
+    {
+      "id": "rule-23-56",
+      "text": "counties",
+      "guide": "KOWN-eez"
+    },
+    {
+      "id": "rule-23-57",
+      "text": "hunters",
+      "guide": "HUN-erz"
+    },
+    {
+      "id": "rule-23-58",
+      "text": "hunting",
+      "guide": "HUN-ing, T after N softens"
+    },
+    {
+      "id": "rule-23-59",
+      "text": "painters",
+      "guide": "PAYN-erz"
+    },
+    {
+      "id": "rule-23-60",
+      "text": "painting",
+      "guide": "PAYN-ing, T after N softens"
+    },
+    {
+      "id": "rule-23-61",
+      "text": "painted",
+      "guide": "PAYN-id, T after N softens"
+    },
+    {
+      "id": "rule-23-62",
+      "text": "counters",
+      "guide": "KOWN-erz"
+    },
+    {
+      "id": "rule-23-63",
+      "text": "countertop",
+      "guide": "KOWN-er-tahp"
+    },
+    {
+      "id": "rule-23-64",
+      "text": "counterpart",
+      "guide": "KOWN-er-part"
+    },
+    {
+      "id": "rule-23-65",
+      "text": "rentals",
+      "guide": "REN-ulz"
+    },
+    {
+      "id": "rule-23-66",
+      "text": "mentally",
+      "guide": "MEN-uh-lee"
+    },
+    {
+      "id": "rule-23-67",
+      "text": "mentality",
+      "guide": "men-TA-lih-tee"
+    },
+    {
+      "id": "rule-23-68",
+      "text": "accidentally",
+      "guide": "ak-sih-DEN-uh-lee"
+    },
+    {
+      "id": "rule-23-69",
+      "text": "incidentally",
+      "guide": "in-sih-DEN-uh-lee"
+    },
+    {
+      "id": "rule-23-70",
+      "text": "fundamentally",
+      "guide": "fun-duh-MEN-uh-lee"
+    },
+    {
+      "id": "rule-23-71",
+      "text": "environmentally",
+      "guide": "en-vy-run-MEN-uh-lee"
+    },
+    {
+      "id": "rule-23-72",
+      "text": "experimentally",
+      "guide": "ik-speh-rih-MEN-uh-lee"
+    },
+    {
+      "id": "rule-23-73",
+      "text": "internationally",
+      "guide": "in-er-NA-shuh-nuh-lee"
+    },
+    {
+      "id": "rule-23-74",
+      "text": "twenties",
+      "guide": "TWEN-eez"
+    },
+    {
+      "id": "rule-23-75",
+      "text": "twentieth",
+      "guide": "TWEN-ee-ith"
+    },
+    {
+      "id": "rule-23-76",
+      "text": "plentiful",
+      "guide": "PLEN-ih-ful"
+    },
+    {
+      "id": "rule-23-77",
+      "text": "bounty",
+      "guide": "BOWN-ee, T after N softens"
+    },
+    {
+      "id": "rule-23-78",
+      "text": "bountiful",
+      "guide": "BOWN-ih-ful"
+    },
+    {
+      "id": "rule-23-79",
+      "text": "interviewers",
+      "guide": "IN-er-vyoo-erz"
+    },
+    {
+      "id": "rule-23-80",
+      "text": "interns",
+      "guide": "IN-ernz"
+    },
+    {
+      "id": "rule-23-81",
+      "text": "center line",
+      "guide": "SEN-er line"
+    },
+    {
+      "id": "rule-23-82",
+      "text": "winter coat",
+      "guide": "WIN-er coat"
+    },
+    {
+      "id": "rule-23-83",
+      "text": "printer paper",
+      "guide": "PRIN-er PAY-per"
+    },
+    {
+      "id": "rule-23-84",
+      "text": "county office",
+      "guide": "KOWN-ee AW-fis"
+    },
+    {
+      "id": "rule-23-85",
+      "text": "job interview",
+      "guide": "jahb IN-er-vyoo"
+    },
+    {
+      "id": "rule-23-86",
+      "text": "internet order",
+      "guide": "IN-er-net AWR-der"
+    },
+    {
+      "id": "rule-23-87",
+      "text": "international call",
+      "guide": "in-er-NA-shuh-nul KAWL"
+    },
+    {
+      "id": "rule-23-88",
+      "text": "twenty minutes",
+      "guide": "TWEN-ee MIH-nits"
+    },
+    {
+      "id": "rule-23-89",
+      "text": "plenty of time",
+      "guide": "PLEN-ee uhv TIME"
+    },
+    {
+      "id": "rule-23-90",
+      "text": "enter the room",
+      "guide": "EN-er thuh ROOM"
+    },
+    {
+      "id": "rule-23-91",
+      "text": "hunter green",
+      "guide": "HUN-er GREEN"
+    },
+    {
+      "id": "rule-23-92",
+      "text": "house painter",
+      "guide": "hows PAYN-er"
+    },
+    {
+      "id": "rule-23-93",
+      "text": "front counter",
+      "guide": "frunt KOWN-er"
+    },
+    {
+      "id": "rule-23-94",
+      "text": "rental car",
+      "guide": "REN-ul KAR"
+    },
+    {
+      "id": "rule-23-95",
+      "text": "dental office",
+      "guide": "DEN-ul AW-fis"
+    },
+    {
+      "id": "rule-23-96",
+      "text": "mental note",
+      "guide": "MEN-ul NOHT"
+    },
+    {
+      "id": "rule-23-97",
+      "text": "parental consent",
+      "guide": "puh-REN-ul kun-SENT"
+    },
+    {
+      "id": "rule-23-98",
+      "text": "accidental error",
+      "guide": "ak-sih-DEN-ul EH-rer"
+    },
+    {
+      "id": "rule-23-99",
+      "text": "fundamental change",
+      "guide": "fun-duh-MEN-ul CHAYNJ"
+    },
+    {
+      "id": "rule-23-100",
+      "text": "environmental team",
+      "guide": "en-vy-run-MEN-ul TEEM"
+    }
+  ],
+  "rule-24": [
+    {
+      "id": "rule-24-1",
+      "text": "light",
+      "guide": "LIGHT, light L at the start"
+    },
+    {
+      "id": "rule-24-2",
+      "text": "love",
+      "guide": "LUHV, light L at the start"
+    },
+    {
+      "id": "rule-24-3",
+      "text": "like",
+      "guide": "LIKE, light L at the start"
+    },
+    {
+      "id": "rule-24-4",
+      "text": "live",
+      "guide": "LIV, light L at the start"
+    },
+    {
+      "id": "rule-24-5",
+      "text": "look",
+      "guide": "LUUK, light L at the start"
+    },
+    {
+      "id": "rule-24-6",
+      "text": "long",
+      "guide": "LAWNG, light L at the start"
+    },
+    {
+      "id": "rule-24-7",
+      "text": "little",
+      "guide": "LIH-tul, light L at the start"
+    },
+    {
+      "id": "rule-24-8",
+      "text": "large",
+      "guide": "LARJ, light L at the start"
+    },
+    {
+      "id": "rule-24-9",
+      "text": "late",
+      "guide": "LAYT, light L at the start"
+    },
+    {
+      "id": "rule-24-10",
+      "text": "leave",
+      "guide": "LEEV, light L at the start"
+    },
+    {
+      "id": "rule-24-11",
+      "text": "learn",
+      "guide": "LERN, light L at the start"
+    },
+    {
+      "id": "rule-24-12",
+      "text": "letter",
+      "guide": "LEH-ter, light L at the start"
+    },
+    {
+      "id": "rule-24-13",
+      "text": "level",
+      "guide": "LEH-vul, light L at the start"
+    },
+    {
+      "id": "rule-24-14",
+      "text": "life",
+      "guide": "LIFE, light L at the start"
+    },
+    {
+      "id": "rule-24-15",
+      "text": "line",
+      "guide": "LINE, light L at the start"
+    },
+    {
+      "id": "rule-24-16",
+      "text": "list",
+      "guide": "LIST, light L at the start"
+    },
+    {
+      "id": "rule-24-17",
+      "text": "local",
+      "guide": "LOH-kul, light L at the start"
+    },
+    {
+      "id": "rule-24-18",
+      "text": "lose",
+      "guide": "LOOZ, light L at the start"
+    },
+    {
+      "id": "rule-24-19",
+      "text": "low",
+      "guide": "LOH, light L at the start"
+    },
+    {
+      "id": "rule-24-20",
+      "text": "lunch",
+      "guide": "LUNCH, light L at the start"
+    },
+    {
+      "id": "rule-24-21",
+      "text": "lady",
+      "guide": "LAY-dee, light L at the start"
+    },
+    {
+      "id": "rule-24-22",
+      "text": "lake",
+      "guide": "LAYK, light L at the start"
+    },
+    {
+      "id": "rule-24-23",
+      "text": "land",
+      "guide": "LAND, light L at the start"
+    },
+    {
+      "id": "rule-24-24",
+      "text": "language",
+      "guide": "LANG-gwij, light L at the start"
+    },
+    {
+      "id": "rule-24-25",
+      "text": "last",
+      "guide": "LAST, light L at the start"
+    },
+    {
+      "id": "rule-24-26",
+      "text": "law",
+      "guide": "LAW, light L at the start"
+    },
+    {
+      "id": "rule-24-27",
+      "text": "lead",
+      "guide": "LEED, light L at the start"
+    },
+    {
+      "id": "rule-24-28",
+      "text": "left",
+      "guide": "LEFT, light L at the start"
+    },
+    {
+      "id": "rule-24-29",
+      "text": "leg",
+      "guide": "LEG, light L at the start"
+    },
+    {
+      "id": "rule-24-30",
+      "text": "less",
+      "guide": "LES, light L at the start"
+    },
+    {
+      "id": "rule-24-31",
+      "text": "let",
+      "guide": "LET, light L at the start"
+    },
+    {
+      "id": "rule-24-32",
+      "text": "library",
+      "guide": "LYE-brer-ee, light L at the start"
+    },
+    {
+      "id": "rule-24-33",
+      "text": "lie",
+      "guide": "LYE, light L at the start"
+    },
+    {
+      "id": "rule-24-34",
+      "text": "lift",
+      "guide": "LIFT, light L at the start"
+    },
+    {
+      "id": "rule-24-35",
+      "text": "limit",
+      "guide": "LIH-mit, light L at the start"
+    },
+    {
+      "id": "rule-24-36",
+      "text": "lip",
+      "guide": "LIP, light L at the start"
+    },
+    {
+      "id": "rule-24-37",
+      "text": "listen",
+      "guide": "LIH-sun, light L at the start"
+    },
+    {
+      "id": "rule-24-38",
+      "text": "loan",
+      "guide": "LOHN, light L at the start"
+    },
+    {
+      "id": "rule-24-39",
+      "text": "lock",
+      "guide": "LAHK, light L at the start"
+    },
+    {
+      "id": "rule-24-40",
+      "text": "log",
+      "guide": "LAWG, light L at the start"
+    },
+    {
+      "id": "rule-24-41",
+      "text": "lonely",
+      "guide": "LOHN-lee, light L at the start"
+    },
+    {
+      "id": "rule-24-42",
+      "text": "loose",
+      "guide": "LOOS, light L at the start"
+    },
+    {
+      "id": "rule-24-43",
+      "text": "lot",
+      "guide": "LAHT, light L at the start"
+    },
+    {
+      "id": "rule-24-44",
+      "text": "loud",
+      "guide": "LOWD, light L at the start"
+    },
+    {
+      "id": "rule-24-45",
+      "text": "luck",
+      "guide": "LUK, light L at the start"
+    },
+    {
+      "id": "rule-24-46",
+      "text": "lemon",
+      "guide": "LEH-mun, light L at the start"
+    },
+    {
+      "id": "rule-24-47",
+      "text": "lesson",
+      "guide": "LEH-sun, light L at the start"
+    },
+    {
+      "id": "rule-24-48",
+      "text": "lucky",
+      "guide": "LUH-kee, light L at the start"
+    },
+    {
+      "id": "rule-24-49",
+      "text": "laptop",
+      "guide": "LAP-tahp, light L at the start"
+    },
+    {
+      "id": "rule-24-50",
+      "text": "leader",
+      "guide": "LEE-der, light L at the start"
+    },
+    {
+      "id": "rule-24-51",
+      "text": "call",
+      "guide": "KAWL, dark ending L"
+    },
+    {
+      "id": "rule-24-52",
+      "text": "feel",
+      "guide": "FEEL, dark ending L"
+    },
+    {
+      "id": "rule-24-53",
+      "text": "email",
+      "guide": "EE-mayl, dark ending L"
+    },
+    {
+      "id": "rule-24-54",
+      "text": "schedule",
+      "guide": "SKEJ-ool, dark ending L"
+    },
+    {
+      "id": "rule-24-55",
+      "text": "people",
+      "guide": "PEE-pul, dark L"
+    },
+    {
+      "id": "rule-24-56",
+      "text": "will",
+      "guide": "WIL, dark ending L"
+    },
+    {
+      "id": "rule-24-57",
+      "text": "all",
+      "guide": "AWL, dark ending L"
+    },
+    {
+      "id": "rule-24-58",
+      "text": "ball",
+      "guide": "BAWL, dark ending L"
+    },
+    {
+      "id": "rule-24-59",
+      "text": "fall",
+      "guide": "FAWL, dark ending L"
+    },
+    {
+      "id": "rule-24-60",
+      "text": "full",
+      "guide": "FUUL, dark ending L"
+    },
+    {
+      "id": "rule-24-61",
+      "text": "pull",
+      "guide": "PUUL, dark ending L"
+    },
+    {
+      "id": "rule-24-62",
+      "text": "school",
+      "guide": "SKOOL, dark ending L"
+    },
+    {
+      "id": "rule-24-63",
+      "text": "cool",
+      "guide": "KOOL, dark ending L"
+    },
+    {
+      "id": "rule-24-64",
+      "text": "tool",
+      "guide": "TOOL, dark ending L"
+    },
+    {
+      "id": "rule-24-65",
+      "text": "pool",
+      "guide": "POOL, dark ending L"
+    },
+    {
+      "id": "rule-24-66",
+      "text": "rule",
+      "guide": "ROOL, dark ending L"
+    },
+    {
+      "id": "rule-24-67",
+      "text": "real",
+      "guide": "REEL, dark ending L"
+    },
+    {
+      "id": "rule-24-68",
+      "text": "deal",
+      "guide": "DEEL, dark ending L"
+    },
+    {
+      "id": "rule-24-69",
+      "text": "meal",
+      "guide": "MEEL, dark ending L"
+    },
+    {
+      "id": "rule-24-70",
+      "text": "wheel",
+      "guide": "WEEL, dark ending L"
+    },
+    {
+      "id": "rule-24-71",
+      "text": "steel",
+      "guide": "STEEL, dark ending L"
+    },
+    {
+      "id": "rule-24-72",
+      "text": "still",
+      "guide": "STIL, dark ending L"
+    },
+    {
+      "id": "rule-24-73",
+      "text": "hill",
+      "guide": "HIL, dark ending L"
+    },
+    {
+      "id": "rule-24-74",
+      "text": "fill",
+      "guide": "FIL, dark ending L"
+    },
+    {
+      "id": "rule-24-75",
+      "text": "bill",
+      "guide": "BIL, dark ending L"
+    },
+    {
+      "id": "rule-24-76",
+      "text": "well",
+      "guide": "WEL, dark ending L"
+    },
+    {
+      "id": "rule-24-77",
+      "text": "tell",
+      "guide": "TEL, dark ending L"
+    },
+    {
+      "id": "rule-24-78",
+      "text": "sell",
+      "guide": "SEL, dark ending L"
+    },
+    {
+      "id": "rule-24-79",
+      "text": "help",
+      "guide": "HELP, dark L before P"
+    },
+    {
+      "id": "rule-24-80",
+      "text": "milk",
+      "guide": "MILK, dark L before K"
+    },
+    {
+      "id": "rule-24-81",
+      "text": "film",
+      "guide": "FILM, dark L before M"
+    },
+    {
+      "id": "rule-24-82",
+      "text": "salt",
+      "guide": "SAWLT, dark L before T"
+    },
+    {
+      "id": "rule-24-83",
+      "text": "adult",
+      "guide": "uh-DULT, dark L"
+    },
+    {
+      "id": "rule-24-84",
+      "text": "result",
+      "guide": "rih-ZULT, dark L"
+    },
+    {
+      "id": "rule-24-85",
+      "text": "control",
+      "guide": "kun-TROHL, dark ending L"
+    },
+    {
+      "id": "rule-24-86",
+      "text": "hotel",
+      "guide": "hoh-TEL, dark ending L"
+    },
+    {
+      "id": "rule-24-87",
+      "text": "model",
+      "guide": "MAH-dul, dark L"
+    },
+    {
+      "id": "rule-24-88",
+      "text": "total",
+      "guide": "TOH-tul, dark L"
+    },
+    {
+      "id": "rule-24-89",
+      "text": "table",
+      "guide": "TAY-bul, dark L"
+    },
+    {
+      "id": "rule-24-90",
+      "text": "apple",
+      "guide": "A-pul, dark L"
+    },
+    {
+      "id": "rule-24-91",
+      "text": "simple",
+      "guide": "SIM-pul, dark L"
+    },
+    {
+      "id": "rule-24-92",
+      "text": "example",
+      "guide": "ig-ZAM-pul, dark L"
+    },
+    {
+      "id": "rule-24-93",
+      "text": "middle",
+      "guide": "MIH-dul, dark L"
+    },
+    {
+      "id": "rule-24-94",
+      "text": "bottle",
+      "guide": "BAH-tul, dark L"
+    },
+    {
+      "id": "rule-24-95",
+      "text": "travel",
+      "guide": "TRA-vul, dark L"
+    },
+    {
+      "id": "rule-24-96",
+      "text": "cancel",
+      "guide": "KAN-sul, dark L"
+    },
+    {
+      "id": "rule-24-97",
+      "text": "pencil",
+      "guide": "PEN-sul, dark L"
+    },
+    {
+      "id": "rule-24-98",
+      "text": "circle",
+      "guide": "SER-kul, dark L"
+    },
+    {
+      "id": "rule-24-99",
+      "text": "article",
+      "guide": "AR-tih-kul, dark L"
+    },
+    {
+      "id": "rule-24-100",
+      "text": "natural",
+      "guide": "NA-chuh-rul, dark L"
+    }
+  ],
+  "rule-25": [
+    {
+      "id": "rule-25-1",
+      "text": "check it out",
+      "guide": "cheh-kih-DOWT"
+    },
+    {
+      "id": "rule-25-2",
+      "text": "turn it off",
+      "guide": "tur-nih-TAWF"
+    },
+    {
+      "id": "rule-25-3",
+      "text": "hold on",
+      "guide": "hohl-DAHN"
+    },
+    {
+      "id": "rule-25-4",
+      "text": "pick it up",
+      "guide": "pih-kih-TUP"
+    },
+    {
+      "id": "rule-25-5",
+      "text": "talk about it",
+      "guide": "taw-kuh-BOW-dit"
+    },
+    {
+      "id": "rule-25-6",
+      "text": "come in",
+      "guide": "kuh-MIN"
+    },
+    {
+      "id": "rule-25-7",
+      "text": "look at it",
+      "guide": "luu-kuh-TIT"
+    },
+    {
+      "id": "rule-25-8",
+      "text": "take it off",
+      "guide": "tay-kih-TAWF"
+    },
+    {
+      "id": "rule-25-9",
+      "text": "put it on",
+      "guide": "puu-dih-TAHN"
+    },
+    {
+      "id": "rule-25-10",
+      "text": "call it a day",
+      "guide": "kaw-lih-tuh-DAY"
+    },
+    {
+      "id": "rule-25-11",
+      "text": "an apple",
+      "guide": "uh-NAP-ul"
+    },
+    {
+      "id": "rule-25-12",
+      "text": "an hour",
+      "guide": "uh-NOW-er"
+    },
+    {
+      "id": "rule-25-13",
+      "text": "an update",
+      "guide": "uh-NUP-dayt"
+    },
+    {
+      "id": "rule-25-14",
+      "text": "an order",
+      "guide": "uh-NOR-der"
+    },
+    {
+      "id": "rule-25-15",
+      "text": "an email",
+      "guide": "uh-NEE-mayl"
+    },
+    {
+      "id": "rule-25-16",
+      "text": "an offer",
+      "guide": "uh-NAW-fer"
+    },
+    {
+      "id": "rule-25-17",
+      "text": "an answer",
+      "guide": "uh-NAN-ser"
+    },
+    {
+      "id": "rule-25-18",
+      "text": "an idea",
+      "guide": "uh-nigh-DEE-uh"
+    },
+    {
+      "id": "rule-25-19",
+      "text": "an issue",
+      "guide": "uh-NIH-shoo"
+    },
+    {
+      "id": "rule-25-20",
+      "text": "an item",
+      "guide": "uh-NIGH-tum"
+    },
+    {
+      "id": "rule-25-21",
+      "text": "an account",
+      "guide": "uh-nuh-KOWNT"
+    },
+    {
+      "id": "rule-25-22",
+      "text": "an address",
+      "guide": "uh-NA-drehs"
+    },
+    {
+      "id": "rule-25-23",
+      "text": "an office",
+      "guide": "uh-NAW-fis"
+    },
+    {
+      "id": "rule-25-24",
+      "text": "an option",
+      "guide": "uh-NAHP-shun"
+    },
+    {
+      "id": "rule-25-25",
+      "text": "an invoice",
+      "guide": "uh-NIN-voys"
+    },
+    {
+      "id": "rule-25-26",
+      "text": "an event",
+      "guide": "uh-nih-VENT"
+    },
+    {
+      "id": "rule-25-27",
+      "text": "an error",
+      "guide": "uh-NEH-rer"
+    },
+    {
+      "id": "rule-25-28",
+      "text": "an area",
+      "guide": "uh-NEH-ree-uh"
+    },
+    {
+      "id": "rule-25-29",
+      "text": "an agent",
+      "guide": "uh-NAY-junt"
+    },
+    {
+      "id": "rule-25-30",
+      "text": "an amount",
+      "guide": "uh-nuh-MOWNT"
+    },
+    {
+      "id": "rule-25-31",
+      "text": "an article",
+      "guide": "uh-NAR-tih-kul"
+    },
+    {
+      "id": "rule-25-32",
+      "text": "an example",
+      "guide": "uh-nig-ZAM-pul"
+    },
+    {
+      "id": "rule-25-33",
+      "text": "an interview",
+      "guide": "uh-NIN-er-vyoo"
+    },
+    {
+      "id": "rule-25-34",
+      "text": "an opening",
+      "guide": "uh-NOH-puh-ning"
+    },
+    {
+      "id": "rule-25-35",
+      "text": "an owner",
+      "guide": "uh-NOH-ner"
+    },
+    {
+      "id": "rule-25-36",
+      "text": "an object",
+      "guide": "uh-NAHB-jekt"
+    },
+    {
+      "id": "rule-25-37",
+      "text": "an image",
+      "guide": "uh-NIH-mij"
+    },
+    {
+      "id": "rule-25-38",
+      "text": "an appointment",
+      "guide": "uh-nuh-POYNT-munt"
+    },
+    {
+      "id": "rule-25-39",
+      "text": "an exit",
+      "guide": "uh-NEG-zit"
+    },
+    {
+      "id": "rule-25-40",
+      "text": "an exam",
+      "guide": "uh-nig-ZAM"
+    },
+    {
+      "id": "rule-25-41",
+      "text": "an elevator",
+      "guide": "uh-NEH-luh-vay-ter"
+    },
+    {
+      "id": "rule-25-42",
+      "text": "an engine",
+      "guide": "uh-NEN-jun"
+    },
+    {
+      "id": "rule-25-43",
+      "text": "an evening",
+      "guide": "uh-NEEV-ning"
+    },
+    {
+      "id": "rule-25-44",
+      "text": "an envelope",
+      "guide": "uh-NEN-vuh-lohp"
+    },
+    {
+      "id": "rule-25-45",
+      "text": "check it",
+      "guide": "CHEH-kit"
+    },
+    {
+      "id": "rule-25-46",
+      "text": "send it",
+      "guide": "SEN-dit"
+    },
+    {
+      "id": "rule-25-47",
+      "text": "call it",
+      "guide": "KAW-lit"
+    },
+    {
+      "id": "rule-25-48",
+      "text": "open it",
+      "guide": "OH-puh-nit"
+    },
+    {
+      "id": "rule-25-49",
+      "text": "start it",
+      "guide": "STAR-dit"
+    },
+    {
+      "id": "rule-25-50",
+      "text": "help us",
+      "guide": "HEL-pus"
+    },
+    {
+      "id": "rule-25-51",
+      "text": "ask about it",
+      "guide": "as-kuh-BOW-dit"
+    },
+    {
+      "id": "rule-25-52",
+      "text": "read it",
+      "guide": "REE-dit"
+    },
+    {
+      "id": "rule-25-53",
+      "text": "take it",
+      "guide": "TAY-kit"
+    },
+    {
+      "id": "rule-25-54",
+      "text": "make it",
+      "guide": "MAY-kit"
+    },
+    {
+      "id": "rule-25-55",
+      "text": "find it",
+      "guide": "FINE-dit"
+    },
+    {
+      "id": "rule-25-56",
+      "text": "keep it",
+      "guide": "KEE-pit"
+    },
+    {
+      "id": "rule-25-57",
+      "text": "need it",
+      "guide": "NEE-dit"
+    },
+    {
+      "id": "rule-25-58",
+      "text": "use it",
+      "guide": "YOO-zit"
+    },
+    {
+      "id": "rule-25-59",
+      "text": "hold it",
+      "guide": "HOHL-dit"
+    },
+    {
+      "id": "rule-25-60",
+      "text": "pick it",
+      "guide": "PIH-kit"
+    },
+    {
+      "id": "rule-25-61",
+      "text": "turn it",
+      "guide": "TUR-nit"
+    },
+    {
+      "id": "rule-25-62",
+      "text": "bring it",
+      "guide": "BRING-it"
+    },
+    {
+      "id": "rule-25-63",
+      "text": "leave it",
+      "guide": "LEE-vit"
+    },
+    {
+      "id": "rule-25-64",
+      "text": "close it",
+      "guide": "CLOH-zit"
+    },
+    {
+      "id": "rule-25-65",
+      "text": "save it",
+      "guide": "SAY-vit"
+    },
+    {
+      "id": "rule-25-66",
+      "text": "share it",
+      "guide": "SHEH-rit"
+    },
+    {
+      "id": "rule-25-67",
+      "text": "print it",
+      "guide": "PRIN-tit"
+    },
+    {
+      "id": "rule-25-68",
+      "text": "sign it",
+      "guide": "SIGH-nit"
+    },
+    {
+      "id": "rule-25-69",
+      "text": "fix it",
+      "guide": "FIK-sit"
+    },
+    {
+      "id": "rule-25-70",
+      "text": "move it",
+      "guide": "MOO-vit"
+    },
+    {
+      "id": "rule-25-71",
+      "text": "pack it",
+      "guide": "PA-kit"
+    },
+    {
+      "id": "rule-25-72",
+      "text": "ship it",
+      "guide": "SHIH-pit"
+    },
+    {
+      "id": "rule-25-73",
+      "text": "book it",
+      "guide": "BUU-kit"
+    },
+    {
+      "id": "rule-25-74",
+      "text": "pay it",
+      "guide": "PAY-it"
+    },
+    {
+      "id": "rule-25-75",
+      "text": "look at",
+      "guide": "LUU-kat"
+    },
+    {
+      "id": "rule-25-76",
+      "text": "want it",
+      "guide": "WAHN-tit"
+    },
+    {
+      "id": "rule-25-77",
+      "text": "tell us",
+      "guide": "TEH-lus"
+    },
+    {
+      "id": "rule-25-78",
+      "text": "show it",
+      "guide": "SHOH-wit"
+    },
+    {
+      "id": "rule-25-79",
+      "text": "give it",
+      "guide": "GIH-vit"
+    },
+    {
+      "id": "rule-25-80",
+      "text": "put it",
+      "guide": "PUU-dit"
+    },
+    {
+      "id": "rule-25-81",
+      "text": "set it",
+      "guide": "SEH-dit"
+    },
+    {
+      "id": "rule-25-82",
+      "text": "get it",
+      "guide": "GEH-dit"
+    },
+    {
+      "id": "rule-25-83",
+      "text": "let it",
+      "guide": "LEH-dit"
+    },
+    {
+      "id": "rule-25-84",
+      "text": "meet us",
+      "guide": "MEE-dus"
+    },
+    {
+      "id": "rule-25-85",
+      "text": "add it",
+      "guide": "A-dit"
+    },
+    {
+      "id": "rule-25-86",
+      "text": "drop it",
+      "guide": "DRAH-pit"
+    },
+    {
+      "id": "rule-25-87",
+      "text": "fill it",
+      "guide": "FIH-lit"
+    },
+    {
+      "id": "rule-25-88",
+      "text": "lock it",
+      "guide": "LAH-kit"
+    },
+    {
+      "id": "rule-25-89",
+      "text": "mail it",
+      "guide": "MAY-lit"
+    },
+    {
+      "id": "rule-25-90",
+      "text": "mark it",
+      "guide": "MAR-kit"
+    },
+    {
+      "id": "rule-25-91",
+      "text": "push it",
+      "guide": "PUU-shit"
+    },
+    {
+      "id": "rule-25-92",
+      "text": "pull it",
+      "guide": "PUU-lit"
+    },
+    {
+      "id": "rule-25-93",
+      "text": "stop it",
+      "guide": "STAH-pit"
+    },
+    {
+      "id": "rule-25-94",
+      "text": "test it",
+      "guide": "TES-tit"
+    },
+    {
+      "id": "rule-25-95",
+      "text": "try it",
+      "guide": "TRY-it"
+    },
+    {
+      "id": "rule-25-96",
+      "text": "watch it",
+      "guide": "WAH-chit"
+    },
+    {
+      "id": "rule-25-97",
+      "text": "clean it",
+      "guide": "KLEE-nit"
+    },
+    {
+      "id": "rule-25-98",
+      "text": "count it",
+      "guide": "KOWN-tit"
+    },
+    {
+      "id": "rule-25-99",
+      "text": "cover it",
+      "guide": "KUH-vuh-rit"
+    },
+    {
+      "id": "rule-25-100",
+      "text": "enter it",
+      "guide": "EN-er-it"
+    }
+  ],
+  "rule-26": [
+    {
+      "id": "rule-26-1",
+      "text": "want to go",
+      "guide": "WAHNT tuh GO"
+    },
+    {
+      "id": "rule-26-2",
+      "text": "need to check",
+      "guide": "NEED tuh CHEK"
+    },
+    {
+      "id": "rule-26-3",
+      "text": "going to call",
+      "guide": "GOH-ing tuh KAWL"
+    },
+    {
+      "id": "rule-26-4",
+      "text": "have to finish",
+      "guide": "HAV tuh FIH-nish"
+    },
+    {
+      "id": "rule-26-5",
+      "text": "try to help",
+      "guide": "TRY tuh HELP"
+    },
+    {
+      "id": "rule-26-6",
+      "text": "ready to start",
+      "guide": "REH-dee tuh START"
+    },
+    {
+      "id": "rule-26-7",
+      "text": "time to leave",
+      "guide": "TIME tuh LEEV"
+    },
+    {
+      "id": "rule-26-8",
+      "text": "easy to use",
+      "guide": "EE-zee tuh YOOZ"
+    },
+    {
+      "id": "rule-26-9",
+      "text": "for you",
+      "guide": "fer YOO"
+    },
+    {
+      "id": "rule-26-10",
+      "text": "for me",
+      "guide": "fer MEE"
+    },
+    {
+      "id": "rule-26-11",
+      "text": "for the team",
+      "guide": "fer thuh TEEM"
+    },
+    {
+      "id": "rule-26-12",
+      "text": "for a minute",
+      "guide": "fer uh MIH-nit"
+    },
+    {
+      "id": "rule-26-13",
+      "text": "thanks for calling",
+      "guide": "THANKS fer KAW-ling"
+    },
+    {
+      "id": "rule-26-14",
+      "text": "wait for it",
+      "guide": "WAYT fer it"
+    },
+    {
+      "id": "rule-26-15",
+      "text": "look for it",
+      "guide": "LUUK fer it"
+    },
+    {
+      "id": "rule-26-16",
+      "text": "ask for help",
+      "guide": "ASK fer HELP"
+    },
+    {
+      "id": "rule-26-17",
+      "text": "cup of tea",
+      "guide": "KUP uhv TEE"
+    },
+    {
+      "id": "rule-26-18",
+      "text": "lot of time",
+      "guide": "LAHT uhv TIME"
+    },
+    {
+      "id": "rule-26-19",
+      "text": "out of stock",
+      "guide": "OWT uhv STAHK"
+    },
+    {
+      "id": "rule-26-20",
+      "text": "kind of ready",
+      "guide": "KYND uhv REH-dee"
+    },
+    {
+      "id": "rule-26-21",
+      "text": "piece of cake",
+      "guide": "PEES uhv KAYK"
+    },
+    {
+      "id": "rule-26-22",
+      "text": "front of the office",
+      "guide": "FRUNT uhv thee AW-fis"
+    },
+    {
+      "id": "rule-26-23",
+      "text": "end of the day",
+      "guide": "END uhv thuh DAY"
+    },
+    {
+      "id": "rule-26-24",
+      "text": "one of them",
+      "guide": "WUN uhv them"
+    },
+    {
+      "id": "rule-26-25",
+      "text": "rock and roll",
+      "guide": "RAHK n ROHL"
+    },
+    {
+      "id": "rule-26-26",
+      "text": "bread and butter",
+      "guide": "BRED n BUH-ter"
+    },
+    {
+      "id": "rule-26-27",
+      "text": "black and white",
+      "guide": "BLAK n WIGHT"
+    },
+    {
+      "id": "rule-26-28",
+      "text": "come and see",
+      "guide": "KUM n SEE"
+    },
+    {
+      "id": "rule-26-29",
+      "text": "try and check",
+      "guide": "TRY n CHEK"
+    },
+    {
+      "id": "rule-26-30",
+      "text": "up and down",
+      "guide": "UP n DOWN"
+    },
+    {
+      "id": "rule-26-31",
+      "text": "now and then",
+      "guide": "NOW n THEN"
+    },
+    {
+      "id": "rule-26-32",
+      "text": "back and forth",
+      "guide": "BAK n FORTH"
+    },
+    {
+      "id": "rule-26-33",
+      "text": "I can help",
+      "guide": "eye k’n HELP"
+    },
+    {
+      "id": "rule-26-34",
+      "text": "we can start",
+      "guide": "wee k’n START"
+    },
+    {
+      "id": "rule-26-35",
+      "text": "you can call",
+      "guide": "yoo k’n KAWL"
+    },
+    {
+      "id": "rule-26-36",
+      "text": "they can wait",
+      "guide": "thay k’n WAYT"
+    },
+    {
+      "id": "rule-26-37",
+      "text": "I can send it",
+      "guide": "eye k’n SEN-dit"
+    },
+    {
+      "id": "rule-26-38",
+      "text": "we can check it",
+      "guide": "wee k’n CHEH-kit"
+    },
+    {
+      "id": "rule-26-39",
+      "text": "look at it",
+      "guide": "LUUK uht it"
+    },
+    {
+      "id": "rule-26-40",
+      "text": "look at this",
+      "guide": "LUUK uht THIS"
+    },
+    {
+      "id": "rule-26-41",
+      "text": "at the office",
+      "guide": "uht thee AW-fis"
+    },
+    {
+      "id": "rule-26-42",
+      "text": "at home",
+      "guide": "uht HOHM"
+    },
+    {
+      "id": "rule-26-43",
+      "text": "at work",
+      "guide": "uht WERK"
+    },
+    {
+      "id": "rule-26-44",
+      "text": "at noon",
+      "guide": "uht NOON"
+    },
+    {
+      "id": "rule-26-45",
+      "text": "at the end",
+      "guide": "uht thee END"
+    },
+    {
+      "id": "rule-26-46",
+      "text": "arrive at ten",
+      "guide": "uh-RIGHV uht TEN"
+    },
+    {
+      "id": "rule-26-47",
+      "text": "I want to send the update",
+      "guide": "eye WAHNT tuh SEND thee UP-dayt"
+    },
+    {
+      "id": "rule-26-48",
+      "text": "Please wait for the report",
+      "guide": "pleez WAYT fer thuh ri-PORT"
+    },
+    {
+      "id": "rule-26-49",
+      "text": "This is a lot of work",
+      "guide": "this iz uh LAHT uhv WERK"
+    },
+    {
+      "id": "rule-26-50",
+      "text": "Call and confirm",
+      "guide": "KAWL n kun-FERM"
+    },
+    {
+      "id": "rule-26-51",
+      "text": "I can review it",
+      "guide": "eye k’n rih-VYOO it"
+    },
+    {
+      "id": "rule-26-52",
+      "text": "Meet at the office",
+      "guide": "MEET uht thee AW-fis"
+    },
+    {
+      "id": "rule-26-53",
+      "text": "need to know",
+      "guide": "NEED tuh NOH"
+    },
+    {
+      "id": "rule-26-54",
+      "text": "plan to arrive",
+      "guide": "PLAN tuh uh-RIGHV"
+    },
+    {
+      "id": "rule-26-55",
+      "text": "hope to finish",
+      "guide": "HOHP tuh FIH-nish"
+    },
+    {
+      "id": "rule-26-56",
+      "text": "glad to help",
+      "guide": "GLAD tuh HELP"
+    },
+    {
+      "id": "rule-26-57",
+      "text": "able to join",
+      "guide": "AY-bul tuh JOYN"
+    },
+    {
+      "id": "rule-26-58",
+      "text": "about to start",
+      "guide": "uh-BOWT tuh START"
+    },
+    {
+      "id": "rule-26-59",
+      "text": "for today",
+      "guide": "fer tuh-DAY"
+    },
+    {
+      "id": "rule-26-60",
+      "text": "for tomorrow",
+      "guide": "fer tuh-MAH-roh"
+    },
+    {
+      "id": "rule-26-61",
+      "text": "for the client",
+      "guide": "fer thuh KLY-unt"
+    },
+    {
+      "id": "rule-26-62",
+      "text": "for a second",
+      "guide": "fer uh SEH-kund"
+    },
+    {
+      "id": "rule-26-63",
+      "text": "thanks for waiting",
+      "guide": "THANKS fer WAY-ting"
+    },
+    {
+      "id": "rule-26-64",
+      "text": "thanks for the update",
+      "guide": "THANKS fer thee UP-dayt"
+    },
+    {
+      "id": "rule-26-65",
+      "text": "some of them",
+      "guide": "SUM uhv them"
+    },
+    {
+      "id": "rule-26-66",
+      "text": "most of it",
+      "guide": "MOHST uhv it"
+    },
+    {
+      "id": "rule-26-67",
+      "text": "all of us",
+      "guide": "AWL uhv us"
+    },
+    {
+      "id": "rule-26-68",
+      "text": "out of time",
+      "guide": "OWT uhv TIME"
+    },
+    {
+      "id": "rule-26-69",
+      "text": "out of the office",
+      "guide": "OWT uhv thee AW-fis"
+    },
+    {
+      "id": "rule-26-70",
+      "text": "kind of busy",
+      "guide": "KYND uhv BIH-zee"
+    },
+    {
+      "id": "rule-26-71",
+      "text": "sort of ready",
+      "guide": "SORT uhv REH-dee"
+    },
+    {
+      "id": "rule-26-72",
+      "text": "top of the list",
+      "guide": "TAHP uhv thuh LIST"
+    },
+    {
+      "id": "rule-26-73",
+      "text": "salt and pepper",
+      "guide": "SAWLT n PEH-per"
+    },
+    {
+      "id": "rule-26-74",
+      "text": "sweet and sour",
+      "guide": "SWEET n SOW-er"
+    },
+    {
+      "id": "rule-26-75",
+      "text": "in and out",
+      "guide": "IN n OWT"
+    },
+    {
+      "id": "rule-26-76",
+      "text": "on and off",
+      "guide": "AHN n AWF"
+    },
+    {
+      "id": "rule-26-77",
+      "text": "here and there",
+      "guide": "HEER n THEHR"
+    },
+    {
+      "id": "rule-26-78",
+      "text": "more and more",
+      "guide": "MOR n MOR"
+    },
+    {
+      "id": "rule-26-79",
+      "text": "I can confirm",
+      "guide": "eye k’n kun-FERM"
+    },
+    {
+      "id": "rule-26-80",
+      "text": "we can deliver",
+      "guide": "wee k’n dih-LIH-ver"
+    },
+    {
+      "id": "rule-26-81",
+      "text": "you can check",
+      "guide": "yoo k’n CHEK"
+    },
+    {
+      "id": "rule-26-82",
+      "text": "they can join",
+      "guide": "thay k’n JOYN"
+    },
+    {
+      "id": "rule-26-83",
+      "text": "I can update it",
+      "guide": "eye k’n UP-dayt it"
+    },
+    {
+      "id": "rule-26-84",
+      "text": "we can finish today",
+      "guide": "wee k’n FIH-nish tuh-DAY"
+    },
+    {
+      "id": "rule-26-85",
+      "text": "look at the date",
+      "guide": "LUUK uht thuh DAYT"
+    },
+    {
+      "id": "rule-26-86",
+      "text": "look at the screen",
+      "guide": "LUUK uht thuh SKREEN"
+    },
+    {
+      "id": "rule-26-87",
+      "text": "at the start",
+      "guide": "uht thuh START"
+    },
+    {
+      "id": "rule-26-88",
+      "text": "at the meeting",
+      "guide": "uht thuh MEE-ting"
+    },
+    {
+      "id": "rule-26-89",
+      "text": "at lunch",
+      "guide": "uht LUNCH"
+    },
+    {
+      "id": "rule-26-90",
+      "text": "at five",
+      "guide": "uht FIVE"
+    },
+    {
+      "id": "rule-26-91",
+      "text": "stay at the hotel",
+      "guide": "STAY uht thuh hoh-TEL"
+    },
+    {
+      "id": "rule-26-92",
+      "text": "arrive at noon",
+      "guide": "uh-RIGHV uht NOON"
+    },
+    {
+      "id": "rule-26-93",
+      "text": "I need to call the client",
+      "guide": "eye NEED tuh KAWL thuh KLY-unt"
+    },
+    {
+      "id": "rule-26-94",
+      "text": "Please look for the invoice",
+      "guide": "pleez LUUK fer thee IN-voys"
+    },
+    {
+      "id": "rule-26-95",
+      "text": "We are out of time",
+      "guide": "wee er OWT uhv TIME"
+    },
+    {
+      "id": "rule-26-96",
+      "text": "Sign and send it",
+      "guide": "SINE n SEN-dit"
+    },
+    {
+      "id": "rule-26-97",
+      "text": "I can hold on",
+      "guide": "eye k’n hohl-DAHN"
+    },
+    {
+      "id": "rule-26-98",
+      "text": "See you at the office",
+      "guide": "SEE yoo uht thee AW-fis"
+    },
+    {
+      "id": "rule-26-99",
+      "text": "a bit of help",
+      "guide": "uh BIT uhv HELP"
+    },
+    {
+      "id": "rule-26-100",
+      "text": "a cup of coffee",
+      "guide": "uh KUP uhv KAW-fee"
+    }
+  ],
+  "rule-27": [
+    {
+      "id": "rule-27-1",
+      "text": "I'm ready",
+      "guide": "Client-Call Safe: EYE-m REH-dee"
+    },
+    {
+      "id": "rule-27-2",
+      "text": "I'm on the call",
+      "guide": "Client-Call Safe: EYE-m ahn thuh KAWL"
+    },
+    {
+      "id": "rule-27-3",
+      "text": "you're all set",
+      "guide": "Client-Call Safe: YOOR awl SET"
+    },
+    {
+      "id": "rule-27-4",
+      "text": "you're confirmed",
+      "guide": "Client-Call Safe: YOOR kun-FERMD"
+    },
+    {
+      "id": "rule-27-5",
+      "text": "we've confirmed",
+      "guide": "Client-Call Safe: WEEV kun-FERMD"
+    },
+    {
+      "id": "rule-27-6",
+      "text": "we've updated it",
+      "guide": "Client-Call Safe: WEEV UP-day-tid it"
+    },
+    {
+      "id": "rule-27-7",
+      "text": "didn't arrive",
+      "guide": "Client-Call Safe: DIH-dnt uh-RIGHV"
+    },
+    {
+      "id": "rule-27-8",
+      "text": "didn't change",
+      "guide": "Client-Call Safe: DIH-dnt CHAYNJ"
+    },
+    {
+      "id": "rule-27-9",
+      "text": "wouldn't change",
+      "guide": "Client-Call Safe: WUUD-nt CHAYNJ"
+    },
+    {
+      "id": "rule-27-10",
+      "text": "wouldn't miss it",
+      "guide": "Client-Call Safe: WUUD-nt MIS it"
+    },
+    {
+      "id": "rule-27-11",
+      "text": "that's correct",
+      "guide": "Client-Call Safe: THATS kuh-REKT"
+    },
+    {
+      "id": "rule-27-12",
+      "text": "that's the update",
+      "guide": "Client-Call Safe: THATS thee UP-dayt"
+    },
+    {
+      "id": "rule-27-13",
+      "text": "I'll send it",
+      "guide": "Client-Call Safe: EYE-ul SEN-dit"
+    },
+    {
+      "id": "rule-27-14",
+      "text": "I'll check now",
+      "guide": "Client-Call Safe: EYE-ul CHEK NOW"
+    },
+    {
+      "id": "rule-27-15",
+      "text": "we'll start",
+      "guide": "Client-Call Safe: WEEL START"
+    },
+    {
+      "id": "rule-27-16",
+      "text": "we'll confirm",
+      "guide": "Client-Call Safe: WEEL kun-FERM"
+    },
+    {
+      "id": "rule-27-17",
+      "text": "they're ready",
+      "guide": "Client-Call Safe: THEHR REH-dee"
+    },
+    {
+      "id": "rule-27-18",
+      "text": "they're on the way",
+      "guide": "Client-Call Safe: THEHR ahn thuh WAY"
+    },
+    {
+      "id": "rule-27-19",
+      "text": "it's ready",
+      "guide": "Client-Call Safe: ITS REH-dee"
+    },
+    {
+      "id": "rule-27-20",
+      "text": "it's confirmed",
+      "guide": "Client-Call Safe: ITS kun-FERMD"
+    },
+    {
+      "id": "rule-27-21",
+      "text": "can't wait",
+      "guide": "Client-Call Safe: KANT WAYT"
+    },
+    {
+      "id": "rule-27-22",
+      "text": "can't change it",
+      "guide": "Client-Call Safe: KANT CHAYNJ it"
+    },
+    {
+      "id": "rule-27-23",
+      "text": "don't worry",
+      "guide": "Client-Call Safe: DOHNT WER-ee"
+    },
+    {
+      "id": "rule-27-24",
+      "text": "don't forget",
+      "guide": "Client-Call Safe: DOHNT fer-GET"
+    },
+    {
+      "id": "rule-27-25",
+      "text": "isn't ready",
+      "guide": "Client-Call Safe: IH-znt REH-dee"
+    },
+    {
+      "id": "rule-27-26",
+      "text": "aren't available",
+      "guide": "Client-Call Safe: ARNT uh-VAY-luh-bul"
+    },
+    {
+      "id": "rule-27-27",
+      "text": "wasn't ready",
+      "guide": "Client-Call Safe: WUH-znt REH-dee"
+    },
+    {
+      "id": "rule-27-28",
+      "text": "weren't sure",
+      "guide": "Client-Call Safe: WERNT SHOOR"
+    },
+    {
+      "id": "rule-27-29",
+      "text": "hasn't arrived",
+      "guide": "Client-Call Safe: HA-znt uh-RIGHVD"
+    },
+    {
+      "id": "rule-27-30",
+      "text": "haven't checked",
+      "guide": "Client-Call Safe: HA-vnt CHEKT"
+    },
+    {
+      "id": "rule-27-31",
+      "text": "hadn't started",
+      "guide": "Client-Call Safe: HA-dnt STAR-tid"
+    },
+    {
+      "id": "rule-27-32",
+      "text": "let's begin",
+      "guide": "Client-Call Safe: LETS bih-GIN"
+    },
+    {
+      "id": "rule-27-33",
+      "text": "let's confirm",
+      "guide": "Client-Call Safe: LETS kun-FERM"
+    },
+    {
+      "id": "rule-27-34",
+      "text": "there's an update",
+      "guide": "Client-Call Safe: THEHRZ uh-NUP-dayt"
+    },
+    {
+      "id": "rule-27-35",
+      "text": "here's the plan",
+      "guide": "Client-Call Safe: HEERZ thuh PLAN"
+    },
+    {
+      "id": "rule-27-36",
+      "text": "who's calling",
+      "guide": "Client-Call Safe: HOOZ KAW-ling"
+    },
+    {
+      "id": "rule-27-37",
+      "text": "what's next",
+      "guide": "Client-Call Safe: WUTS NEKST"
+    },
+    {
+      "id": "rule-27-38",
+      "text": "where's the file",
+      "guide": "Client-Call Safe: WHERZ thuh FILE"
+    },
+    {
+      "id": "rule-27-39",
+      "text": "how's the order",
+      "guide": "Client-Call Safe: HOWZ thee AWR-der"
+    },
+    {
+      "id": "rule-27-40",
+      "text": "I'd like to confirm",
+      "guide": "Client-Call Safe: EYED like tuh kun-FERM"
+    },
+    {
+      "id": "rule-27-41",
+      "text": "you'd prefer Friday",
+      "guide": "Client-Call Safe: YOOD prih-FER FRY-day"
+    },
+    {
+      "id": "rule-27-42",
+      "text": "we'd be happy to help",
+      "guide": "Client-Call Safe: WEED bee HA-pee tuh HELP"
+    },
+    {
+      "id": "rule-27-43",
+      "text": "they'll arrive today",
+      "guide": "Client-Call Safe: THEY-ul uh-RIGHV tuh-DAY"
+    },
+    {
+      "id": "rule-27-44",
+      "text": "it'll be ready",
+      "guide": "Client-Call Safe: IH-tul bee REH-dee"
+    },
+    {
+      "id": "rule-27-45",
+      "text": "shouldn't take long",
+      "guide": "Client-Call Safe: SHUUD-nt tayk LAWNG"
+    },
+    {
+      "id": "rule-27-46",
+      "text": "couldn't find it",
+      "guide": "Client-Call Safe: KUUD-nt FIND it"
+    },
+    {
+      "id": "rule-27-47",
+      "text": "I've checked it",
+      "guide": "Client-Call Safe: EYEV CHEKT it"
+    },
+    {
+      "id": "rule-27-48",
+      "text": "you've got it",
+      "guide": "Client-Call Safe: YOOV GAHT it"
+    },
+    {
+      "id": "rule-27-49",
+      "text": "they've confirmed",
+      "guide": "Client-Call Safe: THEYV kun-FERMD"
+    },
+    {
+      "id": "rule-27-50",
+      "text": "that's all for now",
+      "guide": "Client-Call Safe: THATS AWL fer NOW"
+    },
+    {
+      "id": "rule-27-51",
+      "text": "gonna call",
+      "guide": "Casual Only: GUH-nuh KAWL"
+    },
+    {
+      "id": "rule-27-52",
+      "text": "gonna check",
+      "guide": "Casual Only: GUH-nuh CHEK"
+    },
+    {
+      "id": "rule-27-53",
+      "text": "gonna send it",
+      "guide": "Casual Only: GUH-nuh SEN-dit"
+    },
+    {
+      "id": "rule-27-54",
+      "text": "gonna be late",
+      "guide": "Casual Only: GUH-nuh bee LAYT"
+    },
+    {
+      "id": "rule-27-55",
+      "text": "wanna check",
+      "guide": "Casual Only: WAH-nuh CHEK"
+    },
+    {
+      "id": "rule-27-56",
+      "text": "wanna go",
+      "guide": "Casual Only: WAH-nuh GOH"
+    },
+    {
+      "id": "rule-27-57",
+      "text": "wanna help",
+      "guide": "Casual Only: WAH-nuh HELP"
+    },
+    {
+      "id": "rule-27-58",
+      "text": "wanna see it",
+      "guide": "Casual Only: WAH-nuh SEE it"
+    },
+    {
+      "id": "rule-27-59",
+      "text": "gotta go",
+      "guide": "Casual Only: GAH-tuh GOH"
+    },
+    {
+      "id": "rule-27-60",
+      "text": "gotta check",
+      "guide": "Casual Only: GAH-tuh CHEK"
+    },
+    {
+      "id": "rule-27-61",
+      "text": "gotta finish",
+      "guide": "Casual Only: GAH-tuh FIH-nish"
+    },
+    {
+      "id": "rule-27-62",
+      "text": "gotta run",
+      "guide": "Casual Only: GAH-tuh RUN"
+    },
+    {
+      "id": "rule-27-63",
+      "text": "did you see it",
+      "guide": "Casual Only blend: DIH-juh SEE it"
+    },
+    {
+      "id": "rule-27-64",
+      "text": "did you call",
+      "guide": "Casual Only blend: DIH-juh KAWL"
+    },
+    {
+      "id": "rule-27-65",
+      "text": "did you check",
+      "guide": "Casual Only blend: DIH-juh CHEK"
+    },
+    {
+      "id": "rule-27-66",
+      "text": "would you mind",
+      "guide": "Casual Only blend: WUU-juh MYND"
+    },
+    {
+      "id": "rule-27-67",
+      "text": "would you like that",
+      "guide": "Casual Only blend: WUU-juh LIKE that"
+    },
+    {
+      "id": "rule-27-68",
+      "text": "would you send it",
+      "guide": "Casual Only blend: WUU-juh SEN-dit"
+    },
+    {
+      "id": "rule-27-69",
+      "text": "kinda busy",
+      "guide": "Casual Only: KYNE-duh BIH-zee"
+    },
+    {
+      "id": "rule-27-70",
+      "text": "kinda ready",
+      "guide": "Casual Only: KYNE-duh REH-dee"
+    },
+    {
+      "id": "rule-27-71",
+      "text": "sorta done",
+      "guide": "Casual Only: SOR-tuh DUN"
+    },
+    {
+      "id": "rule-27-72",
+      "text": "sorta ready",
+      "guide": "Casual Only: SOR-tuh REH-dee"
+    },
+    {
+      "id": "rule-27-73",
+      "text": "lemme check",
+      "guide": "Casual Only: LEH-mee CHEK"
+    },
+    {
+      "id": "rule-27-74",
+      "text": "lemme see",
+      "guide": "Casual Only: LEH-mee SEE"
+    },
+    {
+      "id": "rule-27-75",
+      "text": "gimme a minute",
+      "guide": "Casual Only: GIH-mee uh MIH-nit"
+    },
+    {
+      "id": "rule-27-76",
+      "text": "gimme a second",
+      "guide": "Casual Only: GIH-mee uh SEH-kund"
+    },
+    {
+      "id": "rule-27-77",
+      "text": "outta time",
+      "guide": "Casual Only: OW-tuh TIME"
+    },
+    {
+      "id": "rule-27-78",
+      "text": "outta stock",
+      "guide": "Casual Only: OW-tuh STAHK"
+    },
+    {
+      "id": "rule-27-79",
+      "text": "shoulda called",
+      "guide": "Casual Only: SHUU-duh KAWLD"
+    },
+    {
+      "id": "rule-27-80",
+      "text": "coulda helped",
+      "guide": "Casual Only: KUU-duh HELPT"
+    },
+    {
+      "id": "rule-27-81",
+      "text": "woulda worked",
+      "guide": "Casual Only: WUU-duh WERKT"
+    },
+    {
+      "id": "rule-27-82",
+      "text": "hafta go",
+      "guide": "Casual Only: HAF-tuh GOH"
+    },
+    {
+      "id": "rule-27-83",
+      "text": "hasta wait",
+      "guide": "Casual Only: HAS-tuh WAYT"
+    },
+    {
+      "id": "rule-27-84",
+      "text": "useta work here",
+      "guide": "Casual Only: YOOS-tuh WERK HEER"
+    },
+    {
+      "id": "rule-27-85",
+      "text": "dunno yet",
+      "guide": "Casual Only: duh-NOH YET"
+    },
+    {
+      "id": "rule-27-86",
+      "text": "I'm gonna call",
+      "guide": "Casual Only: EYE-m GUH-nuh KAWL"
+    },
+    {
+      "id": "rule-27-87",
+      "text": "we're gonna start",
+      "guide": "Casual Only: WEER GUH-nuh START"
+    },
+    {
+      "id": "rule-27-88",
+      "text": "I wanna check",
+      "guide": "Casual Only: eye WAH-nuh CHEK"
+    },
+    {
+      "id": "rule-27-89",
+      "text": "we wanna help",
+      "guide": "Casual Only: wee WAH-nuh HELP"
+    },
+    {
+      "id": "rule-27-90",
+      "text": "I gotta finish",
+      "guide": "Casual Only: eye GAH-tuh FIH-nish"
+    },
+    {
+      "id": "rule-27-91",
+      "text": "you gotta see this",
+      "guide": "Casual Only: yoo GAH-tuh SEE this"
+    },
+    {
+      "id": "rule-27-92",
+      "text": "did you get it",
+      "guide": "Casual Only blend: DIH-juh GEH-dit"
+    },
+    {
+      "id": "rule-27-93",
+      "text": "did you send it",
+      "guide": "Casual Only blend: DIH-juh SEN-dit"
+    },
+    {
+      "id": "rule-27-94",
+      "text": "would you check it",
+      "guide": "Casual Only blend: WUU-juh CHEH-kit"
+    },
+    {
+      "id": "rule-27-95",
+      "text": "lemme know",
+      "guide": "Casual Only: LEH-mee NOH"
+    },
+    {
+      "id": "rule-27-96",
+      "text": "gimme a call",
+      "guide": "Casual Only: GIH-mee uh KAWL"
+    },
+    {
+      "id": "rule-27-97",
+      "text": "outta the office",
+      "guide": "Casual Only: OW-tuh thee AW-fis"
+    },
+    {
+      "id": "rule-27-98",
+      "text": "kinda late",
+      "guide": "Casual Only: KYNE-duh LAYT"
+    },
+    {
+      "id": "rule-27-99",
+      "text": "sorta busy",
+      "guide": "Casual Only: SOR-tuh BIH-zee"
+    },
+    {
+      "id": "rule-27-100",
+      "text": "shoulda known",
+      "guide": "Casual Only: SHUU-duh NOHN"
+    }
+  ],
+  "rule-28": [
+    {
+      "id": "rule-28-1",
+      "text": "I need the report.",
+      "guide": "NEED and rePORT stronger; voice falls"
+    },
+    {
+      "id": "rule-28-2",
+      "text": "Are you ready?",
+      "guide": "READy stronger; voice rises"
+    },
+    {
+      "id": "rule-28-3",
+      "text": "Where is the office?",
+      "guide": "WHERE and OFfice stronger; voice falls"
+    },
+    {
+      "id": "rule-28-4",
+      "text": "I cannot change the date.",
+      "guide": "CANnot and DATE stronger; voice falls"
+    },
+    {
+      "id": "rule-28-5",
+      "text": "The update is ready.",
+      "guide": "UPdate and READy stronger; voice falls"
+    },
+    {
+      "id": "rule-28-6",
+      "text": "Please send the invoice.",
+      "guide": "SEND and INvoice stronger; voice falls"
+    },
+    {
+      "id": "rule-28-7",
+      "text": "Can you confirm the order?",
+      "guide": "conFIRM and ORder stronger; voice rises"
+    },
+    {
+      "id": "rule-28-8",
+      "text": "When does the meeting start?",
+      "guide": "WHEN and STARTs stronger; voice falls"
+    },
+    {
+      "id": "rule-28-9",
+      "text": "I will call the client.",
+      "guide": "CALL and CLIent stronger; voice falls"
+    },
+    {
+      "id": "rule-28-10",
+      "text": "Is the payment complete?",
+      "guide": "PAYment and comPLETE stronger; voice rises"
+    },
+    {
+      "id": "rule-28-11",
+      "text": "Why is the file missing?",
+      "guide": "WHY and MISsing stronger; voice falls"
+    },
+    {
+      "id": "rule-28-12",
+      "text": "We finished the review.",
+      "guide": "FINished and reVIEW stronger; voice falls"
+    },
+    {
+      "id": "rule-28-13",
+      "text": "Do you have a minute?",
+      "guide": "HAVE and MINute stronger; voice rises"
+    },
+    {
+      "id": "rule-28-14",
+      "text": "How can I help you?",
+      "guide": "HOW and HELP stronger; voice falls"
+    },
+    {
+      "id": "rule-28-15",
+      "text": "The client approved the plan.",
+      "guide": "CLIent, apPROVED, and PLAN stronger; voice falls"
+    },
+    {
+      "id": "rule-28-16",
+      "text": "Could you repeat that?",
+      "guide": "rePEAT stronger; voice rises"
+    },
+    {
+      "id": "rule-28-17",
+      "text": "Who is joining the call?",
+      "guide": "WHO and JOINing stronger; voice falls"
+    },
+    {
+      "id": "rule-28-18",
+      "text": "I never received the email.",
+      "guide": "NEver and EEmail stronger; voice falls"
+    },
+    {
+      "id": "rule-28-19",
+      "text": "The new schedule works.",
+      "guide": "NEW and SCHEDule stronger; voice falls"
+    },
+    {
+      "id": "rule-28-20",
+      "text": "Are we still on for Friday?",
+      "guide": "STILL and FRIday stronger; voice rises"
+    },
+    {
+      "id": "rule-28-21",
+      "text": "What time is the delivery?",
+      "guide": "WHAT and deLIVery stronger; voice falls"
+    },
+    {
+      "id": "rule-28-22",
+      "text": "I already sent the details.",
+      "guide": "alREADy and DEtails stronger; voice falls"
+    },
+    {
+      "id": "rule-28-23",
+      "text": "Is anyone available now?",
+      "guide": "ANyone and aVAILable stronger; voice rises"
+    },
+    {
+      "id": "rule-28-24",
+      "text": "Which option do you prefer?",
+      "guide": "WHICH and preFER stronger; voice falls"
+    },
+    {
+      "id": "rule-28-25",
+      "text": "We cannot ship today.",
+      "guide": "CANnot and SHIP stronger; voice falls"
+    },
+    {
+      "id": "rule-28-26",
+      "text": "The price includes tax.",
+      "guide": "PRICE and TAX stronger; voice falls"
+    },
+    {
+      "id": "rule-28-27",
+      "text": "Did the package arrive?",
+      "guide": "PACKage and arRIVE stronger; voice rises"
+    },
+    {
+      "id": "rule-28-28",
+      "text": "Where should I sign?",
+      "guide": "WHERE and SIGN stronger; voice falls"
+    },
+    {
+      "id": "rule-28-29",
+      "text": "I need a clear answer.",
+      "guide": "NEED and ANswer stronger; voice falls"
+    },
+    {
+      "id": "rule-28-30",
+      "text": "Can we move the meeting?",
+      "guide": "MOVE and MEETing stronger; voice rises"
+    },
+    {
+      "id": "rule-28-31",
+      "text": "The team is ready now.",
+      "guide": "TEAM and READy stronger; voice falls"
+    },
+    {
+      "id": "rule-28-32",
+      "text": "Would Friday work for you?",
+      "guide": "FRIday and WORK stronger; voice rises"
+    },
+    {
+      "id": "rule-28-33",
+      "text": "I don't have the file.",
+      "guide": "DON'T and FILE stronger; voice falls"
+    },
+    {
+      "id": "rule-28-34",
+      "text": "Please hold for a moment.",
+      "guide": "HOLD and MOment stronger; voice falls"
+    },
+    {
+      "id": "rule-28-35",
+      "text": "Is this the right address?",
+      "guide": "RIGHT and ADdress stronger; voice rises"
+    },
+    {
+      "id": "rule-28-36",
+      "text": "How long will it take?",
+      "guide": "HOW and TAKE stronger; voice falls"
+    },
+    {
+      "id": "rule-28-37",
+      "text": "We solved the issue.",
+      "guide": "SOLVED and ISsue stronger; voice falls"
+    },
+    {
+      "id": "rule-28-38",
+      "text": "Are the numbers correct?",
+      "guide": "NUMbers and corRECT stronger; voice rises"
+    },
+    {
+      "id": "rule-28-39",
+      "text": "I want a simple update.",
+      "guide": "WANT and UPdate stronger; voice falls"
+    },
+    {
+      "id": "rule-28-40",
+      "text": "Who approved the change?",
+      "guide": "WHO and CHANGE stronger; voice falls"
+    },
+    {
+      "id": "rule-28-41",
+      "text": "The order is delayed.",
+      "guide": "ORder and deLAYED stronger; voice falls"
+    },
+    {
+      "id": "rule-28-42",
+      "text": "Can I leave a message?",
+      "guide": "LEAVE and MESsage stronger; voice rises"
+    },
+    {
+      "id": "rule-28-43",
+      "text": "Please check the total.",
+      "guide": "CHECK and TOtal stronger; voice falls"
+    },
+    {
+      "id": "rule-28-44",
+      "text": "I will send it today.",
+      "guide": "SEND and toDAY stronger; voice falls"
+    },
+    {
+      "id": "rule-28-45",
+      "text": "Is the room available?",
+      "guide": "ROOM and aVAILable stronger; voice rises"
+    },
+    {
+      "id": "rule-28-46",
+      "text": "Why did the call drop?",
+      "guide": "WHY and DROP stronger; voice falls"
+    },
+    {
+      "id": "rule-28-47",
+      "text": "We need more time.",
+      "guide": "NEED and TIME stronger; voice falls"
+    },
+    {
+      "id": "rule-28-48",
+      "text": "Do you understand the plan?",
+      "guide": "underSTAND and PLAN stronger; voice rises"
+    },
+    {
+      "id": "rule-28-49",
+      "text": "The report looks good.",
+      "guide": "rePORT and GOOD stronger; voice falls"
+    },
+    {
+      "id": "rule-28-50",
+      "text": "When can we start?",
+      "guide": "WHEN and START stronger; voice falls"
+    },
+    {
+      "id": "rule-28-51",
+      "text": "I cannot open the file.",
+      "guide": "CANnot and FILE stronger; voice falls"
+    },
+    {
+      "id": "rule-28-52",
+      "text": "Please confirm your name.",
+      "guide": "conFIRM and NAME stronger; voice falls"
+    },
+    {
+      "id": "rule-28-53",
+      "text": "Are you calling about the order?",
+      "guide": "CALLing and ORder stronger; voice rises"
+    },
+    {
+      "id": "rule-28-54",
+      "text": "The meeting starts at ten.",
+      "guide": "MEETing and TEN stronger; voice falls"
+    },
+    {
+      "id": "rule-28-55",
+      "text": "Could we try again?",
+      "guide": "TRY and aGAIN stronger; voice rises"
+    },
+    {
+      "id": "rule-28-56",
+      "text": "I found the missing page.",
+      "guide": "FOUND and PAGE stronger; voice falls"
+    },
+    {
+      "id": "rule-28-57",
+      "text": "What is the next step?",
+      "guide": "WHAT and STEP stronger; voice falls"
+    },
+    {
+      "id": "rule-28-58",
+      "text": "We will review it tonight.",
+      "guide": "reVIEW and toNIGHT stronger; voice falls"
+    },
+    {
+      "id": "rule-28-59",
+      "text": "Is the invoice attached?",
+      "guide": "INvoice and atTACHED stronger; voice rises"
+    },
+    {
+      "id": "rule-28-60",
+      "text": "Please wait on the line.",
+      "guide": "WAIT and LINE stronger; voice falls"
+    },
+    {
+      "id": "rule-28-61",
+      "text": "I don't agree with that date.",
+      "guide": "DON'T and DATE stronger; voice falls"
+    },
+    {
+      "id": "rule-28-62",
+      "text": "Can you hear me clearly?",
+      "guide": "HEAR and CLEARly stronger; voice rises"
+    },
+    {
+      "id": "rule-28-63",
+      "text": "The client needs an update.",
+      "guide": "CLIent and UPdate stronger; voice falls"
+    },
+    {
+      "id": "rule-28-64",
+      "text": "Where did you save it?",
+      "guide": "WHERE and SAVE stronger; voice falls"
+    },
+    {
+      "id": "rule-28-65",
+      "text": "We finished ahead of schedule.",
+      "guide": "FINished and SCHEDule stronger; voice falls"
+    },
+    {
+      "id": "rule-28-66",
+      "text": "Would you like a copy?",
+      "guide": "LIKE and COpy stronger; voice rises"
+    },
+    {
+      "id": "rule-28-67",
+      "text": "I already confirmed Friday.",
+      "guide": "alREADy and FRIday stronger; voice falls"
+    },
+    {
+      "id": "rule-28-68",
+      "text": "How soon can you send it?",
+      "guide": "HOW and SEND stronger; voice falls"
+    },
+    {
+      "id": "rule-28-69",
+      "text": "The payment went through.",
+      "guide": "PAYment and THROUGH stronger; voice falls"
+    },
+    {
+      "id": "rule-28-70",
+      "text": "Are the files ready?",
+      "guide": "FILES and READy stronger; voice rises"
+    },
+    {
+      "id": "rule-28-71",
+      "text": "Please keep me posted.",
+      "guide": "KEEP and POSTed stronger; voice falls"
+    },
+    {
+      "id": "rule-28-72",
+      "text": "I never got the invite.",
+      "guide": "NEver and INvite stronger; voice falls"
+    },
+    {
+      "id": "rule-28-73",
+      "text": "Can we start the review?",
+      "guide": "START and reVIEW stronger; voice rises"
+    },
+    {
+      "id": "rule-28-74",
+      "text": "The address is correct.",
+      "guide": "ADdress and corRECT stronger; voice falls"
+    },
+    {
+      "id": "rule-28-75",
+      "text": "Who will lead the call?",
+      "guide": "WHO and LEAD stronger; voice falls"
+    },
+    {
+      "id": "rule-28-76",
+      "text": "I need the final total.",
+      "guide": "NEED and TOtal stronger; voice falls"
+    },
+    {
+      "id": "rule-28-77",
+      "text": "Is Friday still possible?",
+      "guide": "FRIday and POSsible stronger; voice rises"
+    },
+    {
+      "id": "rule-28-78",
+      "text": "Please send a short summary.",
+      "guide": "SEND and SUMmary stronger; voice falls"
+    },
+    {
+      "id": "rule-28-79",
+      "text": "We cannot change the price.",
+      "guide": "CANnot and PRICE stronger; voice falls"
+    },
+    {
+      "id": "rule-28-80",
+      "text": "Did you get my email?",
+      "guide": "GET and EEmail stronger; voice rises"
+    },
+    {
+      "id": "rule-28-81",
+      "text": "The team will join at noon.",
+      "guide": "TEAM and NOON stronger; voice falls"
+    },
+    {
+      "id": "rule-28-82",
+      "text": "What should I prepare?",
+      "guide": "WHAT and prePARE stronger; voice falls"
+    },
+    {
+      "id": "rule-28-83",
+      "text": "I will check the calendar.",
+      "guide": "CHECK and CALendar stronger; voice falls"
+    },
+    {
+      "id": "rule-28-84",
+      "text": "Are you free after lunch?",
+      "guide": "FREE and LUNCH stronger; voice rises"
+    },
+    {
+      "id": "rule-28-85",
+      "text": "Please call me back.",
+      "guide": "CALL and BACK stronger; voice falls"
+    },
+    {
+      "id": "rule-28-86",
+      "text": "The update is almost done.",
+      "guide": "UPdate and DONE stronger; voice falls"
+    },
+    {
+      "id": "rule-28-87",
+      "text": "Could you hold for a second?",
+      "guide": "HOLD and SECond stronger; voice rises"
+    },
+    {
+      "id": "rule-28-88",
+      "text": "I don't see the attachment.",
+      "guide": "DON'T and atTACHment stronger; voice falls"
+    },
+    {
+      "id": "rule-28-89",
+      "text": "Where is the tracking number?",
+      "guide": "WHERE and NUMber stronger; voice falls"
+    },
+    {
+      "id": "rule-28-90",
+      "text": "We approved the request.",
+      "guide": "apPROVED and reQUEST stronger; voice falls"
+    },
+    {
+      "id": "rule-28-91",
+      "text": "Is the link working?",
+      "guide": "LINK and WORKing stronger; voice rises"
+    },
+    {
+      "id": "rule-28-92",
+      "text": "Please share the agenda.",
+      "guide": "SHARE and aGENda stronger; voice falls"
+    },
+    {
+      "id": "rule-28-93",
+      "text": "I need a quiet room.",
+      "guide": "NEED and ROOM stronger; voice falls"
+    },
+    {
+      "id": "rule-28-94",
+      "text": "Can you send the notes?",
+      "guide": "SEND and NOTES stronger; voice rises"
+    },
+    {
+      "id": "rule-28-95",
+      "text": "The call starts in five minutes.",
+      "guide": "CALL and FIVE stronger; voice falls"
+    },
+    {
+      "id": "rule-28-96",
+      "text": "Why is the order late?",
+      "guide": "WHY and LATE stronger; voice falls"
+    },
+    {
+      "id": "rule-28-97",
+      "text": "We will finish today.",
+      "guide": "FINish and toDAY stronger; voice falls"
+    },
+    {
+      "id": "rule-28-98",
+      "text": "Do you need anything else?",
+      "guide": "NEED and ELSE stronger; voice rises"
+    },
+    {
+      "id": "rule-28-99",
+      "text": "The report is on your desk.",
+      "guide": "rePORT and DESK stronger; voice falls"
+    },
+    {
+      "id": "rule-28-100",
+      "text": "Please confirm the time.",
+      "guide": "conFIRM and TIME stronger; voice falls"
+    }
+  ],
+  "rule-29": [
+    {
+      "id": "rule-29-1",
+      "text": "be able",
+      "guide": "bee-YAY-bul"
+    },
+    {
+      "id": "rule-29-2",
+      "text": "the office",
+      "guide": "thee-YAW-fis"
+    },
+    {
+      "id": "rule-29-3",
+      "text": "see it",
+      "guide": "see-YIT"
+    },
+    {
+      "id": "rule-29-4",
+      "text": "go on",
+      "guide": "goh-WAHN"
+    },
+    {
+      "id": "rule-29-5",
+      "text": "do it",
+      "guide": "doo-WIT"
+    },
+    {
+      "id": "rule-29-6",
+      "text": "two of",
+      "guide": "too-WUHV"
+    },
+    {
+      "id": "rule-29-7",
+      "text": "the apple",
+      "guide": "thee-YA-pul"
+    },
+    {
+      "id": "rule-29-8",
+      "text": "the update",
+      "guide": "thee-YUP-dayt"
+    },
+    {
+      "id": "rule-29-9",
+      "text": "the order",
+      "guide": "thee-YAWR-der"
+    },
+    {
+      "id": "rule-29-10",
+      "text": "the hour",
+      "guide": "thee-YOW-er"
+    },
+    {
+      "id": "rule-29-11",
+      "text": "the email",
+      "guide": "thee-YEE-mayl"
+    },
+    {
+      "id": "rule-29-12",
+      "text": "the offer",
+      "guide": "thee-YAW-fer"
+    },
+    {
+      "id": "rule-29-13",
+      "text": "the answer",
+      "guide": "thee-YAN-ser"
+    },
+    {
+      "id": "rule-29-14",
+      "text": "the idea",
+      "guide": "thee-yigh-DEE-uh"
+    },
+    {
+      "id": "rule-29-15",
+      "text": "the issue",
+      "guide": "thee-YIH-shoo"
+    },
+    {
+      "id": "rule-29-16",
+      "text": "the item",
+      "guide": "thee-YIGH-tum"
+    },
+    {
+      "id": "rule-29-17",
+      "text": "the account",
+      "guide": "thee-yuh-KOWNT"
+    },
+    {
+      "id": "rule-29-18",
+      "text": "the address",
+      "guide": "thee-YA-drehs"
+    },
+    {
+      "id": "rule-29-19",
+      "text": "the option",
+      "guide": "thee-YAHP-shun"
+    },
+    {
+      "id": "rule-29-20",
+      "text": "the invoice",
+      "guide": "thee-YIN-voys"
+    },
+    {
+      "id": "rule-29-21",
+      "text": "the event",
+      "guide": "thee-yih-VENT"
+    },
+    {
+      "id": "rule-29-22",
+      "text": "the error",
+      "guide": "thee-YEH-rer"
+    },
+    {
+      "id": "rule-29-23",
+      "text": "the area",
+      "guide": "thee-YEH-ree-uh"
+    },
+    {
+      "id": "rule-29-24",
+      "text": "the agent",
+      "guide": "thee-YAY-junt"
+    },
+    {
+      "id": "rule-29-25",
+      "text": "the amount",
+      "guide": "thee-yuh-MOWNT"
+    },
+    {
+      "id": "rule-29-26",
+      "text": "the example",
+      "guide": "thee-yig-ZAM-pul"
+    },
+    {
+      "id": "rule-29-27",
+      "text": "the interview",
+      "guide": "thee-YIN-er-vyoo"
+    },
+    {
+      "id": "rule-29-28",
+      "text": "the opening",
+      "guide": "thee-YOH-puh-ning"
+    },
+    {
+      "id": "rule-29-29",
+      "text": "the owner",
+      "guide": "thee-YOH-ner"
+    },
+    {
+      "id": "rule-29-30",
+      "text": "the appointment",
+      "guide": "thee-yuh-POYNT-munt"
+    },
+    {
+      "id": "rule-29-31",
+      "text": "see us",
+      "guide": "see-YUS"
+    },
+    {
+      "id": "rule-29-32",
+      "text": "see Ann",
+      "guide": "see-YAN"
+    },
+    {
+      "id": "rule-29-33",
+      "text": "we are",
+      "guide": "wee-YAR"
+    },
+    {
+      "id": "rule-29-34",
+      "text": "we agree",
+      "guide": "wee-yuh-GREE"
+    },
+    {
+      "id": "rule-29-35",
+      "text": "we offer",
+      "guide": "wee-YAW-fer"
+    },
+    {
+      "id": "rule-29-36",
+      "text": "he is",
+      "guide": "hee-YIZ"
+    },
+    {
+      "id": "rule-29-37",
+      "text": "she is",
+      "guide": "shee-YIZ"
+    },
+    {
+      "id": "rule-29-38",
+      "text": "be on",
+      "guide": "bee-YAWN"
+    },
+    {
+      "id": "rule-29-39",
+      "text": "be open",
+      "guide": "bee-YOH-pun"
+    },
+    {
+      "id": "rule-29-40",
+      "text": "be honest",
+      "guide": "bee-YAH-nist"
+    },
+    {
+      "id": "rule-29-41",
+      "text": "me and",
+      "guide": "mee-YAND"
+    },
+    {
+      "id": "rule-29-42",
+      "text": "free access",
+      "guide": "free-YAK-ses"
+    },
+    {
+      "id": "rule-29-43",
+      "text": "three options",
+      "guide": "three-YAHP-shunz"
+    },
+    {
+      "id": "rule-29-44",
+      "text": "key item",
+      "guide": "kee-YIGH-tum"
+    },
+    {
+      "id": "rule-29-45",
+      "text": "stay on",
+      "guide": "stay-YAWN"
+    },
+    {
+      "id": "rule-29-46",
+      "text": "day after",
+      "guide": "day-YAF-ter"
+    },
+    {
+      "id": "rule-29-47",
+      "text": "say it",
+      "guide": "say-YIT"
+    },
+    {
+      "id": "rule-29-48",
+      "text": "pay up",
+      "guide": "pay-YUP"
+    },
+    {
+      "id": "rule-29-49",
+      "text": "my order",
+      "guide": "my-YAWR-der"
+    },
+    {
+      "id": "rule-29-50",
+      "text": "by email",
+      "guide": "by-YEE-mayl"
+    },
+    {
+      "id": "rule-29-51",
+      "text": "I agree",
+      "guide": "eye-yuh-GREE"
+    },
+    {
+      "id": "rule-29-52",
+      "text": "I understand",
+      "guide": "eye-yun-der-STAND"
+    },
+    {
+      "id": "rule-29-53",
+      "text": "try again",
+      "guide": "try-yuh-GEN"
+    },
+    {
+      "id": "rule-29-54",
+      "text": "buy it",
+      "guide": "buy-YIT"
+    },
+    {
+      "id": "rule-29-55",
+      "text": "go out",
+      "guide": "goh-WOWT"
+    },
+    {
+      "id": "rule-29-56",
+      "text": "go in",
+      "guide": "goh-WIN"
+    },
+    {
+      "id": "rule-29-57",
+      "text": "go up",
+      "guide": "goh-WUP"
+    },
+    {
+      "id": "rule-29-58",
+      "text": "go ahead",
+      "guide": "goh-wuh-HED"
+    },
+    {
+      "id": "rule-29-59",
+      "text": "so easy",
+      "guide": "soh-WEE-zee"
+    },
+    {
+      "id": "rule-29-60",
+      "text": "no answer",
+      "guide": "noh-WAN-ser"
+    },
+    {
+      "id": "rule-29-61",
+      "text": "no idea",
+      "guide": "noh-wigh-DEE-uh"
+    },
+    {
+      "id": "rule-29-62",
+      "text": "no update",
+      "guide": "noh-WUP-dayt"
+    },
+    {
+      "id": "rule-29-63",
+      "text": "to open",
+      "guide": "too-WOH-pun"
+    },
+    {
+      "id": "rule-29-64",
+      "text": "to enter",
+      "guide": "too-WEN-ter"
+    },
+    {
+      "id": "rule-29-65",
+      "text": "to ask",
+      "guide": "too-WASK"
+    },
+    {
+      "id": "rule-29-66",
+      "text": "to order",
+      "guide": "too-WAWR-der"
+    },
+    {
+      "id": "rule-29-67",
+      "text": "do I",
+      "guide": "doo-WYE"
+    },
+    {
+      "id": "rule-29-68",
+      "text": "do a",
+      "guide": "doo-WUH"
+    },
+    {
+      "id": "rule-29-69",
+      "text": "who is",
+      "guide": "hoo-WIZ"
+    },
+    {
+      "id": "rule-29-70",
+      "text": "who asked",
+      "guide": "hoo-WASKT"
+    },
+    {
+      "id": "rule-29-71",
+      "text": "you are",
+      "guide": "yoo-WAR"
+    },
+    {
+      "id": "rule-29-72",
+      "text": "you asked",
+      "guide": "yoo-WASKT"
+    },
+    {
+      "id": "rule-29-73",
+      "text": "you offer",
+      "guide": "yoo-WAW-fer"
+    },
+    {
+      "id": "rule-29-74",
+      "text": "too early",
+      "guide": "too-WER-lee"
+    },
+    {
+      "id": "rule-29-75",
+      "text": "too often",
+      "guide": "too-WAW-fun"
+    },
+    {
+      "id": "rule-29-76",
+      "text": "blue ink",
+      "guide": "bloo-WINK"
+    },
+    {
+      "id": "rule-29-77",
+      "text": "new order",
+      "guide": "noo-WAWR-der"
+    },
+    {
+      "id": "rule-29-78",
+      "text": "few items",
+      "guide": "fyoo-WIGH-tumz"
+    },
+    {
+      "id": "rule-29-79",
+      "text": "how are",
+      "guide": "how-WAR"
+    },
+    {
+      "id": "rule-29-80",
+      "text": "how about",
+      "guide": "how-wuh-BOWT"
+    },
+    {
+      "id": "rule-29-81",
+      "text": "now and",
+      "guide": "now-WAND"
+    },
+    {
+      "id": "rule-29-82",
+      "text": "allow it",
+      "guide": "uh-LOW-WIT"
+    },
+    {
+      "id": "rule-29-83",
+      "text": "follow up",
+      "guide": "FAH-loh-WUP"
+    },
+    {
+      "id": "rule-29-84",
+      "text": "window open",
+      "guide": "WIN-doh-WOH-pun"
+    },
+    {
+      "id": "rule-29-85",
+      "text": "also ask",
+      "guide": "AWL-soh-WASK"
+    },
+    {
+      "id": "rule-29-86",
+      "text": "into it",
+      "guide": "IN-too-WIT"
+    },
+    {
+      "id": "rule-29-87",
+      "text": "onto it",
+      "guide": "AHN-too-WIT"
+    },
+    {
+      "id": "rule-29-88",
+      "text": "the other",
+      "guide": "thee-YUH-ther"
+    },
+    {
+      "id": "rule-29-89",
+      "text": "the only",
+      "guide": "thee-YOHN-lee"
+    },
+    {
+      "id": "rule-29-90",
+      "text": "the end",
+      "guide": "thee-YEND"
+    },
+    {
+      "id": "rule-29-91",
+      "text": "the exit",
+      "guide": "thee-YEG-zit"
+    },
+    {
+      "id": "rule-29-92",
+      "text": "the exam",
+      "guide": "thee-yig-ZAM"
+    },
+    {
+      "id": "rule-29-93",
+      "text": "the elevator",
+      "guide": "thee-YEH-luh-vay-ter"
+    },
+    {
+      "id": "rule-29-94",
+      "text": "the engine",
+      "guide": "thee-YEN-jun"
+    },
+    {
+      "id": "rule-29-95",
+      "text": "the evening",
+      "guide": "thee-YEEV-ning"
+    },
+    {
+      "id": "rule-29-96",
+      "text": "the envelope",
+      "guide": "thee-YEN-vuh-lohp"
+    },
+    {
+      "id": "rule-29-97",
+      "text": "see also",
+      "guide": "see-YAWL-soh"
+    },
+    {
+      "id": "rule-29-98",
+      "text": "be able to help",
+      "guide": "bee-YAY-bul tuh HELP"
+    },
+    {
+      "id": "rule-29-99",
+      "text": "go on ahead",
+      "guide": "goh-WAHN uh-HED"
+    },
+    {
+      "id": "rule-29-100",
+      "text": "do it again",
+      "guide": "doo-WIT uh-GEN"
+    }
+  ],
+  "rule-30": [
+    {
+      "id": "rule-30-1",
+      "text": "Good morning, thanks for jumping on.",
+      "guide": "Good morning, / thanks for jumping on."
+    },
+    {
+      "id": "rule-30-2",
+      "text": "Let me walk you through today’s update.",
+      "guide": "Let me walk you through / today’s update."
+    },
+    {
+      "id": "rule-30-3",
+      "text": "I checked the order, and the date is Friday.",
+      "guide": "I checked the order, / and the date is Friday."
+    },
+    {
+      "id": "rule-30-4",
+      "text": "Please hold for a moment.",
+      "guide": "Please hold / for a moment."
+    },
+    {
+      "id": "rule-30-5",
+      "text": "Thanks for your time today.",
+      "guide": "Thanks for your time / today."
+    },
+    {
+      "id": "rule-30-6",
+      "text": "Good afternoon, thanks for joining.",
+      "guide": "Good afternoon, / thanks for joining."
+    },
+    {
+      "id": "rule-30-7",
+      "text": "I’ll keep this brief and clear.",
+      "guide": "I’ll keep this brief / and clear."
+    },
+    {
+      "id": "rule-30-8",
+      "text": "First, let’s confirm the goal.",
+      "guide": "First, / let’s confirm the goal."
+    },
+    {
+      "id": "rule-30-9",
+      "text": "Then I’ll share the next step.",
+      "guide": "Then / I’ll share the next step."
+    },
+    {
+      "id": "rule-30-10",
+      "text": "The order is ready, and shipping starts today.",
+      "guide": "The order is ready, / and shipping starts today."
+    },
+    {
+      "id": "rule-30-11",
+      "text": "I reviewed the file, and two items need a change.",
+      "guide": "I reviewed the file, / and two items need a change."
+    },
+    {
+      "id": "rule-30-12",
+      "text": "Please bear with me for a moment.",
+      "guide": "Please bear with me / for a moment."
+    },
+    {
+      "id": "rule-30-13",
+      "text": "I want to make sure I understand.",
+      "guide": "I want to make sure / I understand."
+    },
+    {
+      "id": "rule-30-14",
+      "text": "You asked for a Friday delivery.",
+      "guide": "You asked for / a Friday delivery."
+    },
+    {
+      "id": "rule-30-15",
+      "text": "Here is what I can confirm.",
+      "guide": "Here is what / I can confirm."
+    },
+    {
+      "id": "rule-30-16",
+      "text": "The price is set, and the invoice is ready.",
+      "guide": "The price is set, / and the invoice is ready."
+    },
+    {
+      "id": "rule-30-17",
+      "text": "I’ll send the notes after this call.",
+      "guide": "I’ll send the notes / after this call."
+    },
+    {
+      "id": "rule-30-18",
+      "text": "If anything is unclear, please stop me.",
+      "guide": "If anything is unclear, / please stop me."
+    },
+    {
+      "id": "rule-30-19",
+      "text": "Let’s start with the timeline.",
+      "guide": "Let’s start / with the timeline."
+    },
+    {
+      "id": "rule-30-20",
+      "text": "After that, we’ll cover the budget.",
+      "guide": "After that, / we’ll cover the budget."
+    },
+    {
+      "id": "rule-30-21",
+      "text": "The team is ready, and the room is booked.",
+      "guide": "The team is ready, / and the room is booked."
+    },
+    {
+      "id": "rule-30-22",
+      "text": "I can stay on for five more minutes.",
+      "guide": "I can stay on / for five more minutes."
+    },
+    {
+      "id": "rule-30-23",
+      "text": "Thanks for waiting while I checked.",
+      "guide": "Thanks for waiting / while I checked."
+    },
+    {
+      "id": "rule-30-24",
+      "text": "The update is simple and complete.",
+      "guide": "The update is simple / and complete."
+    },
+    {
+      "id": "rule-30-25",
+      "text": "I’ll pause here for your questions.",
+      "guide": "I’ll pause here / for your questions."
+    },
+    {
+      "id": "rule-30-26",
+      "text": "Good evening, thanks for making time.",
+      "guide": "Good evening, / thanks for making time."
+    },
+    {
+      "id": "rule-30-27",
+      "text": "Let me confirm the account details.",
+      "guide": "Let me confirm / the account details."
+    },
+    {
+      "id": "rule-30-28",
+      "text": "I found the issue, and the fix is ready.",
+      "guide": "I found the issue, / and the fix is ready."
+    },
+    {
+      "id": "rule-30-29",
+      "text": "Please tell me if the date works.",
+      "guide": "Please tell me / if the date works."
+    },
+    {
+      "id": "rule-30-30",
+      "text": "We’ll send a short summary today.",
+      "guide": "We’ll send a short summary / today."
+    },
+    {
+      "id": "rule-30-31",
+      "text": "First, the order number.",
+      "guide": "First, / the order number."
+    },
+    {
+      "id": "rule-30-32",
+      "text": "Second, the delivery window.",
+      "guide": "Second, / the delivery window."
+    },
+    {
+      "id": "rule-30-33",
+      "text": "Third, the next check-in.",
+      "guide": "Third, / the next check-in."
+    },
+    {
+      "id": "rule-30-34",
+      "text": "I appreciate your patience today.",
+      "guide": "I appreciate / your patience today."
+    },
+    {
+      "id": "rule-30-35",
+      "text": "The file is attached, and the link is live.",
+      "guide": "The file is attached, / and the link is live."
+    },
+    {
+      "id": "rule-30-36",
+      "text": "Let’s take this one step at a time.",
+      "guide": "Let’s take this / one step at a time."
+    },
+    {
+      "id": "rule-30-37",
+      "text": "I’ll repeat the key point.",
+      "guide": "I’ll repeat / the key point."
+    },
+    {
+      "id": "rule-30-38",
+      "text": "The client approved the plan this morning.",
+      "guide": "The client approved the plan / this morning."
+    },
+    {
+      "id": "rule-30-39",
+      "text": "We can start Monday if that works.",
+      "guide": "We can start Monday / if that works."
+    },
+    {
+      "id": "rule-30-40",
+      "text": "I’ll follow up by email this afternoon.",
+      "guide": "I’ll follow up by email / this afternoon."
+    },
+    {
+      "id": "rule-30-41",
+      "text": "Thanks for jumping on so quickly.",
+      "guide": "Thanks for jumping on / so quickly."
+    },
+    {
+      "id": "rule-30-42",
+      "text": "Here is the current status.",
+      "guide": "Here is / the current status."
+    },
+    {
+      "id": "rule-30-43",
+      "text": "The payment cleared, and the receipt is ready.",
+      "guide": "The payment cleared, / and the receipt is ready."
+    },
+    {
+      "id": "rule-30-44",
+      "text": "I need one detail before we close.",
+      "guide": "I need one detail / before we close."
+    },
+    {
+      "id": "rule-30-45",
+      "text": "Please confirm the shipping address.",
+      "guide": "Please confirm / the shipping address."
+    },
+    {
+      "id": "rule-30-46",
+      "text": "I’ll walk you through the dashboard.",
+      "guide": "I’ll walk you through / the dashboard."
+    },
+    {
+      "id": "rule-30-47",
+      "text": "This part is important, so I’ll slow down.",
+      "guide": "This part is important, / so I’ll slow down."
+    },
+    {
+      "id": "rule-30-48",
+      "text": "We finished the review ahead of schedule.",
+      "guide": "We finished the review / ahead of schedule."
+    },
+    {
+      "id": "rule-30-49",
+      "text": "The next meeting is Friday at ten.",
+      "guide": "The next meeting / is Friday at ten."
+    },
+    {
+      "id": "rule-30-50",
+      "text": "I’ll send the calendar invite today.",
+      "guide": "I’ll send the calendar invite / today."
+    },
+    {
+      "id": "rule-30-51",
+      "text": "Thanks again for your time.",
+      "guide": "Thanks again / for your time."
+    },
+    {
+      "id": "rule-30-52",
+      "text": "Let me know if you need anything else.",
+      "guide": "Let me know / if you need anything else."
+    },
+    {
+      "id": "rule-30-53",
+      "text": "Good morning, this is Sanwal from the support team.",
+      "guide": "Good morning, / this is Sanwal / from the support team."
+    },
+    {
+      "id": "rule-30-54",
+      "text": "I can help with the order today.",
+      "guide": "I can help / with the order today."
+    },
+    {
+      "id": "rule-30-55",
+      "text": "Please share the order number.",
+      "guide": "Please share / the order number."
+    },
+    {
+      "id": "rule-30-56",
+      "text": "I found the account, and everything looks current.",
+      "guide": "I found the account, / and everything looks current."
+    },
+    {
+      "id": "rule-30-57",
+      "text": "The delay was short, and the package is moving.",
+      "guide": "The delay was short, / and the package is moving."
+    },
+    {
+      "id": "rule-30-58",
+      "text": "I’ll check with the warehouse now.",
+      "guide": "I’ll check / with the warehouse now."
+    },
+    {
+      "id": "rule-30-59",
+      "text": "Please stay on the line.",
+      "guide": "Please stay / on the line."
+    },
+    {
+      "id": "rule-30-60",
+      "text": "The new date is Tuesday morning.",
+      "guide": "The new date / is Tuesday morning."
+    },
+    {
+      "id": "rule-30-61",
+      "text": "I’ll confirm that in writing.",
+      "guide": "I’ll confirm that / in writing."
+    },
+    {
+      "id": "rule-30-62",
+      "text": "We can split this into two steps.",
+      "guide": "We can split this / into two steps."
+    },
+    {
+      "id": "rule-30-63",
+      "text": "First, I’ll explain the change.",
+      "guide": "First, / I’ll explain the change."
+    },
+    {
+      "id": "rule-30-64",
+      "text": "Then, I’ll show the result.",
+      "guide": "Then, / I’ll show the result."
+    },
+    {
+      "id": "rule-30-65",
+      "text": "The report is clear and ready to share.",
+      "guide": "The report is clear / and ready to share."
+    },
+    {
+      "id": "rule-30-66",
+      "text": "I want to be sure the total is right.",
+      "guide": "I want to be sure / the total is right."
+    },
+    {
+      "id": "rule-30-67",
+      "text": "Please look at the second page.",
+      "guide": "Please look / at the second page."
+    },
+    {
+      "id": "rule-30-68",
+      "text": "The numbers match the invoice.",
+      "guide": "The numbers / match the invoice."
+    },
+    {
+      "id": "rule-30-69",
+      "text": "I’ll pause so you can check.",
+      "guide": "I’ll pause / so you can check."
+    },
+    {
+      "id": "rule-30-70",
+      "text": "Thanks, that matches what I have.",
+      "guide": "Thanks, / that matches what I have."
+    },
+    {
+      "id": "rule-30-71",
+      "text": "We are aligned on the Friday date.",
+      "guide": "We are aligned / on the Friday date."
+    },
+    {
+      "id": "rule-30-72",
+      "text": "I’ll send the final file after lunch.",
+      "guide": "I’ll send the final file / after lunch."
+    },
+    {
+      "id": "rule-30-73",
+      "text": "If the line drops, I’ll call you back.",
+      "guide": "If the line drops, / I’ll call you back."
+    },
+    {
+      "id": "rule-30-74",
+      "text": "The room is quiet, and I can hear you clearly.",
+      "guide": "The room is quiet, / and I can hear you clearly."
+    },
+    {
+      "id": "rule-30-75",
+      "text": "Let’s close with the action items.",
+      "guide": "Let’s close / with the action items."
+    },
+    {
+      "id": "rule-30-76",
+      "text": "You will send the logo by noon.",
+      "guide": "You will send the logo / by noon."
+    },
+    {
+      "id": "rule-30-77",
+      "text": "I will update the page by three.",
+      "guide": "I will update the page / by three."
+    },
+    {
+      "id": "rule-30-78",
+      "text": "We’ll review everything tomorrow morning.",
+      "guide": "We’ll review everything / tomorrow morning."
+    },
+    {
+      "id": "rule-30-79",
+      "text": "Thanks for a clear and useful call.",
+      "guide": "Thanks for a clear / and useful call."
+    },
+    {
+      "id": "rule-30-80",
+      "text": "Good afternoon, I’m glad we could connect.",
+      "guide": "Good afternoon, / I’m glad we could connect."
+    },
+    {
+      "id": "rule-30-81",
+      "text": "I’ll start with a short overview.",
+      "guide": "I’ll start / with a short overview."
+    },
+    {
+      "id": "rule-30-82",
+      "text": "The goal today is a clean handoff.",
+      "guide": "The goal today / is a clean handoff."
+    },
+    {
+      "id": "rule-30-83",
+      "text": "I checked the notes from last week.",
+      "guide": "I checked the notes / from last week."
+    },
+    {
+      "id": "rule-30-84",
+      "text": "Two items are done, and one is still open.",
+      "guide": "Two items are done, / and one is still open."
+    },
+    {
+      "id": "rule-30-85",
+      "text": "I’ll own the open item.",
+      "guide": "I’ll own / the open item."
+    },
+    {
+      "id": "rule-30-86",
+      "text": "Please tell me if the plan still works.",
+      "guide": "Please tell me / if the plan still works."
+    },
+    {
+      "id": "rule-30-87",
+      "text": "We can adjust the date if needed.",
+      "guide": "We can adjust the date / if needed."
+    },
+    {
+      "id": "rule-30-88",
+      "text": "I’ll keep the update short.",
+      "guide": "I’ll keep the update / short."
+    },
+    {
+      "id": "rule-30-89",
+      "text": "The main point is the Friday deadline.",
+      "guide": "The main point / is the Friday deadline."
+    },
+    {
+      "id": "rule-30-90",
+      "text": "I’ll repeat that once more.",
+      "guide": "I’ll repeat that / once more."
+    },
+    {
+      "id": "rule-30-91",
+      "text": "The Friday deadline is still on track.",
+      "guide": "The Friday deadline / is still on track."
+    },
+    {
+      "id": "rule-30-92",
+      "text": "Thanks for confirming that.",
+      "guide": "Thanks / for confirming that."
+    },
+    {
+      "id": "rule-30-93",
+      "text": "I’ll send a recap in the next hour.",
+      "guide": "I’ll send a recap / in the next hour."
+    },
+    {
+      "id": "rule-30-94",
+      "text": "Please reply if anything looks off.",
+      "guide": "Please reply / if anything looks off."
+    },
+    {
+      "id": "rule-30-95",
+      "text": "I appreciate the quick response.",
+      "guide": "I appreciate / the quick response."
+    },
+    {
+      "id": "rule-30-96",
+      "text": "We can end here if you’re ready.",
+      "guide": "We can end here / if you’re ready."
+    },
+    {
+      "id": "rule-30-97",
+      "text": "Have a good rest of your day.",
+      "guide": "Have a good / rest of your day."
+    },
+    {
+      "id": "rule-30-98",
+      "text": "I’ll talk with you again on Friday.",
+      "guide": "I’ll talk with you again / on Friday."
+    },
+    {
+      "id": "rule-30-99",
+      "text": "Good morning, thanks for jumping on. Let me walk you through today’s update.",
+      "guide": "Good morning, / thanks for jumping on. / Let me walk you through / today’s update."
+    },
+    {
+      "id": "rule-30-100",
+      "text": "I’ll send the notes, and I’ll call if anything changes.",
+      "guide": "I’ll send the notes, / and I’ll call / if anything changes."
+    }
+  ]
+}
