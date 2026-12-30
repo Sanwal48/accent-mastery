@@ -1,0 +1,2458 @@
+{
+  "title": "Call Center Training Course",
+  "pdf": "/pdfs/call-center-training-course.pdf",
+  "callFlow": [
+    "Open the call: greet the customer, identify the company or department, and offer help.",
+    "Verify identity when required: follow the organization’s approved authentication process.",
+    "Discover the need: listen, ask relevant questions, and confirm the issue in your own words.",
+    "Respond with empathy: acknowledge the customer’s experience without arguing or making unsupported promises.",
+    "Research and resolve: use approved tools and knowledge sources; explain steps in plain English.",
+    "Confirm the outcome: check whether the issue is resolved or explain the next step and timeline accurately.",
+    "Document and close: write factual notes, provide a reference number if applicable, ask whether anything else is needed, and close politely."
+  ],
+  "safetyRules": [
+    "Use fictional information in classroom role-plays. Never practise with real customer names, account numbers, addresses, or payment details.",
+    "Never ask a customer to tell you their password or share a one-time security code. Follow the employer’s approved verification process.",
+    "Never invent a policy, refund, delivery date, technical fix, or resolution time. Check the approved knowledge base or ask a supervisor.",
+    "Do not argue, blame the customer, make discriminatory comments, or pressure a customer into a purchase or retention offer.",
+    "Follow company rules for consent, recording disclosures, privacy, payment-card handling, data access, and escalation.",
+    "Keep your voice calm, clear, friendly, and professional. Do not speak too quickly or use slang that may confuse a caller."
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Call foundations and call control"
+    },
+    {
+      "week": 2,
+      "title": "Customer inquiries and everyday support"
+    },
+    {
+      "week": 3,
+      "title": "Empathy, complaints and difficult calls"
+    },
+    {
+      "week": 4,
+      "title": "Troubleshooting and process language"
+    },
+    {
+      "week": 5,
+      "title": "Pronunciation, fluency and call efficiency"
+    },
+    {
+      "week": 6,
+      "title": "Sales, retention and customer experience"
+    },
+    {
+      "week": 7,
+      "title": "Advanced calls and complex situations"
+    },
+    {
+      "week": 8,
+      "title": "Mock shifts, interviews and final assessment"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "week": 1,
+      "weekTitle": "Call foundations and call control",
+      "title": "Professional greetings",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 8,
+          "text": "Thank you for calling [Company]. My name is [Name]. How may I help you today?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 9,
+          "text": "Good morning! You’ve reached customer support."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 10,
+          "text": "I’ll be happy to assist you."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 11,
+          "text": "May I have your name, please?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 12,
+          "text": "Could you tell me a little more about the issue?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 13,
+          "text": "You’ve reached the right department."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 14,
+          "text": "I’ll do my best to help."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 15,
+          "text": "Thank you for bringing this to our attention."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 16,
+          "text": "How can I make this easier for you?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 17,
+          "text": "It was a pleasure helping you today."
+        }
+      ],
+      "practice": "Role-play and opening a customer call. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about opening a customer call. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "weekTitle": "Call foundations and call control",
+      "title": "Identity verification",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 18,
+          "text": "For security purposes, may I verify a few details?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 19,
+          "text": "Could you confirm the email address on your account?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 20,
+          "text": "May I have the last four digits of your phone number?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 21,
+          "text": "Could you spell your first and last name?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 22,
+          "text": "Thank you for confirming that."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 23,
+          "text": "I’m pulling up your account now."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 24,
+          "text": "Please bear with me for a moment."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 25,
+          "text": "I need to complete one more security check."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 26,
+          "text": "I can’t share account details until verification is complete."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 27,
+          "text": "Your information will be handled according to our privacy procedures."
+        }
+      ],
+      "practice": "Role-play and verify fictional customer details. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about verifying fictional customer details. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "weekTitle": "Call foundations and call control",
+      "title": "Active listening and questions",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 28,
+          "text": "Let me make sure I understand the issue."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 29,
+          "text": "When did you first notice the problem?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 30,
+          "text": "Does this happen every time or only occasionally?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 31,
+          "text": "What steps have you already tried?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 32,
+          "text": "Could you walk me through what happened?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 33,
+          "text": "Just to confirm, the issue is with your recent order, correct?"
+        },
+        {
+          "n": 7,
+          "sourceNumber": 34,
+          "text": "Is there anything else I should know?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 35,
+          "text": "I’m listening. Please go ahead."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 36,
+          "text": "Thank you for explaining that."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 37,
+          "text": "I appreciate your patience while I look into this."
+        }
+      ],
+      "practice": "Role-play and discover the caller’s main concern. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about discovering the caller’s main concern. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "weekTitle": "Call foundations and call control",
+      "title": "Hold, mute and transfers",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 38,
+          "text": "May I place you on a brief hold while I check that?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 39,
+          "text": "Would that be okay with you?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 40,
+          "text": "Thank you for holding."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 41,
+          "text": "I appreciate you waiting."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 42,
+          "text": "I’m still checking this for you."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 43,
+          "text": "I’m going to transfer you to the appropriate department."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 44,
+          "text": "Before I transfer you, let me explain what will happen next."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 45,
+          "text": "Please stay on the line while I connect your call."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 46,
+          "text": "I’ll make sure the next representative has the details."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 47,
+          "text": "I’m sorry for the wait."
+        }
+      ],
+      "practice": "Role-play and ask permission to hold and transfer. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about asking permission to hold and transfer. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "weekTitle": "Call foundations and call control",
+      "title": "Call closing and tone",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 48,
+          "text": "Is there anything else I can help you with today?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 49,
+          "text": "I’m glad we were able to take care of that."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 50,
+          "text": "Thank you for choosing [Company]."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 51,
+          "text": "Thank you for your time today."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 52,
+          "text": "I appreciate the opportunity to help."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 53,
+          "text": "You may receive a brief survey after this call."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 54,
+          "text": "Have a wonderful rest of your day."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 55,
+          "text": "Take care, and thank you for calling."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 56,
+          "text": "I’m happy we could get this sorted out."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 57,
+          "text": "Goodbye!"
+        }
+      ],
+      "practice": "Role-play and complete a full call from greeting to closing. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call and complete a full call from greeting to closing. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 6,
+      "week": 2,
+      "weekTitle": "Customer inquiries and everyday support",
+      "title": "Identifying the reason for the call",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 58,
+          "text": "What can I help you with today?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 59,
+          "text": "Are you calling about a new or existing order?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 60,
+          "text": "Could you describe the issue in a few words?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 61,
+          "text": "When did you place the order?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 62,
+          "text": "Have you contacted us about this before?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 63,
+          "text": "What outcome would you like us to work toward?"
+        },
+        {
+          "n": 7,
+          "sourceNumber": 64,
+          "text": "Let me review the details with you."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 65,
+          "text": "I want to make sure I address the right concern."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 66,
+          "text": "Thanks, I have a clearer picture now."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 67,
+          "text": "Let’s take this one step at a time."
+        }
+      ],
+      "practice": "Role-play and clarify the customer’s reason for calling. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about clarifying the customer’s reason for calling. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 7,
+      "week": 2,
+      "weekTitle": "Customer inquiries and everyday support",
+      "title": "Orders and delivery",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 68,
+          "text": "I’d be happy to check the status of your order."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 69,
+          "text": "Could you provide your order number?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 70,
+          "text": "Your order is currently being processed."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 71,
+          "text": "The package is on its way."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 72,
+          "text": "The tracking information was updated today."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 73,
+          "text": "It looks like the delivery is running behind schedule."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 74,
+          "text": "I can check the latest delivery estimate."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 75,
+          "text": "Would you like me to explain the available options?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 76,
+          "text": "I’m sorry for the inconvenience."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 77,
+          "text": "Thank you for giving us a chance to look into it."
+        }
+      ],
+      "practice": "Role-play and handle an order-status or delayed-delivery inquiry. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about handling an order-status or delayed-delivery inquiry. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "weekTitle": "Customer inquiries and everyday support",
+      "title": "Billing and payments",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 78,
+          "text": "I can help you review that charge."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 79,
+          "text": "Let’s go through the billing details together."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 80,
+          "text": "Could you tell me the date of the transaction?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 81,
+          "text": "I can see the payment was received."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 82,
+          "text": "This charge appears to be for your monthly subscription."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 83,
+          "text": "I’ll explain the difference between the two amounts."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 84,
+          "text": "Let me check whether the payment is still pending."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 85,
+          "text": "I can’t confirm the charge until I review the account."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 86,
+          "text": "I’ll explain the next steps clearly."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 87,
+          "text": "Do you have any other questions about your bill?"
+        }
+      ],
+      "practice": "Role-play and explain a fictional bill or payment status. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about explaining a fictional bill or payment status. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "weekTitle": "Customer inquiries and everyday support",
+      "title": "Account access and passwords",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 88,
+          "text": "Are you having trouble signing in?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 89,
+          "text": "Are you seeing an error message?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 90,
+          "text": "Please make sure your email address is entered correctly."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 91,
+          "text": "You can select “Forgot Password” on the sign-in page."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 92,
+          "text": "A reset link may be sent to your registered email."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 93,
+          "text": "Please never share your password with me."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 94,
+          "text": "Let’s try the approved troubleshooting steps."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 95,
+          "text": "Were you able to access your account?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 96,
+          "text": "If the issue continues, I can explain the next support option."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 97,
+          "text": "I’m happy to stay with you while we check."
+        }
+      ],
+      "practice": "Role-play and guide a customer through approved sign-in steps. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about guiding a customer through approved sign-in steps. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "weekTitle": "Customer inquiries and everyday support",
+      "title": "Product and service information",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 98,
+          "text": "I’d be happy to explain how that works."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 99,
+          "text": "This plan includes the features you mentioned."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 100,
+          "text": "Let me clarify what is and isn’t included."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 101,
+          "text": "There are a couple of options available."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 102,
+          "text": "The main difference is the cost and included features."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 103,
+          "text": "Would you like me to compare them for you?"
+        },
+        {
+          "n": 7,
+          "sourceNumber": 104,
+          "text": "I can explain the terms before you decide."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 105,
+          "text": "That feature is available on the upgraded plan."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 106,
+          "text": "Let me check the latest information."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 107,
+          "text": "What else would you like to know?"
+        }
+      ],
+      "practice": "Role-play and explain a sample product or service accurately. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about explaining a sample product or service accurately. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 11,
+      "week": 3,
+      "weekTitle": "Empathy, complaints and difficult calls",
+      "title": "Showing empathy",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 108,
+          "text": "I can understand why that would be frustrating."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 109,
+          "text": "I’m sorry you’ve had this experience."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 110,
+          "text": "Thank you for explaining how this has affected you."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 111,
+          "text": "I can see why you’d want this resolved quickly."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 112,
+          "text": "I would like to help make this right."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 113,
+          "text": "I appreciate you bringing this to our attention."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 114,
+          "text": "I understand this isn’t the experience you expected."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 115,
+          "text": "Let’s see what we can do to help."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 116,
+          "text": "I’m here to work through this with you."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 117,
+          "text": "Thank you for giving me the chance to assist."
+        }
+      ],
+      "practice": "Role-play and respond to an upset customer with empathy. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about responding to an upset customer with empathy. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 12,
+      "week": 3,
+      "weekTitle": "Empathy, complaints and difficult calls",
+      "title": "Angry callers and de-escalation",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 118,
+          "text": "I want to help, and I’m listening."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 119,
+          "text": "I understand that you’re upset."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 120,
+          "text": "Let’s work together to find a solution."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 121,
+          "text": "I’m sorry this has taken longer than expected."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 122,
+          "text": "I’ll explain what I can do from here."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 123,
+          "text": "I want to make sure I give you accurate information."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 124,
+          "text": "I understand your concern, and I’m taking it seriously."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 125,
+          "text": "I’ll do my best to help resolve this."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 126,
+          "text": "Thank you for allowing me to look into it."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 127,
+          "text": "Let’s focus on the next step."
+        }
+      ],
+      "practice": "Role-play and stay calm and guide a difficult call. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about staying calm and guiding a difficult call. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 13,
+      "week": 3,
+      "weekTitle": "Empathy, complaints and difficult calls",
+      "title": "Apologies and ownership",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 128,
+          "text": "I apologize for the inconvenience."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 129,
+          "text": "I’m sorry we didn’t meet your expectations."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 130,
+          "text": "I’ll take responsibility for checking this issue."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 131,
+          "text": "Let me see what I can do to move this forward."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 132,
+          "text": "I’ll explain the next steps and expected timeline."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 133,
+          "text": "I don’t want to make a promise I can’t keep."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 134,
+          "text": "I’ll document what we discussed."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 135,
+          "text": "I’ll pass the details to the right team."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 136,
+          "text": "Thank you for your patience."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 137,
+          "text": "I appreciate the opportunity to improve your experience."
+        }
+      ],
+      "practice": "Role-play and apologize appropriately and take ownership. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about apologizing appropriately and taking ownership. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 14,
+      "week": 3,
+      "weekTitle": "Empathy, complaints and difficult calls",
+      "title": "Setting expectations",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 138,
+          "text": "I want to be transparent about what I can do."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 139,
+          "text": "Here’s what I can offer at this point."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 140,
+          "text": "I can’t guarantee an immediate resolution."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 141,
+          "text": "I can explain the process."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 142,
+          "text": "The next update should be available within the stated timeframe."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 143,
+          "text": "I understand that may not be the answer you hoped for."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 144,
+          "text": "Let me check whether another option is available."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 145,
+          "text": "I want to avoid giving you incorrect information."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 146,
+          "text": "Would this option work for you?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 147,
+          "text": "Let’s agree on the next step before we end the call."
+        }
+      ],
+      "practice": "Role-play and explain limitations and realistic timelines. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about explaining limitations and realistic timelines. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 15,
+      "week": 3,
+      "weekTitle": "Empathy, complaints and difficult calls",
+      "title": "Complaints and escalation",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 148,
+          "text": "I’m sorry this issue hasn’t been resolved yet."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 149,
+          "text": "I can see that you’ve contacted us before."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 150,
+          "text": "I’ll review the previous notes first."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 151,
+          "text": "This may need a specialist team to investigate."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 152,
+          "text": "With your permission, I can escalate the case."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 153,
+          "text": "I’ll include the steps you’ve already taken."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 154,
+          "text": "The team will review the information."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 155,
+          "text": "Here is your case reference number."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 156,
+          "text": "Please keep this number for future follow-up."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 157,
+          "text": "Is there anything else you’d like me to add?"
+        }
+      ],
+      "practice": "Role-play and document and escalate a complaint. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about documenting and escalating a complaint. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 16,
+      "week": 4,
+      "weekTitle": "Troubleshooting and process language",
+      "title": "Step-by-step troubleshooting",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 158,
+          "text": "Let’s try a few quick steps together."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 159,
+          "text": "First, please close the app completely."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 160,
+          "text": "Now, reopen it and sign in again."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 161,
+          "text": "What do you see on your screen?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 162,
+          "text": "Please tell me when that step is complete."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 163,
+          "text": "Let’s move on to the next step."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 164,
+          "text": "Did you receive the same error message?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 165,
+          "text": "Thank you for trying that."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 166,
+          "text": "It looks like that may have fixed the issue."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 167,
+          "text": "If it happens again, please contact us."
+        }
+      ],
+      "practice": "Role-play and guide a customer through simple approved steps. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about guiding a customer through simple approved steps. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 17,
+      "week": 4,
+      "weekTitle": "Troubleshooting and process language",
+      "title": "Researching and checking systems",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 168,
+          "text": "I’m going to review the information available to me."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 169,
+          "text": "Let me check our support resources."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 170,
+          "text": "I need a moment to verify that detail."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 171,
+          "text": "I don’t have a confirmed answer just yet."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 172,
+          "text": "I’d rather check than give you the wrong information."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 173,
+          "text": "I found an update that may help."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 174,
+          "text": "The system is taking a little longer than usual."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 175,
+          "text": "Thank you for bearing with me."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 176,
+          "text": "I’ve confirmed the information now."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 177,
+          "text": "Here’s what I can tell you."
+        }
+      ],
+      "practice": "Role-play and research without leaving the caller confused. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about research without leaving the caller confused. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 18,
+      "week": 4,
+      "weekTitle": "Troubleshooting and process language",
+      "title": "Explaining solutions",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 178,
+          "text": "Here’s what we’re going to do."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 179,
+          "text": "I’ll explain each step as we go."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 180,
+          "text": "You’ll receive a confirmation email once it’s complete."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 181,
+          "text": "Please allow the stated processing time."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 182,
+          "text": "You don’t need to repeat the request."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 183,
+          "text": "I’ve submitted the request successfully."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 184,
+          "text": "Let me summarize what we’ve done."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 185,
+          "text": "The next step is to wait for confirmation."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 186,
+          "text": "Does that explanation make sense?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 187,
+          "text": "Would you like me to go over anything again?"
+        }
+      ],
+      "practice": "Role-play and explain a solution in plain English. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about explaining a solution in plain English. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 19,
+      "week": 4,
+      "weekTitle": "Troubleshooting and process language",
+      "title": "When you don’t know the answer",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 188,
+          "text": "That’s a good question."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 189,
+          "text": "I want to make sure I give you the correct information."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 190,
+          "text": "May I place you on a brief hold while I confirm that?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 191,
+          "text": "I’m going to check with the appropriate team."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 192,
+          "text": "I don’t want to guess and give you incorrect information."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 193,
+          "text": "Thank you for your patience."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 194,
+          "text": "I’ve confirmed the correct information."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 195,
+          "text": "Here’s the answer I was able to verify."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 196,
+          "text": "If anything changes, we’ll let you know through the approved channel."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 197,
+          "text": "Is there anything else I can clarify?"
+        }
+      ],
+      "practice": "Role-play and respond honestly and verify information. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2-minute practice call about responding honestly and verifying information. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 20,
+      "week": 4,
+      "weekTitle": "Troubleshooting and process language",
+      "title": "Call notes and case summaries",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 198,
+          "text": "The customer called about a delayed delivery."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 199,
+          "text": "The customer confirmed the order number."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 200,
+          "text": "The package has not arrived yet."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 201,
+          "text": "I checked the tracking information."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 202,
+          "text": "The latest update shows a delivery delay."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 203,
+          "text": "I explained the available options."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 204,
+          "text": "The customer requested a follow-up."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 205,
+          "text": "I created a case for further review."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 206,
+          "text": "The customer was advised of the next steps."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 207,
+          "text": "The issue remains open pending an update."
+        }
+      ],
+      "practice": "Role-play and write factual notes from a mock call. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about writing factual notes from a mock call. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 21,
+      "week": 5,
+      "weekTitle": "Pronunciation, fluency and call efficiency",
+      "title": "Clear pronunciation and numbers",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 208,
+          "text": "Let me repeat that slowly."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 209,
+          "text": "I’ll spell that out for you."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 210,
+          "text": "That’s B as in Bravo."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 211,
+          "text": "The reference number is seven-four-two-nine."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 212,
+          "text": "I’ll pause after each number."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 213,
+          "text": "Please let me know if you’d like me to repeat that."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 214,
+          "text": "I want to make sure I’m being clear."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 215,
+          "text": "Could you confirm that you heard the full number?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 216,
+          "text": "I’ll speak a little more slowly."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 217,
+          "text": "Thank you for checking that with me."
+        }
+      ],
+      "practice": "Role-play and spell names and read numbers clearly. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about spelling names and reading numbers clearly. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 22,
+      "week": 5,
+      "weekTitle": "Pronunciation, fluency and call efficiency",
+      "title": "Natural American call expressions",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 218,
+          "text": "Absolutely, I can help with that."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 219,
+          "text": "Of course. Let me take a look."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 220,
+          "text": "Thanks for letting me know."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 221,
+          "text": "I’ve got that pulled up now."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 222,
+          "text": "Just a moment while I check."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 223,
+          "text": "You’re all set."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 224,
+          "text": "That should take care of it."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 225,
+          "text": "I’ll walk you through it."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 226,
+          "text": "I appreciate you hanging in there."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 227,
+          "text": "Does that work for you?"
+        }
+      ],
+      "practice": "Role-play and sound natural while staying professional. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about sounding natural while staying professional. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 23,
+      "week": 5,
+      "weekTitle": "Pronunciation, fluency and call efficiency",
+      "title": "Managing silence and hold time",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 228,
+          "text": "I’m still here with you."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 229,
+          "text": "I’m checking one more detail."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 230,
+          "text": "This may take another minute or two."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 231,
+          "text": "I appreciate you staying on the line."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 232,
+          "text": "I haven’t forgotten about you."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 233,
+          "text": "I’m waiting for the system to load."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 234,
+          "text": "I’ll update you as soon as I have an answer."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 235,
+          "text": "Thank you for your patience."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 236,
+          "text": "I’m almost finished checking this."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 237,
+          "text": "Here’s the update."
+        }
+      ],
+      "practice": "Role-play and keep the caller informed during research. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about keeping the caller informed during research. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 24,
+      "week": 5,
+      "weekTitle": "Pronunciation, fluency and call efficiency",
+      "title": "Time management and call structure",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 238,
+          "text": "I’ll ask a couple of questions to narrow this down."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 239,
+          "text": "Let’s focus on the main issue first."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 240,
+          "text": "I’ll keep this as simple as possible."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 241,
+          "text": "I can take care of that while we’re on the call."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 242,
+          "text": "To save time, I’ll summarize the key details."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 243,
+          "text": "We’ve completed the first step."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 244,
+          "text": "There’s just one more thing to confirm."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 245,
+          "text": "I want to make sure we’ve covered everything."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 246,
+          "text": "We’re making good progress."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 247,
+          "text": "Let’s review the outcome before we finish."
+        }
+      ],
+      "practice": "Role-play and keep a call organized and efficient. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about keeping a call organized and efficient. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 25,
+      "week": 5,
+      "weekTitle": "Pronunciation, fluency and call efficiency",
+      "title": "Quality assurance and professional standards",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 248,
+          "text": "I’ll follow the correct process for your request."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 249,
+          "text": "I need to confirm that before making a change."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 250,
+          "text": "I can only access information permitted for my role."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 251,
+          "text": "I’ll document the call accurately."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 252,
+          "text": "I won’t ask you to share your password."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 253,
+          "text": "I’ll explain any required consent before proceeding."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 254,
+          "text": "I can’t bypass the security checks."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 255,
+          "text": "Let me confirm the policy before I continue."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 256,
+          "text": "Thank you for understanding."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 257,
+          "text": "Your privacy and security are important to us."
+        }
+      ],
+      "practice": "Role-play and follow privacy and quality standards. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about following privacy and quality standards. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 26,
+      "week": 6,
+      "weekTitle": "Sales, retention and customer experience",
+      "title": "Discovering customer needs",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 258,
+          "text": "What are you hoping to get out of the service?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 259,
+          "text": "Which features are most important to you?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 260,
+          "text": "How do you currently use the product?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 261,
+          "text": "What would you like to improve?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 262,
+          "text": "Are you looking for a basic or more advanced option?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 263,
+          "text": "What matters most: price, features, or flexibility?"
+        },
+        {
+          "n": 7,
+          "sourceNumber": 264,
+          "text": "Let me make a recommendation based on what you’ve told me."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 265,
+          "text": "Would you like to hear about another option?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 266,
+          "text": "Does that match what you’re looking for?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 267,
+          "text": "What questions can I answer before you decide?"
+        }
+      ],
+      "practice": "Role-play and ask questions before recommending an option. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about asking questions before recommending an option. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 27,
+      "week": 6,
+      "weekTitle": "Sales, retention and customer experience",
+      "title": "Explaining offers and benefits",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 268,
+          "text": "This option may be a good fit for your needs."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 269,
+          "text": "One benefit is that it includes ___."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 270,
+          "text": "The offer is available under the stated terms."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 271,
+          "text": "Let me explain the monthly cost."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 272,
+          "text": "There may be additional fees, so let’s review those too."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 273,
+          "text": "You can compare the options before deciding."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 274,
+          "text": "I want you to have the full details."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 275,
+          "text": "Would you like me to go over the terms again?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 276,
+          "text": "There’s no need to decide until you’re comfortable."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 277,
+          "text": "What would you like to know about the offer?"
+        }
+      ],
+      "practice": "Role-play and present a sample offer transparently. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about presenting a sample offer transparently. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 28,
+      "week": 6,
+      "weekTitle": "Sales, retention and customer experience",
+      "title": "Responding to objections",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 278,
+          "text": "I understand that price is an important factor."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 279,
+          "text": "That’s a fair concern."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 280,
+          "text": "Could you tell me what makes you hesitant?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 281,
+          "text": "Let me see if there’s an option that better fits your budget."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 282,
+          "text": "I can explain the difference in value."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 283,
+          "text": "You’re welcome to take some time to think about it."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 284,
+          "text": "I don’t want you to choose something that isn’t right for you."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 285,
+          "text": "Would it help if I compared the plans?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 286,
+          "text": "That makes sense."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 287,
+          "text": "Thank you for considering the option."
+        }
+      ],
+      "practice": "Role-play and respond respectfully to common objections. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about responding respectfully to common objections. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 29,
+      "week": 6,
+      "weekTitle": "Sales, retention and customer experience",
+      "title": "Retention and cancellation",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 288,
+          "text": "I’m sorry to hear you’re thinking about leaving."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 289,
+          "text": "May I ask what led to your decision?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 290,
+          "text": "I’d like to understand what hasn’t worked for you."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 291,
+          "text": "Let me review the options available under your account."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 292,
+          "text": "I can explain the cancellation process."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 293,
+          "text": "I don’t want to make cancellation difficult for you."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 294,
+          "text": "Here are the terms and any applicable dates."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 295,
+          "text": "Would you like to hear an alternative before deciding?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 296,
+          "text": "I respect your decision."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 297,
+          "text": "I’ll make sure the next steps are clear."
+        }
+      ],
+      "practice": "Role-play and handle a cancellation request respectfully. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about handling a cancellation request respectfully. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 30,
+      "week": 6,
+      "weekTitle": "Sales, retention and customer experience",
+      "title": "Building trust and loyalty",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 298,
+          "text": "I appreciate you being a customer."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 299,
+          "text": "I’m glad you reached out so we could review this."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 300,
+          "text": "I’ll make sure you understand the available choices."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 301,
+          "text": "Your feedback helps us improve."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 302,
+          "text": "I want to make this process straightforward."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 303,
+          "text": "I’ll be honest about what is possible."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 304,
+          "text": "Thank you for giving us another opportunity."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 305,
+          "text": "Is there anything we could have handled better?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 306,
+          "text": "I appreciate your continued trust."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 307,
+          "text": "We’re here if you need further assistance."
+        }
+      ],
+      "practice": "Role-play and handle customer feedback and close positively. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about handling customer feedback and closing positively. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 31,
+      "week": 7,
+      "weekTitle": "Advanced calls and complex situations",
+      "title": "Warm transfers",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 308,
+          "text": "I’m going to connect you with our billing team."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 309,
+          "text": "I’ll explain the reason for the transfer first."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 310,
+          "text": "May I place you on a brief hold while I contact them?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 311,
+          "text": "I’ve reached the specialist team."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 312,
+          "text": "I’ll provide a brief summary so you don’t have to repeat everything."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 313,
+          "text": "The specialist can help with the next step."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 314,
+          "text": "Please stay on the line while I connect you."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 315,
+          "text": "If we get disconnected, here’s what you can do next."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 316,
+          "text": "Thank you for your understanding."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 317,
+          "text": "I hope the rest of your call goes smoothly."
+        }
+      ],
+      "practice": "Role-play and transfer a caller without making them repeat details. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about transfering a caller without making them repeat details. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 32,
+      "week": 7,
+      "weekTitle": "Advanced calls and complex situations",
+      "title": "Multiple issues in one call",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 318,
+          "text": "I can help with both of those concerns."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 319,
+          "text": "Let’s handle the urgent issue first."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 320,
+          "text": "I’ve made a note of your second question."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 321,
+          "text": "The first issue has now been resolved."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 322,
+          "text": "Now let’s look at the billing question."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 323,
+          "text": "I’ll check each item separately."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 324,
+          "text": "Is there anything else connected to this issue?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 325,
+          "text": "Let me summarize both outcomes."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 326,
+          "text": "The first request is complete, and the second is pending."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 327,
+          "text": "Have I covered everything you called about?"
+        }
+      ],
+      "practice": "Role-play and manage two or more concerns in one conversation. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about managing two or more concerns in one conversation. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 33,
+      "week": 7,
+      "weekTitle": "Advanced calls and complex situations",
+      "title": "Repeat callers and previous cases",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 328,
+          "text": "I see that you contacted us earlier."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 329,
+          "text": "Let me review the previous case notes."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 330,
+          "text": "I’m sorry you’ve had to follow up again."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 331,
+          "text": "I can see what steps were already taken."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 332,
+          "text": "I’ll avoid asking you to repeat information unnecessarily."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 333,
+          "text": "The previous case is still being reviewed."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 334,
+          "text": "I’ll add today’s update to the record."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 335,
+          "text": "Let me confirm the best next step."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 336,
+          "text": "Thank you for following up with us."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 337,
+          "text": "I appreciate your continued patience."
+        }
+      ],
+      "practice": "Role-play and use previous case notes and show continuity. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call and use previous case notes and show continuity. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 34,
+      "week": 7,
+      "weekTitle": "Advanced calls and complex situations",
+      "title": "Service outages",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 338,
+          "text": "We’re currently experiencing a service disruption."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 339,
+          "text": "I’m sorry for the trouble this is causing."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 340,
+          "text": "Our team is aware of the issue."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 341,
+          "text": "I don’t have a confirmed restoration time yet."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 342,
+          "text": "I don’t want to give you an inaccurate estimate."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 343,
+          "text": "You can check the approved status page for updates."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 344,
+          "text": "I’ll explain what services may be affected."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 345,
+          "text": "Thank you for your understanding."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 346,
+          "text": "Is there anything else I can help you with in the meantime?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 347,
+          "text": "We appreciate your patience while the team works on this."
+        }
+      ],
+      "practice": "Role-play and explain an outage without making unsupported promises. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about explaining an outage without making unsupported promises. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 35,
+      "week": 7,
+      "weekTitle": "Advanced calls and complex situations",
+      "title": "End-to-end call simulations",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 348,
+          "text": "Thank you for calling. How may I help you today?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 349,
+          "text": "I’d be happy to look into that for you."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 350,
+          "text": "May I verify your details first?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 351,
+          "text": "Let me make sure I understand the issue."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 352,
+          "text": "I’m going to check the available information."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 353,
+          "text": "Thank you for holding."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 354,
+          "text": "Here’s what I found."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 355,
+          "text": "The next step will be ___."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 356,
+          "text": "Let me summarize what we’ve done."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 357,
+          "text": "Is there anything else I can help you with today?"
+        }
+      ],
+      "practice": "Role-play and complete a full support call independently. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about completing a full support call independently. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 36,
+      "week": 8,
+      "weekTitle": "Mock shifts, interviews and final assessment",
+      "title": "Mock shift: general support",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 358,
+          "text": "Thanks for calling. My name is ___. How can I help?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 359,
+          "text": "Could you tell me what happened?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 360,
+          "text": "I understand why that’s concerning."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 361,
+          "text": "Let me check the details for you."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 362,
+          "text": "May I place you on a brief hold?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 363,
+          "text": "Thanks for waiting."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 364,
+          "text": "Here’s the information I found."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 365,
+          "text": "These are the options available."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 366,
+          "text": "Which option would you prefer?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 367,
+          "text": "I’ll recap everything before we finish."
+        }
+      ],
+      "practice": "Role-play and complete timed general-support calls. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about completing timed general-support calls. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 37,
+      "week": 8,
+      "weekTitle": "Mock shifts, interviews and final assessment",
+      "title": "Mock shift: billing support",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 368,
+          "text": "I can help you review the account."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 369,
+          "text": "Let’s verify the details first."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 370,
+          "text": "Which charge are you asking about?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 371,
+          "text": "I’ll check the transaction date and status."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 372,
+          "text": "This payment is showing as pending."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 373,
+          "text": "Here’s what that status means."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 374,
+          "text": "I’ll explain the available next steps."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 375,
+          "text": "I’ve documented the inquiry."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 376,
+          "text": "Your reference number is ___."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 377,
+          "text": "Thank you for calling today."
+        }
+      ],
+      "practice": "Role-play and handle a fictional billing call. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about handling a fictional billing call. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 38,
+      "week": 8,
+      "weekTitle": "Mock shifts, interviews and final assessment",
+      "title": "Mock shift: complaint and escalation",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 378,
+          "text": "I’m sorry this hasn’t been resolved."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 379,
+          "text": "I can understand your frustration."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 380,
+          "text": "Let me review the earlier contact notes."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 381,
+          "text": "I’ll make sure the details are documented."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 382,
+          "text": "This needs further review by the appropriate team."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 383,
+          "text": "I can explain the escalation process."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 384,
+          "text": "Here is the case reference number."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 385,
+          "text": "The next update will follow the stated process."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 386,
+          "text": "Is there anything else you want included?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 387,
+          "text": "Thank you for speaking with me today."
+        }
+      ],
+      "practice": "Role-play and handle a complaint from opening to escalation. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about handling a complaint from opening to escalation. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 39,
+      "week": 8,
+      "weekTitle": "Mock shifts, interviews and final assessment",
+      "title": "Interview and workplace communication",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 388,
+          "text": "Tell me about yourself."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 389,
+          "text": "I’m interested in customer service because I enjoy helping people."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 390,
+          "text": "I communicate clearly and listen carefully."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 391,
+          "text": "I stay calm when a situation becomes challenging."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 392,
+          "text": "I’m comfortable learning new systems and processes."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 393,
+          "text": "I understand the importance of customer privacy."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 394,
+          "text": "I’m open to feedback and coaching."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 395,
+          "text": "I work well with a team."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 396,
+          "text": "I try to solve problems step by step."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 397,
+          "text": "Thank you for considering my application."
+        }
+      ],
+      "practice": "Role-play and practise a call center job interview. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about practising a call center job interview. Listen back and note two strengths and one improvement."
+    },
+    {
+      "day": 40,
+      "week": 8,
+      "weekTitle": "Mock shifts, interviews and final assessment",
+      "title": "Final practical examination",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 398,
+          "text": "Thank you for calling. How may I assist you?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 399,
+          "text": "I understand the issue you’re describing."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 400,
+          "text": "Could I ask a few questions to clarify?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 401,
+          "text": "Let me check that information for you."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 402,
+          "text": "Thank you for your patience."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 403,
+          "text": "Here’s the solution or next step available."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 404,
+          "text": "Does that answer your question?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 405,
+          "text": "Let me summarize the call."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 406,
+          "text": "Is there anything else I can help you with?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 407,
+          "text": "Thank you for calling. Have a great day."
+        }
+      ],
+      "practice": "Role-play and demonstrate the complete call flow and set goals. Rotate agent and customer roles, then repeat the call with improved clarity and tone.",
+      "homework": "Record a 1–2 minute practice call about demonstrating the complete call flow and set goals. Listen back and note two strengths and one improvement."
+    }
+  ],
+  "sentenceCount": 400
+}

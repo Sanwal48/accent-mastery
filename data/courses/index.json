@@ -1,0 +1,29 @@
+{
+  "pdfs": [
+    {
+      "id": "roadmap",
+      "title": "8-Week Beginner Roadmap",
+      "href": "/pdfs/8-week-beginner-roadmap.pdf"
+    },
+    {
+      "id": "planner",
+      "title": "40-Lesson Teaching Planner",
+      "href": "/pdfs/40-lesson-teaching-planner.pdf"
+    },
+    {
+      "id": "speaking",
+      "title": "Everyday Speaking Course",
+      "href": "/pdfs/everyday-speaking-course.pdf"
+    },
+    {
+      "id": "call",
+      "title": "Call Center Training Course",
+      "href": "/pdfs/call-center-training-course.pdf"
+    },
+    {
+      "id": "tricky",
+      "title": "Tricky Words Guide",
+      "href": "/pdfs/tricky-words-pakistani-indian-learners.pdf"
+    }
+  ]
+}

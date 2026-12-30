@@ -1,0 +1,693 @@
+{
+  "title": "8-Week Beginner Roadmap",
+  "audience": "Urdu-speaking Pakistani beginners",
+  "pdf": "/pdfs/8-week-beginner-roadmap.pdf",
+  "plannerPdf": "/pdfs/40-lesson-teaching-planner.pdf",
+  "lengthWeeks": 8,
+  "lessonsTotal": 40,
+  "hoursTotal": 80,
+  "dailyMinutes": 120,
+  "glance": [
+    "Length: 8 weeks (2 months). Schedule: 5 teaching days each week. Total: 40 lessons and 80 teaching hours.",
+    "Learner profile: Urdu-speaking Pakistani adults/teens who know a little English.",
+    "Accent model: General American English for listening and pronunciation practice. The aim is clear, confident, understandable speech—not removing a Pakistani identity or forcing a perfect native accent.",
+    "Daily class length: 2 hours (120 minutes)."
+  ],
+  "rhythm": [
+    {
+      "time": "0–10 min",
+      "activity": "Greeting, warm-up and review of yesterday’s homework."
+    },
+    {
+      "time": "10–30 min",
+      "activity": "Introduce one sound or speaking skill; teacher models it."
+    },
+    {
+      "time": "30–55 min",
+      "activity": "Mouth-position demonstration, minimal pairs, repetition and short drills."
+    },
+    {
+      "time": "55–60 min",
+      "activity": "Short break."
+    },
+    {
+      "time": "60–85 min",
+      "activity": "Listening, noticing and shadowing a short model."
+    },
+    {
+      "time": "85–110 min",
+      "activity": "Pair work, role-play or short speaking task."
+    },
+    {
+      "time": "110–120 min",
+      "activity": "Feedback, self-rating and homework."
+    }
+  ],
+  "progressChecks": [
+    "Day 1: baseline 30–45-second recording and a short reading.",
+    "End of Weeks 1, 2, 4 and 6: short speaking check and teacher feedback.",
+    "Week 8: final 2-minute talk, short reading and everyday conversation; compare with baseline.",
+    "Use a 1–5 scale for clarity, target sounds, word stress/rhythm, listening confidence and speaking confidence."
+  ],
+  "ratingAreas": [
+    {
+      "id": "clarity",
+      "label": "Clarity"
+    },
+    {
+      "id": "sounds",
+      "label": "Target sounds"
+    },
+    {
+      "id": "stress",
+      "label": "Word stress and rhythm"
+    },
+    {
+      "id": "listening",
+      "label": "Listening confidence"
+    },
+    {
+      "id": "speaking",
+      "label": "Speaking confidence"
+    }
+  ],
+  "teachingTips": [
+    "Use English for short classroom instructions and Urdu briefly when a concept needs explanation.",
+    "Model the sound first, show mouth position, practice slowly, then use it in a phrase and conversation.",
+    "Teach only a few targets at a time. Correct selectively; do not interrupt every sentence.",
+    "Use phone recordings weekly so learners can hear progress.",
+    "Use short, legally accessible audio/video clips with clear American speech; replay 20–30-second sections."
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Sound awareness and confidence",
+      "lessons": [
+        {
+          "day": 1,
+          "week": 1,
+          "dayInWeek": 1,
+          "title": "Welcome, baseline and sound awareness",
+          "goal": "Understand the course goal; record a short baseline sample; notice the difference between spelling and sound."
+        },
+        {
+          "day": 2,
+          "week": 1,
+          "dayInWeek": 2,
+          "title": "Mouth position and clear vowels",
+          "goal": "Learn how jaw, lips and tongue shape vowel sounds."
+        },
+        {
+          "day": 3,
+          "week": 1,
+          "dayInWeek": 3,
+          "title": "Short and long vowel practice",
+          "goal": "Hear and produce common vowel contrasts in simple words."
+        },
+        {
+          "day": 4,
+          "week": 1,
+          "dayInWeek": 4,
+          "title": "The American R sound",
+          "goal": "Practice the American /r/ without adding an extra vowel."
+        },
+        {
+          "day": 5,
+          "week": 1,
+          "dayInWeek": 5,
+          "title": "Week 1 review and first speaking check",
+          "goal": "Review vowels and R; compare a new recording with Day 1."
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Core consonants and word endings",
+      "lessons": [
+        {
+          "day": 6,
+          "week": 2,
+          "dayInWeek": 1,
+          "title": "TH sounds /θ/ and /ð/",
+          "goal": "Practice the two TH sounds and distinguish them from /t/, /d/, /s/ and /z/."
+        },
+        {
+          "day": 7,
+          "week": 2,
+          "dayInWeek": 2,
+          "title": "W and V",
+          "goal": "Make W with rounded lips and V with top teeth gently touching the lower lip."
+        },
+        {
+          "day": 8,
+          "week": 2,
+          "dayInWeek": 3,
+          "title": "P, B and F",
+          "goal": "Notice voicing and airflow; avoid adding a vowel after final consonants."
+        },
+        {
+          "day": 9,
+          "week": 2,
+          "dayInWeek": 4,
+          "title": "Final consonants and consonant clusters",
+          "goal": "Finish the last sound in words and practise common clusters."
+        },
+        {
+          "day": 10,
+          "week": 2,
+          "dayInWeek": 5,
+          "title": "Week 2 review and clarity check",
+          "goal": "Use core consonants in connected speech."
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "title": "American vowels and syllables",
+      "lessons": [
+        {
+          "day": 11,
+          "week": 3,
+          "dayInWeek": 1,
+          "title": "The /æ/ sound",
+          "goal": "Make the vowel in cat, map and family clearly."
+        },
+        {
+          "day": 12,
+          "week": 3,
+          "dayInWeek": 2,
+          "title": "The /ɑ/ and /ʌ/ contrast",
+          "goal": "Hear the difference in hot/hut and not/nut (where applicable)."
+        },
+        {
+          "day": 13,
+          "week": 3,
+          "dayInWeek": 3,
+          "title": "Schwa /ə/ and reduced vowels",
+          "goal": "Recognize the relaxed unstressed vowel in about, support and today."
+        },
+        {
+          "day": 14,
+          "week": 3,
+          "dayInWeek": 4,
+          "title": "Word stress and syllable rhythm",
+          "goal": "Place stress on the correct syllable in common words."
+        },
+        {
+          "day": 15,
+          "week": 3,
+          "dayInWeek": 5,
+          "title": "Week 3 review: words into sentences",
+          "goal": "Use vowel and stress targets in short sentences."
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "title": "Connected speech and natural rhythm",
+      "lessons": [
+        {
+          "day": 16,
+          "week": 4,
+          "dayInWeek": 1,
+          "title": "Sentence stress",
+          "goal": "Stress important content words; reduce less important words."
+        },
+        {
+          "day": 17,
+          "week": 4,
+          "dayInWeek": 2,
+          "title": "Linking words smoothly",
+          "goal": "Connect final consonants to following vowel sounds without inserting pauses."
+        },
+        {
+          "day": 18,
+          "week": 4,
+          "dayInWeek": 3,
+          "title": "Common reductions: to, and, can",
+          "goal": "Hear everyday reductions while keeping speech clear."
+        },
+        {
+          "day": 19,
+          "week": 4,
+          "dayInWeek": 4,
+          "title": "Intonation: statements and questions",
+          "goal": "Use pitch movement to sound engaged and clear."
+        },
+        {
+          "day": 20,
+          "week": 4,
+          "dayInWeek": 5,
+          "title": "Week 4 speaking check",
+          "goal": "Combine linking, stress and intonation."
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "title": "Listening and everyday conversation",
+      "lessons": [
+        {
+          "day": 21,
+          "week": 5,
+          "dayInWeek": 1,
+          "title": "Listening for sounds and key words",
+          "goal": "Listen for stressed words, endings and familiar sound patterns."
+        },
+        {
+          "day": 22,
+          "week": 5,
+          "dayInWeek": 2,
+          "title": "Greetings and small talk",
+          "goal": "Start and maintain a short friendly conversation."
+        },
+        {
+          "day": 23,
+          "week": 5,
+          "dayInWeek": 3,
+          "title": "Asking for clarification",
+          "goal": "Ask someone to repeat or explain without feeling embarrassed."
+        },
+        {
+          "day": 24,
+          "week": 5,
+          "dayInWeek": 4,
+          "title": "Telephone and voice messages",
+          "goal": "Speak clearly when the listener cannot see your face."
+        },
+        {
+          "day": 25,
+          "week": 5,
+          "dayInWeek": 5,
+          "title": "Week 5 review: practical role-plays",
+          "goal": "Use clear pronunciation in everyday situations."
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "title": "Longer speech and fluency",
+      "lessons": [
+        {
+          "day": 26,
+          "week": 6,
+          "dayInWeek": 1,
+          "title": "Chunking and pausing",
+          "goal": "Break long sentences into meaningful groups."
+        },
+        {
+          "day": 27,
+          "week": 6,
+          "dayInWeek": 2,
+          "title": "Storytelling in the past",
+          "goal": "Tell a simple story with clear past-tense endings."
+        },
+        {
+          "day": 28,
+          "week": 6,
+          "dayInWeek": 3,
+          "title": "Explaining plans and opinions",
+          "goal": "Give a simple opinion and support it with a reason."
+        },
+        {
+          "day": 29,
+          "week": 6,
+          "dayInWeek": 4,
+          "title": "Pronunciation in longer words",
+          "goal": "Practise syllable stress and clear transitions in longer words."
+        },
+        {
+          "day": 30,
+          "week": 6,
+          "dayInWeek": 5,
+          "title": "Week 6 speaking check",
+          "goal": "Speak for two minutes with pauses, stress and clear key sounds."
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "title": "Real-life American English practice",
+      "lessons": [
+        {
+          "day": 31,
+          "week": 7,
+          "dayInWeek": 1,
+          "title": "Work and study conversations",
+          "goal": "Use clear English for common work or classroom interactions."
+        },
+        {
+          "day": 32,
+          "week": 7,
+          "dayInWeek": 2,
+          "title": "Shopping, food and service situations",
+          "goal": "Communicate clearly when ordering or asking about products."
+        },
+        {
+          "day": 33,
+          "week": 7,
+          "dayInWeek": 3,
+          "title": "Directions, travel and numbers",
+          "goal": "Make numbers, times, dates and place names clear."
+        },
+        {
+          "day": 34,
+          "week": 7,
+          "dayInWeek": 4,
+          "title": "Conversation repair and turn-taking",
+          "goal": "Join a conversation, respond and politely take a turn."
+        },
+        {
+          "day": 35,
+          "week": 7,
+          "dayInWeek": 5,
+          "title": "Week 7 review: conversation circuit",
+          "goal": "Apply pronunciation skills across several everyday settings."
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "title": "Polish, assessment and next steps",
+      "lessons": [
+        {
+          "day": 36,
+          "week": 8,
+          "dayInWeek": 1,
+          "title": "Personal pronunciation targets",
+          "goal": "Identify your three most important pronunciation goals."
+        },
+        {
+          "day": 37,
+          "week": 8,
+          "dayInWeek": 2,
+          "title": "Shadowing and imitation",
+          "goal": "Copy a short speaker model for rhythm, stress and intonation."
+        },
+        {
+          "day": 38,
+          "week": 8,
+          "dayInWeek": 3,
+          "title": "Presentation practice",
+          "goal": "Prepare a short introduction or topic talk with clear delivery."
+        },
+        {
+          "day": 39,
+          "week": 8,
+          "dayInWeek": 4,
+          "title": "Final rehearsal and peer feedback",
+          "goal": "Use a checklist to polish the final talk."
+        },
+        {
+          "day": 40,
+          "week": 8,
+          "dayInWeek": 5,
+          "title": "Final assessment and personal plan",
+          "goal": "Compare the final recording with the baseline and plan continued practice."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "day": 1,
+      "week": 1,
+      "dayInWeek": 1,
+      "title": "Welcome, baseline and sound awareness",
+      "goal": "Understand the course goal; record a short baseline sample; notice the difference between spelling and sound."
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "dayInWeek": 2,
+      "title": "Mouth position and clear vowels",
+      "goal": "Learn how jaw, lips and tongue shape vowel sounds."
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "dayInWeek": 3,
+      "title": "Short and long vowel practice",
+      "goal": "Hear and produce common vowel contrasts in simple words."
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "dayInWeek": 4,
+      "title": "The American R sound",
+      "goal": "Practice the American /r/ without adding an extra vowel."
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "dayInWeek": 5,
+      "title": "Week 1 review and first speaking check",
+      "goal": "Review vowels and R; compare a new recording with Day 1."
+    },
+    {
+      "day": 6,
+      "week": 2,
+      "dayInWeek": 1,
+      "title": "TH sounds /θ/ and /ð/",
+      "goal": "Practice the two TH sounds and distinguish them from /t/, /d/, /s/ and /z/."
+    },
+    {
+      "day": 7,
+      "week": 2,
+      "dayInWeek": 2,
+      "title": "W and V",
+      "goal": "Make W with rounded lips and V with top teeth gently touching the lower lip."
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "dayInWeek": 3,
+      "title": "P, B and F",
+      "goal": "Notice voicing and airflow; avoid adding a vowel after final consonants."
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "dayInWeek": 4,
+      "title": "Final consonants and consonant clusters",
+      "goal": "Finish the last sound in words and practise common clusters."
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "dayInWeek": 5,
+      "title": "Week 2 review and clarity check",
+      "goal": "Use core consonants in connected speech."
+    },
+    {
+      "day": 11,
+      "week": 3,
+      "dayInWeek": 1,
+      "title": "The /æ/ sound",
+      "goal": "Make the vowel in cat, map and family clearly."
+    },
+    {
+      "day": 12,
+      "week": 3,
+      "dayInWeek": 2,
+      "title": "The /ɑ/ and /ʌ/ contrast",
+      "goal": "Hear the difference in hot/hut and not/nut (where applicable)."
+    },
+    {
+      "day": 13,
+      "week": 3,
+      "dayInWeek": 3,
+      "title": "Schwa /ə/ and reduced vowels",
+      "goal": "Recognize the relaxed unstressed vowel in about, support and today."
+    },
+    {
+      "day": 14,
+      "week": 3,
+      "dayInWeek": 4,
+      "title": "Word stress and syllable rhythm",
+      "goal": "Place stress on the correct syllable in common words."
+    },
+    {
+      "day": 15,
+      "week": 3,
+      "dayInWeek": 5,
+      "title": "Week 3 review: words into sentences",
+      "goal": "Use vowel and stress targets in short sentences."
+    },
+    {
+      "day": 16,
+      "week": 4,
+      "dayInWeek": 1,
+      "title": "Sentence stress",
+      "goal": "Stress important content words; reduce less important words."
+    },
+    {
+      "day": 17,
+      "week": 4,
+      "dayInWeek": 2,
+      "title": "Linking words smoothly",
+      "goal": "Connect final consonants to following vowel sounds without inserting pauses."
+    },
+    {
+      "day": 18,
+      "week": 4,
+      "dayInWeek": 3,
+      "title": "Common reductions: to, and, can",
+      "goal": "Hear everyday reductions while keeping speech clear."
+    },
+    {
+      "day": 19,
+      "week": 4,
+      "dayInWeek": 4,
+      "title": "Intonation: statements and questions",
+      "goal": "Use pitch movement to sound engaged and clear."
+    },
+    {
+      "day": 20,
+      "week": 4,
+      "dayInWeek": 5,
+      "title": "Week 4 speaking check",
+      "goal": "Combine linking, stress and intonation."
+    },
+    {
+      "day": 21,
+      "week": 5,
+      "dayInWeek": 1,
+      "title": "Listening for sounds and key words",
+      "goal": "Listen for stressed words, endings and familiar sound patterns."
+    },
+    {
+      "day": 22,
+      "week": 5,
+      "dayInWeek": 2,
+      "title": "Greetings and small talk",
+      "goal": "Start and maintain a short friendly conversation."
+    },
+    {
+      "day": 23,
+      "week": 5,
+      "dayInWeek": 3,
+      "title": "Asking for clarification",
+      "goal": "Ask someone to repeat or explain without feeling embarrassed."
+    },
+    {
+      "day": 24,
+      "week": 5,
+      "dayInWeek": 4,
+      "title": "Telephone and voice messages",
+      "goal": "Speak clearly when the listener cannot see your face."
+    },
+    {
+      "day": 25,
+      "week": 5,
+      "dayInWeek": 5,
+      "title": "Week 5 review: practical role-plays",
+      "goal": "Use clear pronunciation in everyday situations."
+    },
+    {
+      "day": 26,
+      "week": 6,
+      "dayInWeek": 1,
+      "title": "Chunking and pausing",
+      "goal": "Break long sentences into meaningful groups."
+    },
+    {
+      "day": 27,
+      "week": 6,
+      "dayInWeek": 2,
+      "title": "Storytelling in the past",
+      "goal": "Tell a simple story with clear past-tense endings."
+    },
+    {
+      "day": 28,
+      "week": 6,
+      "dayInWeek": 3,
+      "title": "Explaining plans and opinions",
+      "goal": "Give a simple opinion and support it with a reason."
+    },
+    {
+      "day": 29,
+      "week": 6,
+      "dayInWeek": 4,
+      "title": "Pronunciation in longer words",
+      "goal": "Practise syllable stress and clear transitions in longer words."
+    },
+    {
+      "day": 30,
+      "week": 6,
+      "dayInWeek": 5,
+      "title": "Week 6 speaking check",
+      "goal": "Speak for two minutes with pauses, stress and clear key sounds."
+    },
+    {
+      "day": 31,
+      "week": 7,
+      "dayInWeek": 1,
+      "title": "Work and study conversations",
+      "goal": "Use clear English for common work or classroom interactions."
+    },
+    {
+      "day": 32,
+      "week": 7,
+      "dayInWeek": 2,
+      "title": "Shopping, food and service situations",
+      "goal": "Communicate clearly when ordering or asking about products."
+    },
+    {
+      "day": 33,
+      "week": 7,
+      "dayInWeek": 3,
+      "title": "Directions, travel and numbers",
+      "goal": "Make numbers, times, dates and place names clear."
+    },
+    {
+      "day": 34,
+      "week": 7,
+      "dayInWeek": 4,
+      "title": "Conversation repair and turn-taking",
+      "goal": "Join a conversation, respond and politely take a turn."
+    },
+    {
+      "day": 35,
+      "week": 7,
+      "dayInWeek": 5,
+      "title": "Week 7 review: conversation circuit",
+      "goal": "Apply pronunciation skills across several everyday settings."
+    },
+    {
+      "day": 36,
+      "week": 8,
+      "dayInWeek": 1,
+      "title": "Personal pronunciation targets",
+      "goal": "Identify your three most important pronunciation goals."
+    },
+    {
+      "day": 37,
+      "week": 8,
+      "dayInWeek": 2,
+      "title": "Shadowing and imitation",
+      "goal": "Copy a short speaker model for rhythm, stress and intonation."
+    },
+    {
+      "day": 38,
+      "week": 8,
+      "dayInWeek": 3,
+      "title": "Presentation practice",
+      "goal": "Prepare a short introduction or topic talk with clear delivery."
+    },
+    {
+      "day": 39,
+      "week": 8,
+      "dayInWeek": 4,
+      "title": "Final rehearsal and peer feedback",
+      "goal": "Use a checklist to polish the final talk."
+    },
+    {
+      "day": 40,
+      "week": 8,
+      "dayInWeek": 5,
+      "title": "Final assessment and personal plan",
+      "goal": "Compare the final recording with the baseline and plan continued practice."
+    }
+  ]
+}

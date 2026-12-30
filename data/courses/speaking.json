@@ -1,0 +1,2441 @@
+{
+  "title": "Everyday Speaking Course",
+  "pdf": "/pdfs/everyday-speaking-course.pdf",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Greetings, introductions & everyday basics"
+    },
+    {
+      "week": 2,
+      "title": "Home, family, food & shopping"
+    },
+    {
+      "week": 3,
+      "title": "Getting around, appointments & services"
+    },
+    {
+      "week": 4,
+      "title": "Work, study & digital communication"
+    },
+    {
+      "week": 5,
+      "title": "Plans, time, invitations & social life"
+    },
+    {
+      "week": 6,
+      "title": "Fluent conversation & natural expressions"
+    },
+    {
+      "week": 7,
+      "title": "Real-life simulations, review & final assessment"
+    },
+    {
+      "week": 8,
+      "title": "Advanced everyday speaking & independent fluency"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "week": 1,
+      "weekTitle": "Greetings, introductions & everyday basics",
+      "title": "Meeting someone",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 1,
+          "text": "Hi! How are you doing?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 2,
+          "text": "I’m doing well, thanks. How about you?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 3,
+          "text": "It’s nice to meet you."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 4,
+          "text": "What’s your name?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 5,
+          "text": "My name is ___."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 6,
+          "text": "Where are you from?"
+        },
+        {
+          "n": 7,
+          "sourceNumber": 7,
+          "text": "I’m from Pakistan, but I’m learning American English."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 8,
+          "text": "What do you do?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 9,
+          "text": "I’m a student / I work in ___."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 10,
+          "text": "It was nice talking to you."
+        }
+      ],
+      "practice": "Meet a new classmate and introduce yourself. Ask and answer at least five questions.",
+      "homework": "Record a 60-second self-introduction."
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "weekTitle": "Greetings, introductions & everyday basics",
+      "title": "Daily routines",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 11,
+          "text": "What time do you usually wake up?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 12,
+          "text": "I usually get up around seven."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 13,
+          "text": "I make breakfast before I leave."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 14,
+          "text": "I’m getting ready for work."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 15,
+          "text": "I take the bus to school."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 16,
+          "text": "I get home around six."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 17,
+          "text": "I usually cook dinner at home."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 18,
+          "text": "I’m a little busy this morning."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 19,
+          "text": "What do you usually do after work?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 20,
+          "text": "I try to go to bed before eleven."
+        }
+      ],
+      "practice": "Describe your weekday routine; your partner asks follow-up questions.",
+      "homework": "Write and speak 8 sentences about your routine."
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "weekTitle": "Greetings, introductions & everyday basics",
+      "title": "Polite expressions",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 21,
+          "text": "Could you please help me?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 22,
+          "text": "Would you mind saying that again?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 23,
+          "text": "Could you speak a little more slowly?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 24,
+          "text": "I’m sorry, I didn’t catch that."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 25,
+          "text": "Thanks, I really appreciate it."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 26,
+          "text": "No problem at all."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 27,
+          "text": "Excuse me, may I ask you a question?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 28,
+          "text": "That’s very kind of you."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 29,
+          "text": "After you."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 30,
+          "text": "Have a great day!"
+        }
+      ],
+      "practice": "Practise asking for help, clarifying, thanking, and responding politely.",
+      "homework": "Use five polite expressions in a short recorded dialogue."
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "weekTitle": "Greetings, introductions & everyday basics",
+      "title": "Small talk",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 31,
+          "text": "How’s your day going?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 32,
+          "text": "Pretty good so far. How about yours?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 33,
+          "text": "Did you have a good weekend?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 34,
+          "text": "What have you been up to lately?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 35,
+          "text": "The weather’s beautiful today."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 36,
+          "text": "Have you watched anything good recently?"
+        },
+        {
+          "n": 7,
+          "sourceNumber": 37,
+          "text": "I’ve been pretty busy lately."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 38,
+          "text": "That sounds interesting."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 39,
+          "text": "Really? Tell me more."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 40,
+          "text": "Anyway, it was great catching up."
+        }
+      ],
+      "practice": "Have a three-minute casual conversation without reading.",
+      "homework": "Prepare three small-talk questions and answers."
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "weekTitle": "Greetings, introductions & everyday basics",
+      "title": "Review & speaking confidence",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 41,
+          "text": "Let me introduce myself."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 42,
+          "text": "I’m working on my English speaking skills."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 43,
+          "text": "I’m still learning, so please be patient with me."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 44,
+          "text": "Could you explain what you mean?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 45,
+          "text": "That makes sense."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 46,
+          "text": "I agree with you."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 47,
+          "text": "I’m not sure, but I think so."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 48,
+          "text": "In my opinion, practice makes a big difference."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 49,
+          "text": "Let me think for a second."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 50,
+          "text": "I’ll get back to you."
+        }
+      ],
+      "practice": "Pair interview, then give a one-minute introduction and talk about your week.",
+      "homework": "Review all Week 1 sentences and record your best version."
+    },
+    {
+      "day": 6,
+      "week": 2,
+      "weekTitle": "Home, family, food & shopping",
+      "title": "At home",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 51,
+          "text": "I’m just cleaning up the kitchen."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 52,
+          "text": "Could you turn on the lights?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 53,
+          "text": "Please close the door behind you."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 54,
+          "text": "Where did I put my keys?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 55,
+          "text": "I can’t find my phone."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 56,
+          "text": "The laundry is still in the washer."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 57,
+          "text": "I’ll take out the trash."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 58,
+          "text": "The living room needs to be cleaned."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 59,
+          "text": "Make yourself at home."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 60,
+          "text": "I’ll be right back."
+        }
+      ],
+      "practice": "Act out a morning at home with requests and responses.",
+      "homework": "Describe your home using 10 sentences."
+    },
+    {
+      "day": 7,
+      "week": 2,
+      "weekTitle": "Home, family, food & shopping",
+      "title": "Family & relationships",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 61,
+          "text": "How’s your family doing?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 62,
+          "text": "I have two brothers and one sister."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 63,
+          "text": "We usually get together on weekends."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 64,
+          "text": "My parents live nearby."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 65,
+          "text": "I’m close to my cousins."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 66,
+          "text": "We’re planning a family dinner."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 67,
+          "text": "Who do you take after?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 68,
+          "text": "I look more like my mother."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 69,
+          "text": "We keep in touch by phone."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 70,
+          "text": "Please give my regards to your family."
+        }
+      ],
+      "practice": "Talk about family members and a family gathering; avoid sharing anything you prefer to keep private.",
+      "homework": "Prepare a one-minute talk about a family tradition."
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "weekTitle": "Home, family, food & shopping",
+      "title": "Food & ordering",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 71,
+          "text": "Could I see the menu, please?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 72,
+          "text": "What do you recommend?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 73,
+          "text": "I’ll have the chicken sandwich."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 74,
+          "text": "Can I get that without onions?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 75,
+          "text": "Could we have some water, please?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 76,
+          "text": "Is this dish spicy?"
+        },
+        {
+          "n": 7,
+          "sourceNumber": 77,
+          "text": "Can I get the check, please?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 78,
+          "text": "Everything was delicious."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 79,
+          "text": "Could I get a box for the leftovers?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 80,
+          "text": "Do you have any vegetarian options?"
+        }
+      ],
+      "practice": "Role-play customer and server; practise ordering, changes, and paying.",
+      "homework": "Practise ordering a meal aloud without looking at the page."
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "weekTitle": "Home, family, food & shopping",
+      "title": "Grocery shopping",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 81,
+          "text": "Where can I find the milk?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 82,
+          "text": "How much is this?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 83,
+          "text": "Do you have a smaller size?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 84,
+          "text": "I’m just looking, thanks."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 85,
+          "text": "Could you weigh these apples?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 86,
+          "text": "I need a bag, please."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 87,
+          "text": "Is there a discount on this?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 88,
+          "text": "Can I pay by card?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 89,
+          "text": "That’s all for today."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 90,
+          "text": "Could I have the receipt?"
+        }
+      ],
+      "practice": "Simulate a grocery-store visit with a shopping list and checkout.",
+      "homework": "Make a shopping list and say one sentence for each item."
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "weekTitle": "Home, family, food & shopping",
+      "title": "Clothing & personal shopping",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 91,
+          "text": "I’m looking for a pair of jeans."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 92,
+          "text": "Do you have this in a medium?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 93,
+          "text": "Can I try this on?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 94,
+          "text": "Where are the fitting rooms?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 95,
+          "text": "It’s a little too tight."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 96,
+          "text": "Do you have a different color?"
+        },
+        {
+          "n": 7,
+          "sourceNumber": 97,
+          "text": "I think this one fits better."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 98,
+          "text": "I’ll take it."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 99,
+          "text": "Can I return it if it doesn’t fit?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 100,
+          "text": "Could you gift-wrap this?"
+        }
+      ],
+      "practice": "Role-play shopper and sales associate; compare two items.",
+      "homework": "Describe an outfit and explain why you chose it."
+    },
+    {
+      "day": 11,
+      "week": 3,
+      "weekTitle": "Getting around, appointments & services",
+      "title": "Directions & transport",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 101,
+          "text": "How do I get to the nearest bus stop?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 102,
+          "text": "Is it within walking distance?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 103,
+          "text": "Go straight for two blocks."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 104,
+          "text": "Turn left at the traffic light."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 105,
+          "text": "I think we missed our stop."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 106,
+          "text": "Does this bus go downtown?"
+        },
+        {
+          "n": 7,
+          "sourceNumber": 107,
+          "text": "How long will it take to get there?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 108,
+          "text": "Could you drop me off here?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 109,
+          "text": "I’m waiting for a ride."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 110,
+          "text": "Let me check the map."
+        }
+      ],
+      "practice": "Give and follow directions on a simple map; practise asking a driver for help.",
+      "homework": "Explain how to get from your home to a familiar place."
+    },
+    {
+      "day": 12,
+      "week": 3,
+      "weekTitle": "Getting around, appointments & services",
+      "title": "Making appointments",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 111,
+          "text": "I’d like to make an appointment."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 112,
+          "text": "Do you have anything available on Friday?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 113,
+          "text": "Would 10:30 work for you?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 114,
+          "text": "I need to reschedule my appointment."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 115,
+          "text": "Could you confirm the date and time?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 116,
+          "text": "I’m running about ten minutes late."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 117,
+          "text": "I’m here for my appointment."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 118,
+          "text": "How long will the appointment take?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 119,
+          "text": "Is there anything I need to bring?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 120,
+          "text": "Thank you for fitting me in."
+        }
+      ],
+      "practice": "Make, change, and confirm an appointment by phone.",
+      "homework": "Record a phone conversation to book an appointment."
+    },
+    {
+      "day": 13,
+      "week": 3,
+      "weekTitle": "Getting around, appointments & services",
+      "title": "At the doctor’s office",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 121,
+          "text": "I’d like to schedule a checkup."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 122,
+          "text": "I’m here because I haven’t been feeling well."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 123,
+          "text": "I’ve had a headache since yesterday."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 124,
+          "text": "The pain comes and goes."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 125,
+          "text": "Could you explain that in simple terms?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 126,
+          "text": "Do I need to make another appointment?"
+        },
+        {
+          "n": 7,
+          "sourceNumber": 127,
+          "text": "How should I take this medicine?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 128,
+          "text": "Are there any side effects I should know about?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 129,
+          "text": "When should I expect to feel better?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 130,
+          "text": "Thank you for your help."
+        }
+      ],
+      "practice": "Practise a patient/receptionist conversation. This is language practice, not medical advice.",
+      "homework": "Practise describing a fictional, non-emergency symptom clearly."
+    },
+    {
+      "day": 14,
+      "week": 3,
+      "weekTitle": "Getting around, appointments & services",
+      "title": "At the bank & post office",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 131,
+          "text": "I’d like to open an account."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 132,
+          "text": "What documents do I need?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 133,
+          "text": "Could you help me fill out this form?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 134,
+          "text": "I’d like to deposit some money."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 135,
+          "text": "I need to withdraw some cash."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 136,
+          "text": "What are the service fees?"
+        },
+        {
+          "n": 7,
+          "sourceNumber": 137,
+          "text": "I’d like to send this package."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 138,
+          "text": "How long will delivery take?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 139,
+          "text": "Could you track this package for me?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 140,
+          "text": "Where should I sign?"
+        }
+      ],
+      "practice": "Role-play a bank visit and a post-office visit.",
+      "homework": "Practise asking three questions about a service."
+    },
+    {
+      "day": 15,
+      "week": 3,
+      "weekTitle": "Getting around, appointments & services",
+      "title": "Phone calls & messages",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 141,
+          "text": "Hello, this is ___."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 142,
+          "text": "May I speak with ___, please?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 143,
+          "text": "Who’s calling, please?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 144,
+          "text": "I’m calling about tomorrow’s meeting."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 145,
+          "text": "Could you leave a message?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 146,
+          "text": "I’ll call you back in a few minutes."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 147,
+          "text": "Sorry, I have a bad connection."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 148,
+          "text": "Can you hear me now?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 149,
+          "text": "I’ll send you the details by text."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 150,
+          "text": "Thanks for calling. Talk to you soon."
+        }
+      ],
+      "practice": "Practise formal and casual phone calls, including leaving a voicemail.",
+      "homework": "Record a 45-second voicemail."
+    },
+    {
+      "day": 16,
+      "week": 4,
+      "weekTitle": "Work, study & digital communication",
+      "title": "At work",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 151,
+          "text": "What time does your shift start?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 152,
+          "text": "I’m working on that right now."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 153,
+          "text": "I’ll have it ready by this afternoon."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 154,
+          "text": "Could you send me the file?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 155,
+          "text": "Let’s go over the details."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 156,
+          "text": "I have a question about this task."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 157,
+          "text": "I’ll take care of it."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 158,
+          "text": "Could we talk about this later?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 159,
+          "text": "I’m available after lunch."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 160,
+          "text": "Thanks for your feedback."
+        }
+      ],
+      "practice": "Role-play a supervisor and coworker discussing a task.",
+      "homework": "Describe your ideal workday in 10 sentences."
+    },
+    {
+      "day": 17,
+      "week": 4,
+      "weekTitle": "Work, study & digital communication",
+      "title": "Meetings & teamwork",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 161,
+          "text": "Shall we get started?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 162,
+          "text": "Let’s go around and introduce ourselves."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 163,
+          "text": "What do you think about this idea?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 164,
+          "text": "I’d like to add something."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 165,
+          "text": "Could you clarify that point?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 166,
+          "text": "I see what you mean."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 167,
+          "text": "I agree with that approach."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 168,
+          "text": "Let’s come back to that later."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 169,
+          "text": "Who’s responsible for the next step?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 170,
+          "text": "I’ll send a summary after the meeting."
+        }
+      ],
+      "practice": "Run a five-minute team meeting with an agenda and action items.",
+      "homework": "Prepare three opinions and two follow-up questions."
+    },
+    {
+      "day": 18,
+      "week": 4,
+      "weekTitle": "Work, study & digital communication",
+      "title": "Classroom & learning",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 171,
+          "text": "Could you explain that one more time?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 172,
+          "text": "I didn’t understand the last part."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 173,
+          "text": "How do you spell that?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 174,
+          "text": "Could you give us an example?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 175,
+          "text": "When is the assignment due?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 176,
+          "text": "I’ve finished the exercise."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 177,
+          "text": "May I borrow a pen?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 178,
+          "text": "I need a little more time."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 179,
+          "text": "I’ll review my notes tonight."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 180,
+          "text": "I learned something new today."
+        }
+      ],
+      "practice": "Student/teacher role-play; ask questions and explain an answer.",
+      "homework": "Give a one-minute summary of something you learned."
+    },
+    {
+      "day": 19,
+      "week": 4,
+      "weekTitle": "Work, study & digital communication",
+      "title": "Email & online communication",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 181,
+          "text": "I’m following up on my previous message."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 182,
+          "text": "Please find the document attached."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 183,
+          "text": "Could you let me know when you’re available?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 184,
+          "text": "Thanks for getting back to me."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 185,
+          "text": "I’ll look into it and let you know."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 186,
+          "text": "Sorry for the late reply."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 187,
+          "text": "That works for me."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 188,
+          "text": "I’ve shared the link with you."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 189,
+          "text": "Let me know if you have any questions."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 190,
+          "text": "Have a wonderful rest of your day."
+        }
+      ],
+      "practice": "Turn casual sentences into polite professional messages; read them naturally.",
+      "homework": "Write a short email and read it aloud."
+    },
+    {
+      "day": 20,
+      "week": 4,
+      "weekTitle": "Work, study & digital communication",
+      "title": "Problems & customer service",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 191,
+          "text": "I’m having trouble with my order."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 192,
+          "text": "I haven’t received the package yet."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 193,
+          "text": "Could you check the status for me?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 194,
+          "text": "There seems to be a mistake on my bill."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 195,
+          "text": "I’d like to speak with a manager."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 196,
+          "text": "I understand, but that doesn’t solve the problem."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 197,
+          "text": "What can you do to help?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 198,
+          "text": "Could you issue a refund?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 199,
+          "text": "Thank you for looking into this."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 200,
+          "text": "I appreciate your time."
+        }
+      ],
+      "practice": "Role-play a customer complaint and a calm service response.",
+      "homework": "Practise explaining a problem and requesting a solution."
+    },
+    {
+      "day": 21,
+      "week": 5,
+      "weekTitle": "Plans, time, invitations & social life",
+      "title": "Making plans",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 201,
+          "text": "Are you free this weekend?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 202,
+          "text": "Do you want to grab coffee?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 203,
+          "text": "What time should we meet?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 204,
+          "text": "Let’s meet around six."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 205,
+          "text": "That sounds like a plan."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 206,
+          "text": "Something came up, so I need to cancel."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 207,
+          "text": "Can we do it another day?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 208,
+          "text": "I’ll let you know."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 209,
+          "text": "I’m looking forward to it."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 210,
+          "text": "See you then."
+        }
+      ],
+      "practice": "Invite a partner, agree on a time, then change the plan politely.",
+      "homework": "Make a spoken plan for a weekend outing."
+    },
+    {
+      "day": 22,
+      "week": 5,
+      "weekTitle": "Plans, time, invitations & social life",
+      "title": "Invitations & celebrations",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 211,
+          "text": "Would you like to come over for dinner?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 212,
+          "text": "We’re having a small get-together."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 213,
+          "text": "You’re more than welcome to join us."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 214,
+          "text": "Thanks for inviting me."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 215,
+          "text": "I’d love to come."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 216,
+          "text": "I’m afraid I can’t make it."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 217,
+          "text": "What should I bring?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 218,
+          "text": "Happy birthday! I hope you have a great day."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 219,
+          "text": "Congratulations! That’s wonderful news."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 220,
+          "text": "Thanks for celebrating with me."
+        }
+      ],
+      "practice": "Practise inviting, accepting, declining, and responding to good news.",
+      "homework": "Record two invitations: one accepted and one politely declined."
+    },
+    {
+      "day": 23,
+      "week": 5,
+      "weekTitle": "Plans, time, invitations & social life",
+      "title": "Weather & seasons",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 221,
+          "text": "It’s pretty chilly outside."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 222,
+          "text": "It looks like it might rain."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 223,
+          "text": "Don’t forget to bring an umbrella."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 224,
+          "text": "It’s warmer than it was yesterday."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 225,
+          "text": "The weather has been unpredictable."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 226,
+          "text": "I love this time of year."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 227,
+          "text": "It’s humid today."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 228,
+          "text": "Hopefully, it clears up by this afternoon."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 229,
+          "text": "It’s a perfect day to go for a walk."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 230,
+          "text": "What’s the forecast for tomorrow?"
+        }
+      ],
+      "practice": "Have a short conversation about today’s weather and preferred seasons.",
+      "homework": "Describe the weather for three different days."
+    },
+    {
+      "day": 24,
+      "week": 5,
+      "weekTitle": "Plans, time, invitations & social life",
+      "title": "Opinions & preferences",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 231,
+          "text": "Personally, I prefer tea to coffee."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 232,
+          "text": "I’m really into movies."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 233,
+          "text": "I’m not a big fan of crowded places."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 234,
+          "text": "That’s a good point."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 235,
+          "text": "I see it a little differently."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 236,
+          "text": "I’d rather stay home tonight."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 237,
+          "text": "It depends on the situation."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 238,
+          "text": "I completely understand your point of view."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 239,
+          "text": "What makes you say that?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 240,
+          "text": "That’s an interesting way to look at it."
+        }
+      ],
+      "practice": "Discuss food, entertainment, travel, and free-time preferences respectfully.",
+      "homework": "Give a one-minute opinion with two reasons."
+    },
+    {
+      "day": 25,
+      "week": 5,
+      "weekTitle": "Plans, time, invitations & social life",
+      "title": "Storytelling about the past",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 241,
+          "text": "Guess what happened yesterday."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 242,
+          "text": "I was on my way home when it started raining."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 243,
+          "text": "I ran into an old friend."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 244,
+          "text": "We hadn’t seen each other in years."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 245,
+          "text": "At first, I didn’t recognize him."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 246,
+          "text": "We talked for almost an hour."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 247,
+          "text": "It brought back a lot of memories."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 248,
+          "text": "I’m glad it worked out."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 249,
+          "text": "That was a memorable day."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 250,
+          "text": "You won’t believe what happened next."
+        }
+      ],
+      "practice": "Tell a short story with a beginning, middle, and ending.",
+      "homework": "Prepare a 90-second story about a memorable day."
+    },
+    {
+      "day": 26,
+      "week": 6,
+      "weekTitle": "Fluent conversation & natural expressions",
+      "title": "Common phrasal verbs",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 251,
+          "text": "I need to figure it out."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 252,
+          "text": "Can you pick me up at seven?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 253,
+          "text": "I’ll drop you off on the way."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 254,
+          "text": "Let’s find out what happened."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 255,
+          "text": "I ran out of milk."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 256,
+          "text": "Please look after the kids."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 257,
+          "text": "I’ll put it off until tomorrow."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 258,
+          "text": "We need to catch up soon."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 259,
+          "text": "I came across an interesting article."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 260,
+          "text": "Could you turn the volume down?"
+        }
+      ],
+      "practice": "Use each phrasal verb in a new sentence, then act out a short dialogue.",
+      "homework": "Write and speak five original phrasal-verb sentences."
+    },
+    {
+      "day": 27,
+      "week": 6,
+      "weekTitle": "Fluent conversation & natural expressions",
+      "title": "Natural reactions",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 261,
+          "text": "No way! Are you serious?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 262,
+          "text": "That’s awesome!"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 263,
+          "text": "I’m so happy for you."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 264,
+          "text": "You’ve got to be kidding me."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 265,
+          "text": "That makes sense."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 266,
+          "text": "I had no idea."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 267,
+          "text": "Good for you!"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 268,
+          "text": "That’s too bad."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 269,
+          "text": "I’m glad you told me."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 270,
+          "text": "You made my day."
+        }
+      ],
+      "practice": "React naturally to ten short situations supplied by the teacher.",
+      "homework": "Practise choosing an appropriate reaction for different situations."
+    },
+    {
+      "day": 28,
+      "week": 6,
+      "weekTitle": "Fluent conversation & natural expressions",
+      "title": "Clarifying & keeping a conversation going",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 271,
+          "text": "What do you mean by that?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 272,
+          "text": "Could you give me an example?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 273,
+          "text": "So, are you saying that…?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 274,
+          "text": "That reminds me of something."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 275,
+          "text": "How did that happen?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 276,
+          "text": "What happened after that?"
+        },
+        {
+          "n": 7,
+          "sourceNumber": 277,
+          "text": "I’ve never thought about it that way."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 278,
+          "text": "Could you tell me a little more?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 279,
+          "text": "Let me make sure I understand."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 280,
+          "text": "So, what you’re saying is…"
+        }
+      ],
+      "practice": "Keep a conversation going for five minutes using follow-up questions.",
+      "homework": "Prepare ten follow-up questions for a topic you enjoy."
+    },
+    {
+      "day": 29,
+      "week": 6,
+      "weekTitle": "Fluent conversation & natural expressions",
+      "title": "Pronunciation, rhythm & connected speech",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 281,
+          "text": "What are you up to?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 282,
+          "text": "Did you eat yet?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 283,
+          "text": "I’m going to head out."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 284,
+          "text": "Do you want to come along?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 285,
+          "text": "Let me know when you get there."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 286,
+          "text": "I’ve got to get going."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 287,
+          "text": "Could you give me a hand?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 288,
+          "text": "I’ll see what I can do."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 289,
+          "text": "That’s what I was thinking."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 290,
+          "text": "Would you like to join us?"
+        }
+      ],
+      "practice": "Practise sentence stress, reductions, linking, and clear endings. Do not sacrifice clarity for speed.",
+      "homework": "Shadow a short American English audio clip for five minutes."
+    },
+    {
+      "day": 30,
+      "week": 6,
+      "weekTitle": "Fluent conversation & natural expressions",
+      "title": "Long conversation challenge",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 291,
+          "text": "How has your week been so far?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 292,
+          "text": "What’s something you’re looking forward to?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 293,
+          "text": "What do you usually do to relax?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 294,
+          "text": "Have you ever tried something completely new?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 295,
+          "text": "What would you do if you had a free day?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 296,
+          "text": "What’s one skill you’d like to improve?"
+        },
+        {
+          "n": 7,
+          "sourceNumber": 297,
+          "text": "What do you enjoy most about your work or studies?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 298,
+          "text": "What’s the best advice you’ve ever received?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 299,
+          "text": "That’s a great question. Let me think."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 300,
+          "text": "I’ve really enjoyed talking with you."
+        }
+      ],
+      "practice": "Have a guided 7–10 minute conversation using follow-up questions and natural reactions.",
+      "homework": "Record a 3-minute conversation or solo response."
+    },
+    {
+      "day": 31,
+      "week": 7,
+      "weekTitle": "Real-life simulations, review & final assessment",
+      "title": "Travel & hotel situations",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 301,
+          "text": "I have a reservation under the name ___."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 302,
+          "text": "Could I check in, please?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 303,
+          "text": "What time is check-out?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 304,
+          "text": "Is breakfast included?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 305,
+          "text": "Could I get an extra towel?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 306,
+          "text": "How do I get to the airport?"
+        },
+        {
+          "n": 7,
+          "sourceNumber": 307,
+          "text": "My flight has been delayed."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 308,
+          "text": "Where is the baggage claim area?"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 309,
+          "text": "Could you help me with my luggage?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 310,
+          "text": "Thank you for making my stay comfortable."
+        }
+      ],
+      "practice": "Simulate hotel check-in, asking for help, and airport questions.",
+      "homework": "Practise a complete hotel check-in dialogue."
+    },
+    {
+      "day": 32,
+      "week": 7,
+      "weekTitle": "Real-life simulations, review & final assessment",
+      "title": "Unexpected situations",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 311,
+          "text": "I think I’ve lost my wallet."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 312,
+          "text": "Could you help me find the nearest pharmacy?"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 313,
+          "text": "I need to report a lost item."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 314,
+          "text": "There’s been a misunderstanding."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 315,
+          "text": "I’m not sure what to do next."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 316,
+          "text": "Could you explain my options?"
+        },
+        {
+          "n": 7,
+          "sourceNumber": 317,
+          "text": "Please give me a moment."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 318,
+          "text": "I’ll handle it one step at a time."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 319,
+          "text": "Is there someone who can assist me?"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 320,
+          "text": "Thank you for your patience."
+        }
+      ],
+      "practice": "Practise calm, clear language for everyday unexpected situations.",
+      "homework": "Choose a fictional problem and explain it in one minute."
+    },
+    {
+      "day": 33,
+      "week": 7,
+      "weekTitle": "Real-life simulations, review & final assessment",
+      "title": "Community & neighbors",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 321,
+          "text": "Have you lived here long?"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 322,
+          "text": "I just moved into the neighborhood."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 323,
+          "text": "It’s nice to meet the neighbors."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 324,
+          "text": "Could you keep the noise down, please?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 325,
+          "text": "Do you know where the nearest grocery store is?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 326,
+          "text": "There’s a community event this Saturday."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 327,
+          "text": "Let me know if you need anything."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 328,
+          "text": "I’m happy to help."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 329,
+          "text": "We should get together sometime."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 330,
+          "text": "Have a good one!"
+        }
+      ],
+      "practice": "Role-play meeting a neighbor and making a polite request.",
+      "homework": "Prepare a short conversation with a new neighbor."
+    },
+    {
+      "day": 34,
+      "week": 7,
+      "weekTitle": "Real-life simulations, review & final assessment",
+      "title": "Full-day conversation practice",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 331,
+          "text": "I’m running a little behind schedule."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 332,
+          "text": "I’ll be there in about fifteen minutes."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 333,
+          "text": "Could we stop by the store first?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 334,
+          "text": "I need to take care of a few things."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 335,
+          "text": "Would you mind waiting for a moment?"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 336,
+          "text": "I’ll send you the address."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 337,
+          "text": "Let’s figure out the best way to get there."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 338,
+          "text": "Everything worked out in the end."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 339,
+          "text": "Thanks for being flexible."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 340,
+          "text": "I’ll talk to you later."
+        }
+      ],
+      "practice": "Complete a sequence of role-plays: morning, commute, work, shopping, and evening plans.",
+      "homework": "Review and select 20 sentences you want to use confidently."
+    },
+    {
+      "day": 35,
+      "week": 7,
+      "weekTitle": "Real-life simulations, review & final assessment",
+      "title": "Final speaking assessment & next steps",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 341,
+          "text": "Let me tell you a little about myself."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 342,
+          "text": "A typical day for me starts with…"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 343,
+          "text": "One thing I’ve improved is…"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 344,
+          "text": "I used to find this difficult, but now…"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 345,
+          "text": "In my opinion, the best way to learn is…"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 346,
+          "text": "Could you tell me more about that?"
+        },
+        {
+          "n": 7,
+          "sourceNumber": 347,
+          "text": "I understand your point, and I’d add that…"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 348,
+          "text": "Let me explain what happened."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 349,
+          "text": "Thank you for your time."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 350,
+          "text": "It was a pleasure speaking with you."
+        }
+      ],
+      "practice": "Final assessment: 2-minute introduction, 5-minute role-play, 3-minute opinion/story, and pronunciation check.",
+      "homework": "Create a personal 30-day speaking plan and continue daily practice."
+    },
+    {
+      "day": 36,
+      "week": 8,
+      "weekTitle": "Advanced everyday speaking & independent fluency",
+      "title": "Explaining choices and making decisions",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 351,
+          "text": "I’m trying to decide between these two options."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 352,
+          "text": "The main reason I chose this one is…"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 353,
+          "text": "That would probably work better for me."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 354,
+          "text": "What would you recommend?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 355,
+          "text": "Let’s weigh the pros and cons."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 356,
+          "text": "I hadn’t considered that."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 357,
+          "text": "I’ll think it over before I decide."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 358,
+          "text": "I’ve made up my mind."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 359,
+          "text": "That’s the best option for now."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 360,
+          "text": "I’m comfortable with that decision."
+        }
+      ],
+      "practice": "Give learners everyday decision scenarios and ask them to explain and defend their choices.",
+      "homework": "Record a one-minute explanation of a recent decision."
+    },
+    {
+      "day": 37,
+      "week": 8,
+      "weekTitle": "Advanced everyday speaking & independent fluency",
+      "title": "Giving advice and making suggestions",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 361,
+          "text": "If I were you, I’d get some rest."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 362,
+          "text": "You might want to check the schedule first."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 363,
+          "text": "Have you thought about taking a class?"
+        },
+        {
+          "n": 4,
+          "sourceNumber": 364,
+          "text": "Why don’t we try a different approach?"
+        },
+        {
+          "n": 5,
+          "sourceNumber": 365,
+          "text": "You could always ask for help."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 366,
+          "text": "That’s worth considering."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 367,
+          "text": "I’d recommend calling ahead."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 368,
+          "text": "Whatever works best for you."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 369,
+          "text": "Thanks for the suggestion."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 370,
+          "text": "I’ll give it a try."
+        }
+      ],
+      "practice": "Role-play friends asking for and giving advice about ordinary situations.",
+      "homework": "Write and speak five suggestions using different expressions."
+    },
+    {
+      "day": 38,
+      "week": 8,
+      "weekTitle": "Advanced everyday speaking & independent fluency",
+      "title": "Disagreeing politely and resolving misunderstandings",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 371,
+          "text": "I understand where you’re coming from, but…"
+        },
+        {
+          "n": 2,
+          "sourceNumber": 372,
+          "text": "I’m not sure I see it the same way."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 373,
+          "text": "Maybe we’re looking at this differently."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 374,
+          "text": "That’s not quite what I meant."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 375,
+          "text": "Let me explain what I was trying to say."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 376,
+          "text": "I’m sorry if that came across the wrong way."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 377,
+          "text": "Could we find a solution that works for both of us?"
+        },
+        {
+          "n": 8,
+          "sourceNumber": 378,
+          "text": "I think we may have misunderstood each other."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 379,
+          "text": "That sounds fair to me."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 380,
+          "text": "I’m glad we cleared that up."
+        }
+      ],
+      "practice": "Practise a respectful disagreement and reach a shared solution in pairs.",
+      "homework": "Prepare a short dialogue that resolves a misunderstanding."
+    },
+    {
+      "day": 39,
+      "week": 8,
+      "weekTitle": "Advanced everyday speaking & independent fluency",
+      "title": "Speaking spontaneously",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 381,
+          "text": "That’s an interesting question."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 382,
+          "text": "The first thing that comes to mind is…"
+        },
+        {
+          "n": 3,
+          "sourceNumber": 383,
+          "text": "I haven’t really thought about that before."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 384,
+          "text": "Let me put it another way."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 385,
+          "text": "For example, one time…"
+        },
+        {
+          "n": 6,
+          "sourceNumber": 386,
+          "text": "There are a couple of reasons for that."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 387,
+          "text": "It’s hard to say for sure."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 388,
+          "text": "What I’m trying to explain is…"
+        },
+        {
+          "n": 9,
+          "sourceNumber": 389,
+          "text": "To put it simply…"
+        },
+        {
+          "n": 10,
+          "sourceNumber": 390,
+          "text": "That’s pretty much how I see it."
+        }
+      ],
+      "practice": "Use random everyday topics; learners speak for 60–90 seconds without notes and answer follow-up questions.",
+      "homework": "Choose three topics and speak about each for one minute."
+    },
+    {
+      "day": 40,
+      "week": 8,
+      "weekTitle": "Advanced everyday speaking & independent fluency",
+      "title": "Course wrap-up & personal speaking goals",
+      "sentences": [
+        {
+          "n": 1,
+          "sourceNumber": 391,
+          "text": "I feel much more comfortable speaking English now."
+        },
+        {
+          "n": 2,
+          "sourceNumber": 392,
+          "text": "I can explain my ideas more clearly."
+        },
+        {
+          "n": 3,
+          "sourceNumber": 393,
+          "text": "I still need to work on a few things."
+        },
+        {
+          "n": 4,
+          "sourceNumber": 394,
+          "text": "I’m going to practise a little every day."
+        },
+        {
+          "n": 5,
+          "sourceNumber": 395,
+          "text": "I’ll keep learning new expressions."
+        },
+        {
+          "n": 6,
+          "sourceNumber": 396,
+          "text": "I’m not afraid to ask someone to repeat something."
+        },
+        {
+          "n": 7,
+          "sourceNumber": 397,
+          "text": "I can keep a conversation going."
+        },
+        {
+          "n": 8,
+          "sourceNumber": 398,
+          "text": "I’m proud of the progress I’ve made."
+        },
+        {
+          "n": 9,
+          "sourceNumber": 399,
+          "text": "My next goal is to speak more naturally."
+        },
+        {
+          "n": 10,
+          "sourceNumber": 400,
+          "text": "Thanks for helping me improve."
+        }
+      ],
+      "practice": "Final practical assessment: introduce yourself, complete two role-plays, tell a story, express an opinion, and hold a 5–10 minute conversation.",
+      "homework": "Create a 30-day follow-up plan with a daily speaking habit."
+    }
+  ],
+  "sentenceCount": 400
+}

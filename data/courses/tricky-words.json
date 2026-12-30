@@ -1,0 +1,530 @@
+{
+  "title": "Tricky Words for Pakistani and Indian Learners",
+  "pdf": "/pdfs/tricky-words-pakistani-indian-learners.pdf",
+  "note": "This is a practical learning list, not a claim that all Pakistani or Indian speakers mispronounce these words. The goal is clear American pronunciation practice.",
+  "howToUse": [
+    "Read the American IPA pronunciation aloud, then use the easy sound guide as a memory aid.",
+    "The capital letters in the sound guide show the stressed syllable.",
+    "Practise slowly first, then say the word in a short sentence at natural speed.",
+    "For words with two listed pronunciations, both are accepted American variants."
+  ],
+  "routine": [
+    "2 minutes — Choose five words and listen to a reliable American English audio pronunciation.",
+    "3 minutes — Repeat each word slowly, paying attention to the stressed syllable and target consonant.",
+    "3 minutes — Say each word in a complete sentence three times.",
+    "2 minutes — Record yourself, compare with the model, and choose one sound to improve tomorrow."
+  ],
+  "reminders": [
+    "TH sounds: /θ/ is unvoiced as in “think”; /ð/ is voiced as in “this.”",
+    "V and W: /v/ uses the upper teeth and lower lip; /w/ uses rounded lips.",
+    "American R: in words such as very, world, and rural, the /r/ is usually pronounced.",
+    "Silent letters: learn common patterns in debt, receipt, walk, and island.",
+    "Word stress: clear stress often matters more for understanding than copying every detail of an accent."
+  ],
+  "words": [
+    {
+      "id": "comfortable",
+      "word": "comfortable",
+      "ipa": "/ˈkʌm.fɚ.t̬ə.bəl/",
+      "guide": "KUMF-ter-bəl",
+      "note": "Often expanded into extra syllables, such as “com-for-ta-ble.” Keep the middle unstressed and light."
+    },
+    {
+      "id": "vegetable",
+      "word": "vegetable",
+      "ipa": "/ˈvedʒ.tə.bəl/",
+      "guide": "VEJ-tə-bəl",
+      "note": "Usually three syllables in natural American speech, not four carefully separated syllables."
+    },
+    {
+      "id": "wednesday",
+      "word": "Wednesday",
+      "ipa": "/ˈwenz.deɪ/",
+      "guide": "WENZ-day",
+      "note": "The first ‘d’ is silent in the usual pronunciation."
+    },
+    {
+      "id": "february",
+      "word": "February",
+      "ipa": "/ˈfeb.ruː.er.i/",
+      "guide": "FEB-roo-air-ee",
+      "note": "The first ‘r’ may be dropped; in careful American speech, keep it audible."
+    },
+    {
+      "id": "library",
+      "word": "library",
+      "ipa": "/ˈlaɪ.brer.i/",
+      "guide": "LYE-brer-ee",
+      "note": "Avoid inserting an extra syllable or changing it to “liberry.”"
+    },
+    {
+      "id": "probably",
+      "word": "probably",
+      "ipa": "/ˈprɑː.bə.bli/",
+      "guide": "PRAH-bə-blee",
+      "note": "In casual speech it may reduce, but avoid an added vowel or an unclear cluster."
+    },
+    {
+      "id": "specific",
+      "word": "specific",
+      "ipa": "/spəˈsɪf.ɪk/",
+      "guide": "spə-SIF-ik",
+      "note": "Stress the second syllable; distinguish it from “pacific.”"
+    },
+    {
+      "id": "especially",
+      "word": "especially",
+      "ipa": "/ɪˈspeʃ.əl.i/",
+      "guide": "ih-SPESH-uh-lee",
+      "note": "Begin with a short unstressed “ih”; avoid adding a syllable before the ‘s’."
+    },
+    {
+      "id": "espresso",
+      "word": "espresso",
+      "ipa": "/eˈspres.oʊ/",
+      "guide": "eh-SPRESS-oh",
+      "note": "There is no ‘x’ sound or extra ‘k’ sound after the ‘s’."
+    },
+    {
+      "id": "often",
+      "word": "often",
+      "ipa": "/ˈɔː.fən/ (also /ˈɔːf.tən/)",
+      "guide": "AW-fən (also AWF-tən)",
+      "note": "Both common American variants are accepted; choose one and use it consistently."
+    },
+    {
+      "id": "clothes",
+      "word": "clothes",
+      "ipa": "/kloʊðz/",
+      "guide": "klohdhz",
+      "note": "Finish with the voiced ‘th’ /ð/ plus /z/, rather than “close” /kloʊz/."
+    },
+    {
+      "id": "months",
+      "word": "months",
+      "ipa": "/mʌnθs/",
+      "guide": "munths",
+      "note": "Keep the ‘th’ /θ/ sound before the final /s/; practise slowly, then blend."
+    },
+    {
+      "id": "asks",
+      "word": "asks",
+      "ipa": "/æsks/",
+      "guide": "asks",
+      "note": "Keep the final consonant sequence; avoid changing it to “ax” in formal speech."
+    },
+    {
+      "id": "three",
+      "word": "three",
+      "ipa": "/θriː/",
+      "guide": "three",
+      "note": "Place the tongue lightly between or just behind the teeth for /θ/; do not substitute /t/ or /s/."
+    },
+    {
+      "id": "think",
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "guide": "think",
+      "note": "Use /θ/ at the beginning, not /t/ or /s/."
+    },
+    {
+      "id": "this",
+      "word": "this",
+      "ipa": "/ðɪs/",
+      "guide": "this",
+      "note": "Use the voiced ‘th’ /ð/; feel a slight vibration in the throat."
+    },
+    {
+      "id": "very",
+      "word": "very",
+      "ipa": "/ˈver.i/",
+      "guide": "VAIR-ee",
+      "note": "Use /v/ with the upper teeth touching the lower lip; avoid replacing it with /w/ or /b/."
+    },
+    {
+      "id": "wine",
+      "word": "wine",
+      "ipa": "/waɪn/",
+      "guide": "wyne",
+      "note": "Start with /w/ using rounded lips; keep it distinct from “vine.”"
+    },
+    {
+      "id": "west",
+      "word": "west",
+      "ipa": "/west/",
+      "guide": "west",
+      "note": "Use /w/ with rounded lips, not /v/."
+    },
+    {
+      "id": "world",
+      "word": "world",
+      "ipa": "/wɝːld/",
+      "guide": "wurld",
+      "note": "Begin with /w/ and keep the /r/ sound; avoid adding a vowel between consonants."
+    },
+    {
+      "id": "walk",
+      "word": "walk",
+      "ipa": "/wɔːk/",
+      "guide": "wawk",
+      "note": "The ‘l’ is silent in this word."
+    },
+    {
+      "id": "would",
+      "word": "would",
+      "ipa": "/wʊd/",
+      "guide": "wood",
+      "note": "The ‘l’ is silent; the vowel is /ʊ/, as in “good.”"
+    },
+    {
+      "id": "debt",
+      "word": "debt",
+      "ipa": "/det/",
+      "guide": "det",
+      "note": "The ‘b’ is silent."
+    },
+    {
+      "id": "doubt",
+      "word": "doubt",
+      "ipa": "/daʊt/",
+      "guide": "dowt",
+      "note": "The ‘b’ is silent."
+    },
+    {
+      "id": "receipt",
+      "word": "receipt",
+      "ipa": "/rɪˈsiːt/",
+      "guide": "rih-SEET",
+      "note": "The ‘p’ is silent; stress the second syllable."
+    },
+    {
+      "id": "island",
+      "word": "island",
+      "ipa": "/ˈaɪ.lənd/",
+      "guide": "EYE-lənd",
+      "note": "The ‘s’ is silent."
+    },
+    {
+      "id": "salmon",
+      "word": "salmon",
+      "ipa": "/ˈsæm.ən/",
+      "guide": "SAM-ən",
+      "note": "The ‘l’ is silent."
+    },
+    {
+      "id": "colonel",
+      "word": "colonel",
+      "ipa": "/ˈkɝː.nəl/",
+      "guide": "KER-nəl",
+      "note": "The spelling is unusual; it sounds like “kernel.”"
+    },
+    {
+      "id": "choir",
+      "word": "choir",
+      "ipa": "/ˈkwaɪ.ɚ/",
+      "guide": "KWY-er",
+      "note": "It begins with /kw/, not with a ‘ch’ sound."
+    },
+    {
+      "id": "genre",
+      "word": "genre",
+      "ipa": "/ˈʒɑːn.rə/",
+      "guide": "ZHAHN-rə",
+      "note": "Begins with /ʒ/, like the middle sound in “measure.”"
+    },
+    {
+      "id": "suite",
+      "word": "suite",
+      "ipa": "/swiːt/",
+      "guide": "sweet",
+      "note": "Pronounced like “sweet,” not like “suit.”"
+    },
+    {
+      "id": "sword",
+      "word": "sword",
+      "ipa": "/sɔːrd/",
+      "guide": "sord",
+      "note": "The ‘w’ is silent."
+    },
+    {
+      "id": "hour",
+      "word": "hour",
+      "ipa": "/ˈaʊ.ɚ/",
+      "guide": "OW-er",
+      "note": "The ‘h’ is silent."
+    },
+    {
+      "id": "honest",
+      "word": "honest",
+      "ipa": "/ˈɑː.nɪst/",
+      "guide": "AH-nist",
+      "note": "The ‘h’ is silent."
+    },
+    {
+      "id": "schedule",
+      "word": "schedule",
+      "ipa": "/ˈskedʒ.uːl/",
+      "guide": "SKEJ-ool",
+      "note": "Start with a crisp /sk/ sound: SKEJ-ool."
+    },
+    {
+      "id": "advertisement",
+      "word": "advertisement",
+      "ipa": "/ˌæd.vɚˈtaɪz.mənt/",
+      "guide": "ad-ver-TIZE-mənt",
+      "note": "Stress TIZE: ad-ver-TIZE-mənt."
+    },
+    {
+      "id": "address-noun",
+      "word": "address (noun)",
+      "ipa": "/ˈæd.res/",
+      "guide": "AD-ress",
+      "note": "Stress the first part: AD-ress."
+    },
+    {
+      "id": "adult",
+      "word": "adult",
+      "ipa": "/əˈdʌlt/ (also /ˈæd.ʌlt/)",
+      "guide": "uh-DULT (also AD-ult)",
+      "note": "Both stress patterns occur in American English; the first is common. Keep the vowel in the final syllable clear."
+    },
+    {
+      "id": "data",
+      "word": "data",
+      "ipa": "/ˈdeɪ.t̬ə/ or /ˈdæt̬.ə/",
+      "guide": "DAY-tə or DAT-ə",
+      "note": "Both are standard American variants."
+    },
+    {
+      "id": "either",
+      "word": "either",
+      "ipa": "/ˈiː.ðɚ/ or /ˈaɪ.ðɚ/",
+      "guide": "EE-thər or EYE-thər",
+      "note": "Both are standard; neither is inherently more correct."
+    },
+    {
+      "id": "route",
+      "word": "route",
+      "ipa": "/ruːt/ or /raʊt/",
+      "guide": "root or rowt",
+      "note": "Both are standard American pronunciations, depending on speaker and context."
+    },
+    {
+      "id": "tomato",
+      "word": "tomato",
+      "ipa": "/təˈmeɪ.toʊ/",
+      "guide": "tə-MAY-toh",
+      "note": "Say tə-MAY-toh."
+    },
+    {
+      "id": "garage",
+      "word": "garage",
+      "ipa": "/ɡəˈrɑːʒ/ or /ɡəˈrɑːdʒ/",
+      "guide": "gə-RAHZH or gə-RAHJ",
+      "note": "Both endings are heard in American English; stress the final syllable."
+    },
+    {
+      "id": "nuclear",
+      "word": "nuclear",
+      "ipa": "/ˈnuː.kli.ɚ/",
+      "guide": "NOO-klee-er",
+      "note": "Avoid the nonstandard reshuffling “nucular”; keep the /kli/ sequence."
+    },
+    {
+      "id": "mischievous",
+      "word": "mischievous",
+      "ipa": "/ˈmɪs.tʃɪ.vəs/",
+      "guide": "MIS-chuh-vəs",
+      "note": "Usually three syllables, with no extra ‘i’ syllable after “misch.”"
+    },
+    {
+      "id": "athlete",
+      "word": "athlete",
+      "ipa": "/ˈæθ.liːt/",
+      "guide": "ATH-leet",
+      "note": "Keep the /θl/ sequence; avoid inserting an extra vowel."
+    },
+    {
+      "id": "jewelry",
+      "word": "jewelry",
+      "ipa": "/ˈdʒuː.əl.ri/",
+      "guide": "JOO-əl-ree",
+      "note": "Keep the syllables connected without adding an extra syllable."
+    },
+    {
+      "id": "rural",
+      "word": "rural",
+      "ipa": "/ˈrʊr.əl/",
+      "guide": "ROOR-əl",
+      "note": "A difficult /r/ sequence; practise slowly, keeping both rhotic sounds."
+    },
+    {
+      "id": "worldwide",
+      "word": "worldwide",
+      "ipa": "/ˈwɝːld.waɪd/",
+      "guide": "WURLD-wyde",
+      "note": "Keep the /rldw/ transition smooth without inserting a vowel."
+    },
+    {
+      "id": "focus",
+      "word": "focus",
+      "ipa": "/ˈfoʊ.kəs/",
+      "guide": "FOH-kəs",
+      "note": "Use /f/ with the upper teeth on the lower lip; keep the first vowel as the ‘oh’ sound."
+    },
+    {
+      "id": "photograph",
+      "word": "photograph",
+      "ipa": "/ˈfoʊ.t̬ə.ɡræf/",
+      "guide": "FOH-tə-graf",
+      "note": "Stress the first syllable; compare with “photography,” which has a different stress pattern."
+    },
+    {
+      "id": "pronunciation",
+      "word": "pronunciation",
+      "ipa": "/prəˌnʌn.siˈeɪ.ʃən/",
+      "guide": "prə-nun-see-AY-shən",
+      "note": "The noun is “pronunciation,” not “pronounciation.”"
+    },
+    {
+      "id": "chocolate",
+      "word": "chocolate",
+      "ipa": "/ˈtʃɑːk.lət/",
+      "guide": "CHAHK-lət",
+      "note": "Usually two beats in American speech. Do not stretch it into “choc-o-late.”"
+    },
+    {
+      "id": "almond",
+      "word": "almond",
+      "ipa": "/ˈɑː.mənd/",
+      "guide": "AH-mənd",
+      "note": "The L is silent in the usual American pronunciation."
+    },
+    {
+      "id": "subtle",
+      "word": "subtle",
+      "ipa": "/ˈsʌt.əl/",
+      "guide": "SUT-əl",
+      "note": "The B is silent. Say SUT-əl, not “sub-tle.”"
+    },
+    {
+      "id": "literally",
+      "word": "literally",
+      "ipa": "/ˈlɪt.ɚ.əl.i/",
+      "guide": "LIT-er-əl-ee",
+      "note": "Keep the middle clear in careful speech. Do not drop it to “lit-rally” on a client call."
+    },
+    {
+      "id": "temperature",
+      "word": "temperature",
+      "ipa": "/ˈtem.pɚ.ə.tʃɚ/",
+      "guide": "TEM-per-ə-cher",
+      "note": "Stress the first syllable. Keep the ending “cher,” not a heavy extra beat."
+    },
+    {
+      "id": "different",
+      "word": "different",
+      "ipa": "/ˈdɪf.ɚ.ənt/",
+      "guide": "DIF-er-ənt",
+      "note": "In clear speech, keep the middle beat light. Stress DIF."
+    },
+    {
+      "id": "restaurant",
+      "word": "restaurant",
+      "ipa": "/ˈres.tə.rɑːnt/",
+      "guide": "RES-tə-rahnt",
+      "note": "Three beats. Stress RES. Do not add an extra vowel."
+    },
+    {
+      "id": "business",
+      "word": "business",
+      "ipa": "/ˈbɪz.nəs/",
+      "guide": "BIZ-nəs",
+      "note": "Two beats. The U is not a full “you.”"
+    },
+    {
+      "id": "interesting",
+      "word": "interesting",
+      "ipa": "/ˈɪn.trə.stɪŋ/",
+      "guide": "IN-trə-sting",
+      "note": "Often three beats in American speech. Stress IN."
+    },
+    {
+      "id": "camera",
+      "word": "camera",
+      "ipa": "/ˈkæm.ɚ.ə/",
+      "guide": "KAM-er-ə",
+      "note": "Three beats. Stress KAM. Keep the middle light."
+    },
+    {
+      "id": "chaos",
+      "word": "chaos",
+      "ipa": "/ˈkeɪ.ɑːs/",
+      "guide": "KAY-ahs",
+      "note": "CH sounds like K. Two beats: KAY-ahs."
+    },
+    {
+      "id": "archive",
+      "word": "archive",
+      "ipa": "/ˈɑːr.kaɪv/",
+      "guide": "AR-kyve",
+      "note": "CH sounds like K. Stress the first syllable."
+    },
+    {
+      "id": "cache",
+      "word": "cache",
+      "ipa": "/kæʃ/",
+      "guide": "KASH",
+      "note": "Sounds like “cash.” The final E is silent."
+    },
+    {
+      "id": "queue",
+      "word": "queue",
+      "ipa": "/kjuː/",
+      "guide": "KYOO",
+      "note": "Sounds like the letter Q. The UE is silent."
+    },
+    {
+      "id": "gauge",
+      "word": "gauge",
+      "ipa": "/ɡeɪdʒ/",
+      "guide": "GAYJ",
+      "note": "Rhymes with “page.” The U is silent."
+    },
+    {
+      "id": "determine",
+      "word": "determine",
+      "ipa": "/dɪˈtɝː.mɪn/",
+      "guide": "dih-TUR-min",
+      "note": "Stress the second syllable. Keep the American R audible."
+    },
+    {
+      "id": "develop",
+      "word": "develop",
+      "ipa": "/dɪˈvel.əp/",
+      "guide": "dih-VEL-əp",
+      "note": "Stress the second syllable. Do not stress DE."
+    },
+    {
+      "id": "iron",
+      "word": "iron",
+      "ipa": "/ˈaɪ.ɚn/",
+      "guide": "EYE-ern",
+      "note": "Two beats. The R is pronounced. Do not say “eye-ron.”"
+    },
+    {
+      "id": "mirror",
+      "word": "mirror",
+      "ipa": "/ˈmɪr.ɚ/",
+      "guide": "MEER-er",
+      "note": "Keep both American R sounds clear."
+    },
+    {
+      "id": "squirrel",
+      "word": "squirrel",
+      "ipa": "/ˈskwɝː.əl/",
+      "guide": "SKWUR-əl",
+      "note": "Keep the W and R clear. Do not add an extra vowel before S."
+    }
+  ]
+}
