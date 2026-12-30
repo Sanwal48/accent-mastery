@@ -1,0 +1,54 @@
+{
+  "title": "American Slang & Idioms",
+  "total": 2500,
+  "categories": [
+    {
+      "id": "everyday-slang",
+      "title": "Everyday Slang & Reactions",
+      "file": "everyday-slang.json",
+      "count": 350
+    },
+    {
+      "id": "friends-social",
+      "title": "Friends, Social & Texting",
+      "file": "friends-social.json",
+      "count": 300
+    },
+    {
+      "id": "work-tech",
+      "title": "US Work, Office & Tech",
+      "file": "work-tech.json",
+      "count": 400
+    },
+    {
+      "id": "phrasal-verbs",
+      "title": "Common Phrasal Verbs",
+      "file": "phrasal-verbs.json",
+      "count": 500
+    },
+    {
+      "id": "idioms",
+      "title": "Everyday American Idioms",
+      "file": "idioms.json",
+      "count": 400
+    },
+    {
+      "id": "money-time",
+      "title": "Money, Time & Effort",
+      "file": "money-time.json",
+      "count": 250
+    },
+    {
+      "id": "feelings",
+      "title": "Feelings & Mindsets",
+      "file": "feelings.json",
+      "count": 200
+    },
+    {
+      "id": "reductions",
+      "title": "Spoken Reductions & Natural Flow",
+      "file": "reductions.json",
+      "count": 100
+    }
+  ]
+}
